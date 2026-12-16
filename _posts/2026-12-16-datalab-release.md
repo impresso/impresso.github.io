@@ -1,6 +1,6 @@
 # Impresso Datalab release: embedding models, new notebooks and updated interface
 
-The Impresso Datalab joins the wider Impresso project's New Year release, by bringing a myriad of new resources to enhance programmatic access to Impresso data and models. These include newly published Jupyter Notebooks covering how to use Impresso embedding models, new pipelines for news agency and named entity recognition, and tips on how to manipulate Impresso data to allow for workflows that move back and forth between the Impresso Datalab and the Impresso Web App. New embedding models are also now available through the Impresso Python library, and can be used to explore Impresso data through vector representations, working for both text and images. The updated interface makes the use experience of the Impresso Datalab more straightforward, as we also introduce the 'tasks' menu, where we compile Impresso resources that were developed or fine-tuned for specific NLP tasks (e.g. named entity linking, language identification, topic modelling, etc.). Below you find more details about the updates.
+The [Impresso Datalab](https://impresso-project.ch/datalab/) joins the wider Impresso project's New Year release, by bringing a myriad of new resources to enhance programmatic access to Impresso data and models. These include newly published Jupyter Notebooks covering how to use Impresso embedding models, new pipelines for news agency and named entity recognition, and tips on how to manipulate Impresso data to allow for workflows that move back and forth between the Impresso Datalab and the Impresso Web App. New embedding models are also now available through the Impresso Python library, and can be used to explore Impresso data through vector representations, working for both text and images. The updated interface makes the use experience of the Impresso Datalab more straightforward, as we also introduce the 'tasks' menu, where we compile Impresso resources that were developed or fine-tuned for specific NLP tasks (e.g. named entity linking, language identification, topic modelling, etc.). Below you find more details about the updates.
 
 ## New notebooks
 
@@ -44,6 +44,8 @@ A hands-on introduction to text embeddings and similarity. It shows how to inspe
 9. [Explore historical images through text-to-image search and visual similarity](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_multimodal-embeddings.ipynb)
 
 Explores historical images using radio as the theme. It searches with keywords and longer descriptions (Open-CLIP vs. SigLIP 2), finds visually similar images with DINOv2, and narrows results by image type, communication goal and date.
+
+> For previously published notebooks, check the Impresso Datalab: https://impresso-project.ch/datalab/.
 
 ## Embedding models
 
