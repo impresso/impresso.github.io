@@ -50,7 +50,25 @@ Explores historical images using radio as the theme. It searches with keywords a
 ## Embedding models
 
 
-## Updated interface
+## Updated interface: compiling resources by 'Tasks'
 
+Impresso resources are diverse: Python library, HuggingFace models, HuggingFace Spaces, Jupyter notebooks, papers, data, etc. To facilitate navigation, we have compiled some of our resources by NLP task. This way, by clicking on `named entity recognition`, for example, you find NER models, HF Space, Python library tool, Jupyter notebooks, and publications covering the topic. Currently aggregated tasks are:
+
+- Advertisement classification
+- Embeddings
+- Language identification
+- Named entity linking (NEL)
+- Named entity recognition (NER)
+- News agency recognition
+- Optical character recognition quality assessment
+- Solr normalisation
+- Text reuse
+- Topic modeling
+
+<img width="1612" height="533" alt="Screenshot 2026-12-16 at 11 32 46" src="https://github.com/user-attachments/assets/c5fe2a5f-1b63-4334-b835-b48b796f9005" />
+
+We have also now included dedicated documentation for the Impresso Datalab, which includes documentation on the Impresso Python library, Impresso pipelines library, Rest API, and Impresso models on HuggingFace. We also made available the resources previously used in our public workshops, so participants can access them afterwards, and others can discover more about how we explore and teach Impresso. 
 
 ## Editorial workflow: contribute a notebook to the Impresso Datalab
+
+Impresso notebooks are peer-reviewed and undergo an editorial pipeline before they are published. We have now made the editorial pipeline visible through the Impresso Datalab interface. There, you find the guidelines we use to produce, edit and review notebooks produced by and for Impresso. By making these materials available, we also aim to encourage the wider DH community to contribute a notebook to the Impresso Datalab. If you are interested in contributing, take a look at our [author's guidelines](https://github.com/impresso/impresso-datalab-notebooks/blob/main/documentation/authors-guidelines.md). All our notebooks receive a DOI, are openly published on Zenodo under CC BY license, and credited using the [Contributor Role Taxonomy (CRediT)](https://credit.niso.org/).
