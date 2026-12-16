@@ -1,0 +1,22 @@
+---
+layout: none
+permalink: /faq/data.json
+lang: en
+---
+{% assign groups = site.faq | sort: "order" %}{
+  "en": {
+    "title": {{ site.data.faqpage.en.title | jsonify }},
+    "groups": [
+{% for doc in groups %}      {
+        "title": {{ doc.title | jsonify }},
+        "faq": [
+{% assign parts = doc.content | split: '<h2 id="' %}{% assign items = parts | slice: 1, parts.size %}{% for part in items %}{% assign sections = part | split: '</h2>' %}{% assign head = sections[0] | split: '">' %}{% assign body = sections[1] | strip %}          {
+            "id": {{ head[0] | jsonify }},
+            "title": {{ head[1] | jsonify }},
+            "description": [{{ body | jsonify }}]
+          }{% unless forloop.last %},{% endunless %}
+{% endfor %}        ]
+      }{% unless forloop.last %},{% endunless %}
+{% endfor %}    ]
+  }
+}
