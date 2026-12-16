@@ -6,7 +6,7 @@ The [Impresso Datalab](https://impresso-project.ch/datalab/) joins the wider Imp
 
 We published nine new Jupyter Notebooks as part of this release. They cover several stages of the research pipeline with Impresso: semantic enrichments, data handling and vector representations. Find more below.  
 
-### Enrich your document collections using Impresso Models and compare them with our data
+### Annotate your documents with Impresso Models
 1. [Solr normalisation with the impresso-pipelines package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/solrnormalization_pipeline_demo.ipynb)
 
 Shows how to run the tokenisation and normalisation steps behind the Impresso search index on your own texts. Language is detected automatically, and seven languages get language-specific processing (de, fr, es, pt, it, en, nl).
