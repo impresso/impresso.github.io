@@ -2,7 +2,7 @@
 
 The [Impresso Datalab](https://impresso-project.ch/datalab/) joins the wider Impresso project's New Year release, by bringing a myriad of new resources to enhance programmatic access to Impresso data and models. These include newly published Jupyter Notebooks covering how to use Impresso embedding models, new pipelines for news agency and named entity recognition, and tips on how to manipulate Impresso data to allow for workflows that move back and forth between the Impresso Datalab and the Impresso Web App. New embedding models are also now available through the Impresso Python library, and can be used to explore Impresso data through vector representations, working for both text and images. The updated interface makes the use experience of the Impresso Datalab more straightforward, as we also introduce the 'tasks' menu, where we compile Impresso resources that were developed or fine-tuned for specific NLP tasks (e.g. named entity linking, language identification, topic modelling, etc.). Below you find more details about the updates.
 
-## New notebooks
+## New notebooks: enrich, manipulate and explore 
 
 We published nine new Jupyter Notebooks as part of this release. They cover several stages of the research pipeline with Impresso: semantic enrichments, data handling and vector representations. Find more below.  
 
