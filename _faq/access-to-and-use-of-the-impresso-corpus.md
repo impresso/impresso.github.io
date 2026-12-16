@@ -4,6 +4,8 @@ lang: en
 order: 2
 ---
 
+Access to the full corpus requires a user account and a signed Non-Disclosure Agreement, while copyright and the **Terms of Use** define how the material may be used, downloaded, and cited.
+
 ## Why can’t I access the entire corpus? {#how-can-i-get-access}
 
 <p>From a legal perspective, there is a risk that content creators could make claims to their rights to texts and images which were published in a newspaper. This is why unrestricted access is only possible for the subset of newspapers which are in the public domain. To gain access to the whole collection, you need to sign a Non Disclosure Agreement (NDA).</p><p>The <a href='https://impresso-project.ch/assets/documents/impresso_NDA.pdf'>NDA</a> can be found on the <a href='https://impresso-project.ch/app/'>Impresso-app homepage</a>. We will provide you with a user account upon reception of your signed NDA.</p><p>Please see the <a href='/app/terms-of-use'>Terms of Use</a> to learn more about the usage rights for the Impresso corpus.</p>

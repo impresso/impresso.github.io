@@ -4,6 +4,8 @@ lang: en
 order: 7
 ---
 
+The **inspect and compare** tools show how a term, a collection, or a set of results changes over time, and how two collections differ from each other.
+
 ## What is Inspect & Compare? {#what-compare-and-inspect}
 
 <p>This feature provides a side-by-side comparison of articles, helping you identify patterns, similarities, and differences within the Impresso corpus. Each article is processed uniformly, allowing for the extraction and comparison of metadata and annotations.</p><p>The “Inspect” view allows you to analyze the metadata and NLP annotations of two collections or queries separately, giving you a snapshot of what is contained within each article set. The “Compare” view highlights the commonalities and differences between two sets of articles, showing the overlap in terms of named entities, topics, and newspaper titles, helping you see where they intersect or diverge.</p><p><b>Further reading</b> For more details on the Inspect & Compare feature, please refer to this article:<ul><li><a href='https://doi.org/10.3390/info12090348'>Düring, Marten, Roman Kalyakin, Estelle Bunout, and Daniele Guido. “Impresso Inspect and Compare. Visual Comparison of Semantically Enriched Historical Newspaper Articles.” Information 12, no. 9 (September 2021): 348.</a></li></ul></p>

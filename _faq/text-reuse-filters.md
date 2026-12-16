@@ -4,6 +4,8 @@ lang: en
 order: 8
 ---
 
+The **text reuse filters** narrow down clusters of reused passages by year, cluster size, lexical overlap, and time span.
+
 ## How to read histograms? {#how-to-read-histograms}
 
 <p>To explore a specific slot in a histogram, you can click on it and explore the passages in the range in a modal dialogue window. There you can modify the ranges and set them as an additional search criteria.</p><p><img src='/assets/images/faqs/TR-histogram-screen.png'></p>
