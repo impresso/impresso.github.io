@@ -49,6 +49,19 @@ Explores historical images using radio as the theme. It searches with keywords a
 
 ## Embedding models
 
+Vector representations of Impresso data are now available to be explored via the API. This allows for multilingual and multimodal semantic search across Impresso. Additionally, embedding models used for Impresso are available as a tool through the Impresso Python library. The following code illustrates how to run a search for images using the text 'radio' as input. 
+
+```
+kw_radio = 'radio'
+kw_embedding = client.tools.embed_text(text=kw_radio, target='multimodal')
+results = client.images.find(embedding=kw_embedding, limit=5)
+results
+```
+
+You can learn how to use Impresso embeddings through our newly published notebooks [Introduction to embeddings with Impresso data](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_introduction-to-embeddings.ipynb) and [Explore historical images through text-to-image search and visual similarity](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_multimodal-embeddings.ipynb).
+
+To know more about Impresso embeddings, models and parameters, you can visit the blog post on the release of [Impresso embeddings]().
+
 
 ## Updated interface: compiling resources by 'Tasks'
 
