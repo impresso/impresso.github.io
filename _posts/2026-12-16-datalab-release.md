@@ -3,20 +3,47 @@
 The Impresso Datalab joins the wider Impresso project's New Year release, by bringing a myriad of new resources to enhance programmatic access to Impresso data and models. These include newly published Jupyter Notebooks covering how to use Impresso embedding models, new pipelines for news agency and named entity recognition, and tips on how to manipulate Impresso data to allow for workflows that move back and forth between the Impresso Datalab and the Impresso Web App. New embedding models are also now available through the Impresso Python library, and can be used to explore Impresso data through vector representations, working for both text and images. The updated interface makes the use experience of the Impresso Datalab more straightforward, as we also introduce the 'tasks' menu, where we compile Impresso resources that were developed or fine-tuned for specific NLP tasks (e.g. named entity linking, language identification, topic modelling, etc.). Below you find more details about the updates.
 
 ## New notebooks
-- Enrich your document collections using Impresso Models and compare them with our data
-1. Solr normalisation with the impresso-pipelines package
-2. LDA topics with the impresso-pipelines package
-3. Media Agencies Recognition with impresso-pipelines Package
-4. Named entity processing with Impresso models 
-5. From a Novel to the Press: Finding Monte-Cristo with Impresso Entities
 
-- Manipulate data and navigate between Web App and Datalab      
-6. Stratified Sampling of Articles into an Impresso Collection
-7. Uploading Impresso content items into a user collection
+We published nine new Jupyter Notebooks as part of this release. They cover several stages of the research pipeline with Impresso: semantic enrichments, data handling and vector representations. Find more below.  
+
+### Enrich your document collections using Impresso Models and compare them with our data
+1. [Solr normalisation with the impresso-pipelines package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/solrnormalization_pipeline_demo.ipynb)
+
+Shows how to run the tokenisation and normalisation steps behind the Impresso search index on your own texts. Language is detected automatically, and seven languages get language-specific processing (de, fr, es, pt, it, en, nl).
+
+2. [LDA topics with the impresso-pipelines package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/ldatopics_pipeline_demo.ipynb)
+
+Applies Impresso's MALLET-based LDA topic models to your own documents. Covers how to run the pipeline, the different ways to use it, and how to read the topics it returns.
+
+3. [Media Agencies Recognition with impresso-pipelines Package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/mediaagencies_pipeline_demo.ipynb)
+
+Finds mentions of press agencies and radio stations in newspaper text and links the known ones to Wikidata. Covers running the pipeline, finding each mention in the original text, and filtering the results.
+
+4. [Named entity processing with Impresso models](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/NE-processing_ImpressoHF.ipynb) 
+
+Runs Impresso's Hugging Face models for named entity recognition (persons, places, organisations, products, dates) and entity linking to Wikipedia and Wikidata. These are the same models used to annotate the Impresso corpus.
+
+5. [From a Novel to the Press: Finding Monte-Cristo with Impresso Entities](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/NE-processing_ImpressoAPI.ipynb)
+
+Starts from a chapter of Le Comte de Monte-Cristo, which first appeared as a serial in the Journal des débats. The notebook annotates the chapter with the Impresso NER/NEL service, then uses the resulting Wikidata IDs and semantic search to find newspaper articles about the same people and events.
+
+### Manipulate data and navigate between Web App and Datalab      
+6. [Stratified Sampling of Articles into an Impresso Collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/explore-vis/sampling_articles_into_collection.ipynb)
+
+Takes a sample from a large set of search results so that every year and newspaper is still represented, then saves it as a collection to read in the Web App. The worked example is "United Press International".
+
+7. [Uploading Impresso content items into a user collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/explore-vis/create_impresso_collection_from_csv.ipynb)
+
+Takes a local list of Impresso content item IDs and turns it into a new collection in your account. This makes it easy to move between the Datalab and the Web App.
    
-- Create vector representations of your data  
-8. Introduction to embeddings with Impresso data
-9. Explore historical images through text-to-image search and visual similarity
+### Create vector representations of your data  
+8. [Introduction to embeddings with Impresso data](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_introduction-to-embeddings.ipynb)
+
+A hands-on introduction to text embeddings and similarity. It shows how to inspect embedding vectors, then how to search across languages, filter by language, find images, and access the text and image embeddings and their media through the Impresso platform.
+
+9. [Explore historical images through text-to-image search and visual similarity](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_multimodal-embeddings.ipynb)
+
+Explores historical images using radio as the theme. It searches with keywords and longer descriptions (Open-CLIP vs. SigLIP 2), finds visually similar images with DINOv2, and narrows results by image type, communication goal and date.
 
 ## Embedding models
 
