@@ -1,19 +1,13 @@
 ---
 title: 'FAQ'
 permalink: /faq/
+layout: page
 lang: en
 ---
 
-<div class="page faq">
+Browse the questions by topic.
 
-  <div class="wrapper">
-    <h1 class="page-title">{{site.data.faqpage.en.title}}</h1>
-
-    <ul>
-    {% assign groups = site.faq | sort: "order" %}
-    {% for doc in groups %}
-      <li><a href="{{doc.url | relative_url}}">{{doc.title}}</a></li>
-    {% endfor %}
-    </ul>
-  </div>
-</div>
+{% assign groups = site.faq | sort: "order" %}
+{% for doc in groups %}
+- [{{doc.title}}]({{doc.url | relative_url}})
+{% endfor %}

@@ -102,3 +102,4 @@ defaults:
       type: faq
     values:
       layout: page
+      parentUrl: /faq/

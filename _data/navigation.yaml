@@ -58,6 +58,8 @@ languages:
             url: /outputs/events/
           - title: 'Media Coverage'
             url: /outputs/media-coverage/
+      - title: 'FAQ'
+        url: /faq/
       - title: 'Consortium'
         url: '/consortium/team/'
         links:
