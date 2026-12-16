@@ -15,7 +15,7 @@ Shows how to run the tokenisation and normalisation steps behind the Impresso se
 
 Applies Impresso's MALLET-based LDA topic models to your own documents. Covers how to run the pipeline, the different ways to use it, and how to read the topics it returns.
 
-3. [Media Agencies Recognition with impresso-pipelines Package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/mediaagencies_pipeline_demo.ipynb)
+3. [Media agencies recognition with impresso-pipelines package](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/mediaagencies_pipeline_demo.ipynb)
 
 Finds mentions of press agencies and radio stations in newspaper text and links the known ones to Wikidata. Covers running the pipeline, finding each mention in the original text, and filtering the results.
 
@@ -23,25 +23,25 @@ Finds mentions of press agencies and radio stations in newspaper text and links 
 
 Runs Impresso's Hugging Face models for named entity recognition (persons, places, organisations, products, dates) and entity linking to Wikipedia and Wikidata. These are the same models used to annotate the Impresso corpus.
 
-5. [From a Novel to the Press: Finding Monte-Cristo with Impresso Entities](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/NE-processing_ImpressoAPI.ipynb)
+5. [From a novel to the press: finding Monte-Cristo with Impresso entities](https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/NE-processing_ImpressoAPI.ipynb)
 
 Starts from a chapter of Le Comte de Monte-Cristo, which first appeared as a serial in the Journal des débats. The notebook annotates the chapter with the Impresso NER/NEL service, then uses the resulting Wikidata IDs and semantic search to find newspaper articles about the same people and events.
 
 ### Manipulate data and navigate between Web App and Datalab      
-6. [Stratified Sampling of Articles into an Impresso Collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/explore-vis/sampling_articles_into_collection.ipynb)
+6. [Stratified sampling of articles into an Impresso collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/data-handling/sampling_articles_into_collection.ipynb)
 
 Takes a sample from a large set of search results so that every year and newspaper is still represented, then saves it as a collection to read in the Web App. The worked example is "United Press International".
 
-7. [Uploading Impresso content items into a user collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/explore-vis/create_impresso_collection_from_csv.ipynb)
+7. [Uploading Impresso content items into a user collection](https://github.com/impresso/impresso-datalab-notebooks/blob/main/data-handling/create_impresso_collection_from_csv.ipynb)
 
 Takes a local list of Impresso content item IDs and turns it into a new collection in your account. This makes it easy to move between the Datalab and the Web App.
    
 ### Create vector representations of your data  
-8. [Introduction to embeddings with Impresso data](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_introduction-to-embeddings.ipynb)
+8. [Understanding embeddings: representing and searching texts and images with Impresso](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_introduction-to-embeddings.ipynb)
 
 A hands-on introduction to text embeddings and similarity. It shows how to inspect embedding vectors, then how to search across languages, filter by language, find images, and access the text and image embeddings and their media through the Impresso platform.
 
-9. [Explore historical images through text-to-image search and visual similarity](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_multimodal-embeddings.ipynb)
+9. [Exploring historical images: text-to-image and image-to-image search with Impresso](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_multimodal-embeddings.ipynb)
 
 Explores historical images using radio as the theme. It searches with keywords and longer descriptions (Open-CLIP vs. SigLIP 2), finds visually similar images with DINOv2, and narrows results by image type, communication goal and date.
 
