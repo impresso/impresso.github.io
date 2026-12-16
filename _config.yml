@@ -101,4 +101,4 @@ defaults:
       path: ''
       type: faq
     values:
-      layout: faqGroup
+      layout: page
