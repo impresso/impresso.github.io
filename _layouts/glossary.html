@@ -1,21 +1,18 @@
 ---
-layout: default
+layout: page
 ---
 
-<div class="page glossary">
+{% assign paragraphs = page.content | split: site.excerpt_separator %}
+<blockquote class="summary display-6 mb-lg-5 mb-3">
+  {{paragraphs[0]}}
+</blockquote>
+{% assign remaining_paragraphs = paragraphs | shift %}
 
-  <div class="wrapper">
-    <h1 class="page-title">{{page.title}}</h1>
-  </div>
-
-  <section class="last">
-  <div class="wrapper">
-    <div class="headline"></div>
-    <blockquote class="summary respect-margin">{{page.content}}</blockquote>
-    {% for glossaryItem in site.glossary %}
+<div class="contents glossary">
+  {% for paragraph in remaining_paragraphs %}
+    {{paragraph}}
+  {% endfor %}
+  {% for glossaryItem in site.glossary %}
     {% include glossaryItem.html %}
-    {% endfor %}
-  </div>
-  </section>
-
+  {% endfor %}
 </div>

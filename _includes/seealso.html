@@ -1,8 +1,12 @@
 
 
-{% if page.parentUrl %}
+{% if page.layout == "glossaryItem" or page.parentUrl %}
 
-  {% assign seealso = site.pages | where: "parentUrl", page.parentUrl | where_exp: "item", "item.url != page.url" %}
+  {% if page.layout == "glossaryItem" %}
+    {% assign seealso = site.glossary | where_exp: "item", "item.url != page.url" %}
+  {% else %}
+    {% assign seealso = site.pages | where: "parentUrl", page.parentUrl | where_exp: "item", "item.url != page.url" %}
+  {% endif %}
   {% if seealso.size > 0 %}
   <div class="Seealso row g-0 mt-5 ">
     <div class="{{ site.theme_bootstrap_layout.main }}">

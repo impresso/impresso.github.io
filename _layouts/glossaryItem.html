@@ -1,35 +1,17 @@
 ---
-layout: default
+layout: page
 ---
 
+<p><a href="{{ '/glossary/' | relative_url }}">Glossary</a></p>
 
-<div class="page glossary">
+{% assign paragraphs = page.content | split: site.excerpt_separator %}
+<blockquote class="summary display-6 mb-lg-5 mb-3">
+  {{paragraphs[0]}}
+</blockquote>
+{% assign remaining_paragraphs = paragraphs | shift %}
 
-  <div class="wrapper">
-    <h2 class="page-title"><a href='/glossary'>Glossary</a></h2>
-
-
-    {% assign paragraphs = page.content | split: site.excerpt_separator %}
-
-    <div class="headline">
-      <h1><span>{{page.title}}</span></h1>
-    </div>
-
-    <blockquote class='summary respect-margin'>{{paragraphs[0]}}</blockquote>
-
-    {% assign remaining_paragraphs = paragraphs | shift %}
-
-    <div class='contents'>
-      {% for paragraph in remaining_paragraphs %}{{paragraph}}  {% endfor %}
-    </div>
-
-    <br/>
-    <br/>
-    <h3><span>You may also be interested in the following terms :</span></h3>
-    <blockquote class='summary respect-margin'></blockquote>
-    {% for glossaryItem in site.glossary %}
-    {% include glossaryItem.html %}
-    {% endfor %}
-
-  </div>
+<div class="contents">
+  {% for paragraph in remaining_paragraphs %}
+    {{paragraph}}
+  {% endfor %}
 </div>
