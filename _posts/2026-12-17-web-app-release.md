@@ -22,4 +22,11 @@ This release is also the result of intense co-design work : plenty of ideas and 
 
 ## Meet Barista
 
+## Share it if it's public domain
+As more and more content is made available in the Impresso Web App, we are also working on ways to make it easier to share content items in the public domain:
 
+<div><div style="height:600px;width:100%;padding:0;position:relative;"><iframe src="https://impresso-project.ch/widget/ci/NWGZ-1899-12-23-a-i0021?pageId=NWGZ-1899-12-23-a-p0002&backgroundColor=393939&overlayBackgroundColor=B7F1F811&coordsMargin=50&coords=1560%2C1993%2C660%2C943&hideCitation=true" style="position:absolute;top:0;left:0;width:100%;height:100%;"
+            frameborder="0" allow="fullscreen"
+            allowfullscreen></iframe></div><div style="padding:20px;"><div class="csl-bib-body">
+  <div data-csl-entry-id="NWGZ-1899-12-23-a-i0021" class="csl-entry">Letters and Essays. (1899, December 23). <i>Northern Weekly Gazette</i>, 2. British Library (BL). https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021</div>
+</div><a href="https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021" target="_blank" rel="noopener noreferrer">→ link</a></div></div>
