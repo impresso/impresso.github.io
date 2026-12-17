@@ -1,1 +1,2 @@
-<a href="{{ "/blog" | absolute_url}}/{{category}}">{{category}}</a>
+{% assign category_url = "/blog/" | append: category %}
+<a href="{{ category_url | relative_url }}">{{category}}</a>

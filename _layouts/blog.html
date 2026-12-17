@@ -21,7 +21,7 @@ layout: page
     {% assign category_posts = site.posts | where: "categories", category %}
     {% if category_posts.size == 0 %}{% continue %}{% endif %}
     <li class="nav-item ">
-      <a class="nav-link {% if page.url == category_url %} active {% endif %}" href="{{ category_url | absolute_url }}">
+      <a class="nav-link {% if page.url == category_url %} active {% endif %}" href="{{ category_url | relative_url }}">
         {{ category }}
         <span class="badge rounded-pill {% if page.url == category_url %} text-bg-dark {% else %} text-bg-light {% endif %}">{{ category_posts | size}}</span>
       </a>
