@@ -43,27 +43,55 @@ You can explore Impresso without an account. What you can read, listen to or dow
 
 ## Can I use Impresso in the classroom? {#can-i-use-impresso-interface-in-the-classroom}
 
-### Of course! With the same restrictions as for other uses. Impresso is already being used in a variety of educational settings, we would be very happy to hear about your experience!
+### Yes. For classroom activities, choose public-domain material or protected material that explicitly permits Educational Use. Check that your students can open the items you assign.
 
-<p>All material restrictions apply equally in a teaching context, please see the <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use page</a>. It could be a good opportunity to introduce legal matters related to primary sources and research data to the students.</p><p><b>Further reading</b> For more insight into educational material related to Impresso you can refer to the following sources:</p><ul><li><a href='https://ranke2.uni.lu/u/archival-digital-turn/'>Ranke.2 lesson “The digitisation of newspapers: how to turn a page”: Bunout, Estelle, and Marten Düring. “The Digitisation of Newspapers: How to Turn a Page.” In <i>From the Archival to the Digital Turn · Ranke.2.</i></a></li><li><a href='https://doi.org/10.1080/01615440.2024.2344004'>Düring, Marten, Estelle Bunout, and Daniele Guido. “Transparent Generosity. Introducing the Impresso Interface for the Exploration of Semantically Enriched Historical Newspapers.” Historical Methods: A Journal of Quantitative and Interdisciplinary History, June 14, 2024, 35–55.</a></li><li><a href='https://impresso-project.ch/assets/impresso-challenges-1.2.3.pdf'>Learn Impresso with the Impresso Challenges</a></li><li><a href='https://www.youtube.com/@impressoproject978'>Impresso Project Youtube channel</a></li></ul>
+<p>For example, if you plan to discuss a scanned page, check access to the scan itself. Students may have different permissions from yours. Share the Impresso link so that each student can open the item with their own account where required.</p>
+<p>See <a href='https://impresso-project.ch/app/terms-of-use'>section 7 of the Terms of Use</a> for permitted uses.</p>
+<p><b>Teaching resources</b></p>
+<ul>
+  <li><a href='https://impresso-project.ch/assets/impresso-challenges-1.2.3.pdf'>Impresso Challenges</a> offers practical exercises for exploring the Web App.</li>
+  <li><a href='https://ranke2.uni.lu/u/archival-digital-turn/'>The Digitisation of Newspapers: How to Turn a Page</a> introduces the choices involved in digitising newspapers.</li>
+  <li><a href='https://www.youtube.com/@impressoproject978'>Impresso video tutorials</a> demonstrate research workflows.</li>
+  <li><a href='https://doi.org/10.1080/01615440.2024.2344004'>Transparent Generosity</a> discusses the design of the Impresso interface.</li>
+</ul>
 
 ## What about copyrights? {#what-are-the-copyrights}
 
-### Newspapers accessible through the Impresso interface are governed by varying copyright conditions, which are determined at the issue level for each newspaper.
+### Check the copyright status and permitted uses of the material you want to use. Being able to view an item in Impresso does not automatically give you permission to redistribute it.
 
-<p>These conditions specify how users may access and utilize the content, and they are essential to understand for responsible usage of the platform.</p><p>Most newspapers in the Impresso collection are available for free personal and academic use, as outlined in the ‘Personal and Academic Use’ section of the <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a>. Additionally, some newspapers are in the public domain, meaning they are not subject to any restrictions. Specifically, newspapers from the National Library of Luxembourg can be used without restriction up to 1877, but from 1878 onwards, they are available only for personal and academic use.</p><p>The specific copyright information for each newspaper can be found in three places on the Impresso platform:</p><ul><li><b>On the individual newspaper page</b>: This page provides details about the copyright status and conditions of use for the entire newspaper.</li><li><b>In exported collections:</b> The CSV file includes the copyright information for each article.</li><li><b>In the search results snippets.</b></li></ul><p>To filter articles based on their copyright status, you can use the 'filter by access rights' option within the platform. This allows you to select articles that fall under specific categories of licenses.</p><p><img src='/assets/images/faqs/access-rights-screen.png'></p>
+<p>Use the <b>Copyright Status</b> filter in search. You can also check the copyright information on an item or in an exported results list.</p>
+<ul>
+  <li><b>Public Domain</b> means that copyright protection has expired or does not apply.</li>
+  <li><b>Protected Domain</b> means that copyright still applies. Check which uses the item allows. These may include <b>Research Use</b>, <b>Educational Use</b> or <b>Personal Use</b>.</li>
+</ul>
+<p>For example, an item available for research may require separate permission for classroom use. If the status is unclear, treat the material as protected and <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a>.</p>
+<p>The <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a>, sections 6–8, also set limits on mass downloading, redistribution and commercial use.</p>
 
 ## What do you mean by ‘Impresso material’? {#what-do-you-mean-by-impresso-material}
 
-### This includes all images, text, metadata, the semantic annotations and the interface.
+### Impresso gives you access to historical sources, information about those sources and the results of automated analysis. Different conditions apply to each.
 
-<p>We distinguish between the following assets:</p><ul><li>newspaper images and text, subject to copyrights (see the rights statements pages).</li><li>newspaper metadata, free for use under a <a href='https://creativecommons.org/licenses/by/4.0/deed.en'>CC BY 4.0 license</a>.</li><li>newspaper metadata, free for use under a <a href='https://creativecommons.org/licenses/by/4.0/deed.en'>CC BY 4.0 license</a>.</li><li>semantic annotations, free for use under a <a href='https://creativecommons.org/licenses/by-sa/4.0/deed.en'>CC BY SA 4.0 license</a> (will be released at the end of the project).</li><li>Impresso interface, including front end design and back end database and system architecture, under a <a href='https://www.gnu.org/licenses/agpl-3.0.en.html'>GNU AGPLv3 license</a> (will be released at the end of the project).</li></ul>
+<ul>
+  <li><b>Archive material</b> includes newspaper scans, images, radio recordings and transcripts. Check the permissions for the material you want to use.</li>
+  <li><b>Metadata</b> describes an item, for example its title, source and publication date. Unless otherwise specified, Impresso makes metadata available under <a href='https://creativecommons.org/publicdomain/zero/1.0/'>CC0 1.0</a>.</li>
+  <li><b>Semantic enrichments</b> include automatically identified names, places and topics. Unless otherwise specified, these are available under <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>, which requires attribution and sharing adaptations under the same terms.</li>
+</ul>
+<p>If you want to reuse Impresso software, check the licence in the relevant <a href='https://github.com/impresso'>Impresso code repository</a>.</p>
 
 ## How shall I cite documents and the project? {#how-can-i-cite-impresso}
 
-### You can cite all Impresso material, in accordance with good scientific practices. Read more below.
+### Open an item and select Cite as. Include the source details, the data owner, the Impresso link and, where available, the archive’s permanent link. If you used Impresso to analyse the material, cite the project as well.
 
-<b>Citing newspaper articles from Impresso</b><p>When citing individual newspaper articles found on Impresso, please include both the traditional citation information (author, title, newspaper, and publication date) along with the URL and the date of access to the digitized version. This ensures that readers know you are referencing a digitized source and allows them to locate the same material.</p><p><b>Example:</b> To cite the article <i>'Sous le joug de l’Office suisse de compensation'</i>, written by Emile Duperrex on November 7, 1950, in the <i>Journal de Genève</i>, accessed via Impresso on September 20, 2024, using the Chicago Manual of Style, the citation would look like:</p><ul><li>Duperrex, Emile. 'Sous le joug de l’Office suisse de compensation.' <i>Journal de Genève</i>, November 7, 1950, p. 7. Available on Impresso: <a>https://Impresso-project.ch/app/issue/JDG-1950-11-07-a/view?p=7&articleId=i0087</a>. Accessed: 20 September 2024.</li></ul><p>Ensure you adjust the citation style based on the standards required by your institution or discipline.</p><b>Citing the Impresso Project</b><p>When referencing the Impresso project itself, please use the following citation format. This is especially relevant when citing the platform in introductions or methodologies in research papers.</p><ul><li>“Impresso - Media Monitoring of the Past II. Beyond Borders: Connecting Historical Newspapers and Radio” (“Impresso”) funded by the Swiss National Science Foundation (SNSF 213585) and the Luxembourg National Research Fund (17498891), <a>https://impresso-project.ch</a></li></ul><p>Additionally, publications on the web app, system architecture, and data publications can be found on the <a href='https://impresso-project.ch/outputs/'>project website</a>.</p>
+<p><b>Newspaper articles</b></p>
+<p>Give the author and article title where available, followed by the newspaper, date and page. Add the archive details and links. Here is an example from the Le Temps archives.</p>
+<blockquote><p>Duperrex, Emile. “Sous le joug de l’Office suisse de compensation.” <i>Journal de Genève</i>, 7 November 1950, p. 7. Le Temps archives. <a href='https://impresso-project.ch/app/issue/JDG-1950-11-07-a/view?p=7&amp;articleId=i0087'>View in Impresso</a>. Accessed 20 September 2024.</p></blockquote>
+<p><b>Radio broadcasts</b></p>
+<p>Give the episode title, programme, broadcast date and archive. If you refer to a particular passage, add its timestamp.</p>
+<blockquote><p>“Les ravages de la grippe et comment s’en protéger.” <i>Le téléphone sonne</i>, 21 September 1995. Institut national de l’audiovisuel (INA). <a href='https://impresso-project.ch/app/audio-content-item/TelSonne-1995-09-21-a-i0001'>View in Impresso</a>. Accessed 18 December 2026.</p></blockquote>
+<p>Check any conditions the data owner places on quotations. <a href='https://impresso-project.ch/app/terms-of-use'>Section 9 of the Terms of Use</a> includes specific guidance for INA recordings.</p>
+<p><b>The Impresso project</b></p>
+<blockquote><p><a href='https://impresso-project.ch/'>Impresso – Media Monitoring of the Past II. Beyond Borders: Connecting Historical Newspapers and Radio</a>. Funded by the Swiss National Science Foundation (SNSF 213585) and the Luxembourg National Research Fund (17498891).</p></blockquote>
+<p>If you used a particular dataset or method, see the <a href='https://impresso-project.ch/outputs/'>project publications</a> for references.</p>
 
 ## Can I download metadata, text and images? {#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts}
 
