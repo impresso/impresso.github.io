@@ -60,15 +60,70 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## How does image search work? {#how-does-the-image-search-work}
 
-### The image search feature on the Impresso platform allows users to search for images by querying their captions. This means you can find images by searching the text associated with them, such as descriptions or titles, within the collection.
+### You can search for images using words in their captions or find visually similar images using an example from the Impresso corpus. You can also filter images by their characteristics and publication context.
 
-<p>Note that these captions were identified during the OCR process. Again, OCR quality variabilities determine the reliability of their detection and transcription.</p><p>Additionally, the platform offers a secondary feature that enables users to search for images based on visual similarity. This capability is made possible through advanced deep learning techniques developed in collaboration with our colleague <a href='https://profile.benoitseguin.net/'>Benoit Seguin</a>. By applying these techniques to the large-scale image collection in our corpus, we generated unique visual signatures for each recognized image. These visual signatures are then used to search and retrieve similar images across the entire collection.</p><p><b>Usage example</b> To use the image search feature, navigate to the Image Search tab. You can search within the captions of detected images or pictures. When you select an image from the results, all visually similar images in the corpus will be displayed.</p><p><img src='/assets/images/faqs/image-search-screen.png'></p><p>Due to technical limitations, the image search has fewer filters than the full-text search: results can be sorted by newspaper title, publication date and whether the images appear on the front page.</p><p><b>Further reading</b> For a deeper understanding of the technology behind the image search feature, you can refer to the following resource:<ul><li><a href='https://infoscience.epfl.ch/record/261212'>Seguin, Benoit L. A. “Making Large Art Historical Photo Archives Searchable.” 2018.</a></li></ul></p>
+<p><b>Searching image captions</b></p>
+<p>Open <a href='https://impresso-project.ch/app/search/images'>Search Images</a>, enter one or more words and press Enter. Impresso searches the captions of images detected on newspaper pages. The results summary refers to the caption as the <b>title</b>.</p>
+<p>For example, search for <i>tour Eiffel</i>. The two illustrations below mention the Eiffel Tower in their shared caption, even though neither shows the tower itself. Conversely, a picture of the tower may be missing from your results if its caption is missing, uses different words or contains errors introduced by optical character recognition (OCR).</p>
+<p><img src='/assets/images/faqs/image-captions-2x.png' alt='Search Images results for tour Eiffel showing two illustrations from La Dépêche and the View similar images buttons.'></p>
 
-## Why does the image search have limited filters? {#why-does-the-image-search-have-limited-filters}
+<p><b>Finding visually similar images</b></p>
+<p>Select <b>View similar images</b> below a result. Impresso uses a machine learning model to compare the selected image with other images in the corpus. If a caption filter is still active, remove it to include images with different captions.</p>
+<p>This can help you trace the circulation of a photograph or find variations of an illustration. For example, the results below show versions of the same drawing in <i>La Charente</i> and <i>La Dépêche</i>. Other results may share a similar composition without depicting the same subject or coming from the same source.</p>
+<p><img src='/assets/images/faqs/image-similarity-2x.png' alt='A reference image from La Dépêche in the sidebar and a similar drawing published in La Charente six days earlier.'></p>
+<p>To return to a regular image search, click the <b>×</b> next to the reference image in the sidebar.</p>
 
-### Due to technical limitations, the image search has fewer filters than the full-text search: results can be sorted by newspaper title, publication date and whether the images appear on the front page.
+<p><b>Viewing images in context</b></p>
+<p>Where available, select <b>Read content item</b> to see the image in its original newspaper context. If a result shows <b>No access</b>, your account or the access conditions of the source may prevent you from viewing the image.</p>
 
+## Which filters are available in image search? {#why-does-the-image-search-have-limited-filters}
 
+### You can filter images by publication date, media source, appearance on the front page and characteristics of the images themselves. Some full-text search filters do not apply to images.
+
+<p><b>Filtering by publication context</b></p>
+<p>Use <b>Publication date</b> to restrict your search to a particular period and <b>Media source</b> to select one or more newspapers. Switch on <b>Frontpage</b> to see only images published on the front page.</p>
+
+<p><b>Filtering by image characteristics</b></p>
+<p>Expand a filter with the <b>+</b> button to see its options.</p>
+<ul>
+  <li><b>Visual content</b> distinguishes regions classified as <i>Image</i> from those classified as <i>Not an Image</i>.</li>
+  <li><b>Technique</b> distinguishes photographs from other material.</li>
+  <li><b>Communication goal</b> describes the purpose of the image, such as advertising or entertainment.</li>
+  <li><b>Content type</b> describes what the image shows or the form it takes. Examples include portraits, landscapes and caricatures.</li>
+</ul>
+<p>Impresso classifies images automatically. Classifications can be incorrect or missing.</p>
+<p><img src='/assets/images/faqs/image-filters-2x.png' alt='Expanded Visual content, Technique, Communication goal and Content type filters in the image search sidebar.'></p>
+
+<p><b>Combining filters</b></p>
+<p>For example, to find front-page photographs from selected newspapers during a particular period, set the publication date and media source, switch on <b>Frontpage</b> and select <b>Photograph</b> under <b>Technique</b>.</p>
+<p>Image search uses a separate index from full-text search. When you switch search views, check the sidebar for any filters that Impresso has ignored.</p>
+
+<p><b>Sorting results</b></p>
+<p>Use <b>Order By</b> to show the oldest images first (<b>Date ascending</b>) or the newest first (<b>Date descending</b>). When you search for visually similar images, Impresso displays the results by similarity.</p>
+
+## How do I find, listen to and cite a radio broadcast? {#how-do-i-find-listen-to-and-cite-a-radio-broadcast}
+
+### You can search radio transcripts and use the Media type filter to show only radio broadcasts. Sign in to open a broadcast. Access to the transcript and permission to play the recording may differ.
+
+<p><b>Finding radio broadcasts</b></p>
+<p>Enter a keyword in <a href='https://impresso-project.ch/app/search'>Search Text</a> and press Enter. For example, search for <i>grippe</i> to find discussions of influenza on French-language radio.</p>
+<p>Expand <b>Media type</b>, tick the box next to <b>radio broadcast</b> and select <b>Apply</b>. Clicking the label itself opens a panel with more information.</p>
+<p><img src='/assets/images/faqs/radio-filter-2x.png' alt='Media type filter with radio broadcast ticked and the Apply button below.'></p>
+<p>Use the date and <b>Media source</b> filters to narrow the results to a particular period or programme. To see which programmes and years are available, open <a href='https://impresso-project.ch/app/sources'>Explore → Sources</a>.</p>
+<p><img src='/assets/images/faqs/radio-results-2x.png' alt='Search results for grippe restricted to radio broadcasts, showing a result from Le téléphone sonne with its date, listening time and archive.'></p>
+
+<p><b>Listening and following the transcript</b></p>
+<p>Open a broadcast from the results. For example, <a href='https://impresso-project.ch/app/audio-content-item/TelSonne-1995-09-21-a-i0001'>Les ravages de la grippe et comment s’en protéger</a> is an episode of <i>Le téléphone sonne</i> broadcast on 21 September 1995 and provided by the Institut national de l’audiovisuel (INA).</p>
+<p>The <b>Transcript</b> tab shows the available transcription and audio player. <b>Listening time</b> indicates the duration of the recording.</p>
+<p>Select <b>Play</b> to listen to the recording. As the audio plays, the corresponding words in the transcript are highlighted automatically, allowing you to follow the spoken text.</p>
+<p>Conversely, click any word in the aligned transcript to jump to the corresponding point in the recording. You can also use the playback slider to navigate through the broadcast.</p>
+<p>With partial access, you may see the player and read the transcript even if you cannot play the recording.</p>
+
+<p><b>How reliable are the transcripts?</b></p>
+<p>Impresso uses automatic speech recognition (ASR) to convert speech into searchable text. Names and unfamiliar words can be misrecognised, especially when speakers overlap or the recording quality is poor. Before analysing or quoting a passage, check it against the recording whenever possible.</p>
+
+<p><b>Citing a radio broadcast</b></p>
+<p>Open the <b>Cite as</b> tab for citation details. Include the episode title, programme, broadcast date, archive and a link to the item. If you refer to a particular passage, add its timestamp. See the <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#how-can-i-cite-impresso'>guidance on citing Impresso material</a> for examples and conditions on quotations.</p>
 
 ## How do search modes work? {#how-do-search-modes-work}
 
