@@ -12,7 +12,7 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
 
 <p><b>OCR — Optical Character Recognition</b></p>
 <p>OCR converts the printed characters on a scanned newspaper page into machine-readable text. This makes it possible to search the text, display transcripts and perform automated linguistic analysis.</p>
-<p>OCR output can also include the position of words on the original page. Impresso uses this information, where available, to highlight search terms in the scanned document.</p>
+<p>Impresso aligns sections of the transcript with the corresponding regions on the scanned page (the facsimile). The viewer does not highlight individual search terms on the facsimile.</p>
 
 <p><b>OLR — Optical Layout Recognition</b></p>
 <p>OLR identifies the layout and structure of a scanned page. It helps distinguish columns, headlines, paragraphs, illustrations and other elements.</p>
