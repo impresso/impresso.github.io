@@ -4,16 +4,84 @@ lang: en
 order: 7
 ---
 
-The **inspect and compare** tools show how a term, a collection, or a set of results changes over time, and how two collections differ from each other.
+**Inspect & Compare** helps you explore the composition of search results and collections. You can examine their distribution over time, compare sources and semantic annotations, and identify content items shared by two result sets.
 
 ## What is Inspect & Compare? {#what-compare-and-inspect}
 
-### The Inspect & Compare page allows you to examine large sets of articles based on metadata (such as publication date, language, and newspaper title) and Natural Language Processing (NLP) annotations (like named entities, locations, and topics).
+### Inspect & Compare lets you explore the characteristics of a search result or collection and compare it with another. You can investigate publication dates, media sources, languages, named entities, topics and other metadata.
 
-<p>This feature provides a side-by-side comparison of articles, helping you identify patterns, similarities, and differences within the Impresso corpus. Each article is processed uniformly, allowing for the extraction and comparison of metadata and annotations.</p><p>The “Inspect” view allows you to analyze the metadata and NLP annotations of two collections or queries separately, giving you a snapshot of what is contained within each article set. The “Compare” view highlights the commonalities and differences between two sets of articles, showing the overlap in terms of named entities, topics, and newspaper titles, helping you see where they intersect or diverge.</p><p><b>Further reading</b> For more details on the Inspect & Compare feature, please refer to this article:<ul><li><a href='https://doi.org/10.3390/info12090348'>Düring, Marten, Roman Kalyakin, Estelle Bunout, and Daniele Guido. “Impresso Inspect and Compare. Visual Comparison of Semantically Enriched Historical Newspaper Articles.” Information 12, no. 9 (September 2021): 348.</a></li></ul></p>
+<p><b>Inspect</b></p>
+<p>Use Inspect to examine one set of results or two sets side by side. You can investigate when a subject received the most coverage, which newspapers published the most material about it, and which people, places, organisations and topics appear frequently in the results.</p>
 
-## How to use the Inspect view and the Compare view? {#how-inspect-compare}
+<p><b>Compare</b></p>
+<p>Use Compare to explore how two sets of results overlap. For example, you can investigate which newspapers mentioned two historical figures in the same documents and how often each newspaper mentioned either figure.</p>
 
-### The Inspect & Compare feature allows you to analyze and contrast two collections or query results, offering a detailed view of the similarities and differences between them.
+<p><b>What can I compare?</b></p>
+<ul>
+  <li>Two search queries.</li>
+  <li>Two personal collections.</li>
+  <li>A search query and a personal collection.</li>
+  <li>Two differently filtered subsets of the same collection.</li>
+</ul>
+<p>Open <a href='https://impresso-project.ch/app/compare'>Inspect &amp; Compare</a> directly or select <b>Compare</b> above your search results. From a collection, select <b>Compare with</b>.</p>
 
-<p>Whether you're trying to understand shared themes, overlapping content, or distinct elements, this tool helps provide clarity on how two datasets relate to each other.</p><ul><li><b>Inspect view:</b> This view enables you to analyze the metadata and NLP annotations for two separate collections or queries. It shows how many articles are related to specific newspaper titles, persons, or locations. The middle column highlights items that appear in both collections or queries, providing an overview of shared results. This view helps you gain insights into the composition of a collection or a set of query results.</li><li><b>Compare view:</b> This view focuses on comparing two collections or queries, highlighting overlapping content. It displays shared metadata elements like newspaper titles, named entities, and topics. The comparison can be made in absolute numbers or percentages. You can switch between linear and square root scales for easier comparison of differently sized datasets. This allows you to evaluate how much content is common between two sets, both in raw numbers and proportions.</li></ul><p>Additionally, you can further refine your query using search and filter operations based on topics, named entities, newspaper titles, countries of origin, dates, languages and user-curated collections.</p><p><b>Usage example</b> Suppose you are studying how two historical figures, “Martin Luther” and “Huldrych Zwingli”, were covered in historical newspapers. You can use the Inspect & Compare tool to compare two collections of articles: one related to “Martin Luther” and the other to “Huldrych Zwingli”.</p><p>With the “Inspect” view, you can analyze each collection separately, seeing which newspapers prominently featured each figure and identifying key locations and entities mentioned alongside them. The middle column highlights items that appear in both collections, providing an overview of shared articles or themes. The results across all three columns are ranked by frequency, with yellow highlights revealing the position of corresponding hits, making it easier to spot overlaps at a glance.</p><p><img src='/assets/images/faqs/IC-inspect-screen.png'></p><p>The “Compare” view, on the other hand, allows you to assess the differences between the two collections. Diverging bar charts display discrepancies, highlighting where one figure received more coverage than the other. You can switch between a linear and square root scale to make highly divergent values more legible. Bars can be sorted by the largest overlap in percentage terms or by the absolute number of articles, helping you evaluate how much content is shared or distinct between the two collections.</p><p><img src='/assets/images/faqs/IC-compare-screen.png'></p><p>Both views complement each other: while “Inspect” gives an overview of how enrichments and metadata are distributed across (A), (B), and their intersection, “Compare” focuses on the relative proportions, allowing for a detailed comparison of value distributions.</p><p>By default, only the top 10 results are shown for categories like Persons, Topics, or Locations, but you can explore additional results using pagination. To further analyze the results shared between both collections, you can open the combined view in a search page. Simply click the “Open in Search Page” button, which will display the articles that appear in both collections. This enables you to explore overlapping content in more detail and apply additional filters if needed.</p><p><img src='/assets/images/faqs/IC-results-screen.png'></p><p><b>Further reading</b> For more details on the Inspect & Compare feature, please refer to this article: <ul><li><a href='https://doi.org/10.3390/info12090348'>Düring, Marten, Roman Kalyakin, Estelle Bunout, and Daniele Guido. “Impresso Inspect and Compare. Visual Comparison of Semantically Enriched Historical Newspaper Articles.” Information 12, no. 9 (September 2021): 348.</a></li></ul></p>
+<p><b>Further reading</b></p>
+<p>Düring, Marten, Roman Kalyakin, Estelle Bunout and Daniele Guido (2021). <a href='https://doi.org/10.3390/info12090348'>Impresso Inspect and Compare. Visual Comparison of Semantically Enriched Historical Newspaper Articles</a>.</p>
+
+## How do I use the Inspect and Compare views? {#how-inspect-compare}
+
+### Enter a query on each side to examine two sets of results. Inspect shows their characteristics separately and displays their intersection. Compare uses bar charts to show how shared characteristics are distributed across the two sets.
+
+<p><b>Example — Comparing coverage of Martin Luther and Huldrych Zwingli</b></p>
+<ol>
+  <li>Open <a href='https://impresso-project.ch/app/compare'>Inspect &amp; Compare</a>.</li>
+  <li>Enter <i>Martin Luther</i> in query <b>A</b> and press Enter.</li>
+  <li>Enter <i>Huldrych Zwingli</i> in query <b>B</b> and press Enter.</li>
+  <li>Use <b>Refine</b> on either side to add filters as needed.</li>
+</ol>
+<p><a href='https://impresso-project.ch/app/compare?left=ChcIARACGAcgASoNTWFydGluIEx1dGhlcg==&amp;right=ChoIARACGAcgASoQSHVsZHJ5Y2ggWndpbmdsaQ=='>Open this example in Impresso</a>.</p>
+<p>Check whom the results refer to. A keyword search for <i>Martin Luther</i> may also retrieve material about Martin Luther King. Where available, use the <b>Person</b> filter to distinguish between identified individuals.</p>
+
+<p><b>Using Inspect</b></p>
+<p>You can start with a single query. Once you have entered both queries, read the three columns from left to right.</p>
+<ul>
+  <li><b>A</b> shows all items matching the first query.</li>
+  <li><b>The middle column</b> shows items matching both queries, also called the <a href='https://impresso-project.ch/faq/inspect-and-compare/#what-is-the-intersection-in-inspect-and-compare'>intersection</a>.</li>
+  <li><b>B</b> shows all items matching the second query.</li>
+</ul>
+<p><img src='/assets/images/faqs/inspect-years-2x.png' alt='Inspect showing the Martin Luther query on the left, results in common in the middle and the Huldrych Zwingli query on the right, with publication year charts.'></p>
+<p>In each publication year chart, <b>SUM</b> shows the number of matching content items per year. Select <b>%</b> to see what proportion of all content items published that year match the query.</p>
+<p>Below the charts, explore media sources, languages, countries, persons, locations, topics and other characteristics. Each column ranks values independently, so a newspaper can appear in a different row in each column.</p>
+<p><img src='/assets/images/faqs/inspect-sources-2x.png' alt='Media sources in the three Inspect columns. Die Tat appears second for query A and first for the intersection and query B.'></p>
+<p>Select <b>Open in search page</b> above any column to examine its underlying results and refine them further.</p>
+
+<p><b>Using Compare</b></p>
+<p>Select <b>Compare A &amp; B</b> to display diverging bar charts. The charts focus on values found among the shared items. For each value, the blue bar on the left shows the count for A and the red bar on the right shows the count for B. The hatched sections mark the items in both sets.</p>
+<p><img src='/assets/images/faqs/compare-bars-2x.png' alt='Country and language charts comparing item counts in A and B. Hatching near the centre marks results in common.'></p>
+
+<p><b>Changing the scale and sort order</b></p>
+<p><img src='/assets/images/faqs/compare-controls-2x.png' alt='Compare controls with Square root scale and Absolute intersection sorting selected.'></p>
+<p>With <b>Linear</b>, bar lengths are proportional to the counts. <b>Square root</b> makes smaller values easier to see when the counts differ greatly. Changing the scale leaves the counts unchanged.</p>
+<ul>
+  <li><b>Absolute intersection</b> ranks values by the number of items matching both queries.</li>
+  <li><b>Total intersection span in %</b> ranks values by the relative importance of the shared items on each side. This changes the order of the bars. The labels still show counts.</li>
+</ul>
+<p>Select <b>More</b> to display additional values where available.</p>
+
+## What does the intersection in Inspect & Compare mean? {#what-is-the-intersection-in-inspect-and-compare}
+
+### The intersection contains the content items that match both queries or belong to both collections. Two sets can share a newspaper, person or topic without sharing any documents.
+
+<p><b>Example</b></p>
+<p>Suppose you search for <i>Martin Luther</i> in query A and <i>Huldrych Zwingli</i> in query B. For one newspaper, 100 articles match A, 40 match B and 10 match both.</p>
+<p>The intersection for that newspaper contains <b>10 articles</b>. They already count towards each query’s total. Together the searches retrieve 100 + 40 − 10 = <b>130 distinct articles</b> from the newspaper.</p>
+
+<p><b>Shared documents and shared characteristics</b></p>
+<p>Another newspaper might publish separate articles about Luther and Zwingli without mentioning both in the same article. It can appear in both outer columns of Inspect while contributing no items to the middle column. The same distinction applies to persons, locations, organisations and topics.</p>
+
+<p><b>Understanding the percentage-based sorting</b></p>
+<p>In the first newspaper, the ten shared articles represent <b>10%</b> of the 100 articles matching A and <b>25%</b> of the 40 matching B.</p>
+<p><b>Total intersection span in %</b> adds these two percentages to rank the newspaper against others. The resulting score of 35 gives more weight to overlap that accounts for a large share of either side. It does not mean that 35% of the 130 distinct articles match both queries.</p>
+
+<p><b>Exploring shared documents</b></p>
+<p>Select <b>Open in search page</b> in the middle column to examine the items that match both queries.</p>
