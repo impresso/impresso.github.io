@@ -68,15 +68,63 @@ Poor OCR results can affect the accuracy of subsequent processes like named enti
 
 ## What is text reuse and what can I do with it? {#text-reuse}
 
-### Text reuse detection refers to the automated identification of repeated text passages within a corpus, such as copies of the same article published across different newspapers.
+### Text reuse occurs when the same or similar wording appears in different documents. Impresso automatically identifies repeated passages and groups them into clusters, allowing you to investigate how texts circulated, changed and reappeared over time.
 
-<p>Newspaper collections often contain multiple instances of the same article, either identical or slightly modified (e.g., advertisements, event listings, news articles). Text reuse detection helps identify these duplicates and organize them into clusters of related text passages. These clusters can vary in nature:</p><ul><li>They may group together articles which contain identical or very similar text segments. Differences can be caused by OCR errors or slight variations, such as edits by journalists.</li><li>They may include portions of text following similar templates, such as horoscopes, advertisements, or syndicated columns.</li></ul><p><b>Why did we apply text reuse to the Impresso collection?</b> Applying text reuse detection to the Impresso collection provides several benefits:</p><ol><li>Identifying and filtering out duplicate documents before further analysis (e.g., topic modeling).</li><li>Studying the virality and spread of news across different regions.</li><li>Understanding the flow of information, both nationally and internationally.</li><li>Allowing users to discover which parts of their collections are subject to text reuse (e.g., famous speeches or national constitutions).</li></ol><p><b>Text reuse view:</b> The <a href='https://impresso-project.ch/app/text-reuse'>text reuse interface</a> consists of a search and filter pane on the left and three main tabs in the center. Here's an overview of the different tabs:</p><ol><li><b>Overview tab:</b> This tab provides a high-level view of the search or filtering results. It displays the distribution of semantic enrichments (such as topics, languages, and named entities) and metadata.</li><p><img src='/assets/images/faqs/TR-overview-screen.png'></p><li><b>Statistics tab:</b> The Statistics tab visualizes various text reuse metrics, such as passage counts over time, cluster sizes, and lexical overlap between newspapers. This distant reading tool provides line charts and matrix views, allowing users to explore trends across different time periods, newspapers, or other dimensions.</li><p><img src='/assets/images/faqs/TR-statistics-screen.png'></p><li><b>Passages tab:</b> The Passages tab supports close reading by listing all text reuse clusters related to the query. You can sort passages by criteria such as date, lexical overlap, cluster size, or time span. You can also compare different passages side by side, with differences highlighted, to analyze how they have been modified over time (e.g., editorial changes or OCR errors). This tab is ideal if you want to explore individual examples of text reuse in detail.<p><img src='/assets/images/faqs/TR-passages-screen.png'></p></li></ol><p><b>Further reading</b> For more details on the Impresso’s text reuse interface, please refer to the following paper:</p><ul><li><a href='https://www.frontiersin.org/articles/10.3389/fdata.2023.1249469'>Düring, Marten, et al. Impresso text reuse at Scale. An Interface for the Exploration of text reuse Data in Semantically Enriched Historical Newspapers. Frontiers in Big Data 6 (2023).</a></li></ul> 
+<p><b>What counts as text reuse?</b></p>
+<p>Historical newspapers frequently published material that had already appeared elsewhere. Examples include news agency reports, articles from other newspapers, political speeches, official announcements, advertisements, literary works and quotations.</p>
+<p>The repeated text may comprise an entire article or only a few sentences. Versions may differ because of additions, omissions, editorial changes or errors introduced during digitisation.</p>
 
-## How did you detect text reuse? {#how-text-reuse-applied}
+<p><b>What are passages and clusters?</b></p>
+<p>A <b>passage</b> is a section of text that shares wording with another text. A <b>cluster</b> groups passages that Impresso has identified as related through text reuse. For example, if three newspapers publish versions of a news report, Impresso may identify three passages belonging to one cluster.</p>
 
-### For text reuse detection in the Impresso collection, we used the open-source software <a href='https://github.com/dasmiq/passim'>passim</a> to detect and analyze repeated content across the corpus.
+<p><b>What can I investigate?</b></p>
+<ul>
+  <li>Trace the circulation of news across newspapers and regions.</li>
+  <li>Compare different versions of a report.</li>
+  <li>Investigate which newspapers frequently share content.</li>
+  <li>Identify recurring material in a collection and assess how much it influences your search results.</li>
+</ul>
 
-<p>This was done in two main steps:</p><ol><li>Boilerplate Detection: First, passim was used to detect boilerplate content, which refers to repetitive text within the same newspaper (e.g., repeated phrases or template sections over a month). Boilerplate content was filtered out to reduce noise and ensure a more accurate identification of actual text reuse across different newspapers.</li><li>Text reuse Detection: After removing the boilerplate text, the entire corpus—comprising 134 newspapers—was processed, resulting in approximately 8 million text reuse clusters and 22 million passages. Each cluster represents instances of text reuse across different publications.</li></ol><p>Once passim detected the text reuse clusters, we further enriched the data by adding the following key information for each cluster:<ul><li><b>Size:</b> The number of passages included in a cluster.</li><li><b>Lexical overlap:</b> The percentage of unique tokens (words) shared between the passages, with the text normalized (lowercased and punctuation removed).</li><li><b>Time span:</b> The time window covered by the documents in the cluster, measured in days. This is the difference between the publication date of the oldest and the most recent content in the cluster.</li></ul></p><p>These enriched details can be used as filters when exploring the text reuse clusters on the Impresso platform, providing users with additional insights into the scope and characteristics of reused content. You can browse the clusters at <a href='https://impresso-project.ch/app/text-reuse/clusters?p=1&sq='>text reuse clusters page</a>.</p><p><b>Further reading</b> For more information on text reuse and the tools used in its detection, explore the following resources.<ul><li><a href='https://www.frontiersin.org/articles/10.3389/fdata.2023.1249469'>Düring, Marten, et al. Impresso text reuse at Scale. An Interface for the Exploration of text reuse Data in Semantically Enriched Historical Newspapers. Frontiers in Big Data 6 (2023).</a></li><li><a href='https://doi.org/10.46430/phen0092'>Romanello, Matteo, and Simon Hengchen. Detecting text reuse with passim. The Programming Historian, 2020.</a></li><li><a href='https://github.com/dasmiq/passim'>Passim GitHub Repository. </a></li></ul></p>
+<p><b>Exploring text reuse in Impresso</b></p>
+<p>Open <a href='https://impresso-project.ch/app/text-reuse'>Text Reuse</a> and enter search terms or apply filters. For example, <a href='https://impresso-project.ch/app/text-reuse?p=1&amp;sq=CgIYAgoOEAIYByABKgZncmlwcGUKEAgCEAIYByABKgZ2YWNjaW4=&amp;sort=date'>search for <i>grippe</i> while excluding <i>vaccin</i></a> to explore French reports on influenza.</p>
+<p><b>Overview</b> summarises characteristics of your results, including newspapers, countries, languages, topics and named entities.</p>
+<p><img src='/assets/images/faqs/reuse-overview-2x.png' alt='Overview of passages containing grippe and excluding vaccin, grouped by newspaper, country and language.'></p>
+<p><b>Clusters</b> shows one result for each matching cluster. <b>Passages</b> lists individual matching passages and lets you <a href='https://impresso-project.ch/faq/text-reuse-filters/#how-to-compare-text-reuse-passages'>compare them with other passages in the same cluster</a>.</p>
+<p><img src='/assets/images/faqs/reuse-passages-2x.png' alt='Passages from 1832 and 1833 with their cluster sizes, lexical overlap, time spans and comparison buttons.'></p>
+
+<p><b>Interpreting the results</b></p>
+<p>A shared passage does not establish that one newspaper copied directly from another. Both may have used a common source, such as a news agency report. The earliest occurrence in Impresso may also be later than the original publication.</p>
+<p>For further reading, see Düring et al. (2023), <a href='https://doi.org/10.3389/fdata.2023.1249469'>Impresso Text Reuse at Scale</a>.</p>
+
+## How does Impresso detect text reuse? {#how-text-reuse-applied}
+
+### Impresso uses Passim, an open-source tool, to identify passages with similar wording across historical newspapers. Passim can detect matches despite some textual variation and OCR errors. It groups related passages into clusters.
+
+<p><b>How does the detection work?</b></p>
+<p>Comparing every passage with every other passage would be computationally expensive. Passim first identifies promising matches using short sequences of words shared between documents. It then aligns the surrounding text to determine how far each match extends.</p>
+
+<p><b>Filtering recurring material</b></p>
+<p>In the original Impresso text reuse study, a preliminary step identified material repeated within the same newspaper over a one-month period. The researchers excluded items containing this recurring material, known as <i>boilerplate</i>, to reduce repetitive matches. Examples include standardised notices and recurring announcements.</p>
+
+<p><b>Describing clusters</b></p>
+<p>Impresso adds three measures that you can use to filter results.</p>
+<ul>
+  <li><b>Cluster size</b> counts the passages in the cluster.</li>
+  <li><b>Lexical overlap</b> indicates how much vocabulary the passages share.</li>
+  <li><b>Time span</b> measures the days between the earliest and latest publication dates.</li>
+</ul>
+
+<p><b>What are the limitations?</b></p>
+<p>OCR errors, spelling differences, extensive rewriting and incorrect article segmentation can prevent matches. Conversely, similar wording in unrelated documents may produce misleading matches.</p>
+<p>Because Passim relies on shared wording, it is less suited to identifying translations or paraphrases that convey the same information in substantially different words.</p>
+<p>Text reuse data covers a subset of the Impresso corpus. A text may have been reproduced elsewhere even if Impresso finds no match.</p>
+
+<p><b>Further reading</b></p>
+<ul>
+  <li>Düring et al. (2023), <a href='https://doi.org/10.3389/fdata.2023.1249469'>Impresso Text Reuse at Scale</a>.</li>
+  <li>Romanello and Hengchen, <a href='https://doi.org/10.46430/phen0092'>Detecting Text Reuse with Passim</a>.</li>
+  <li><a href='https://github.com/dasmiq/passim'>Passim on GitHub</a>.</li>
+</ul>
 
 ## How did you detect press agencies? {#how-detect-press-agencies}
 
