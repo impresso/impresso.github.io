@@ -64,17 +64,18 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 <p>Ngram trends are calculated on aggregated word frequencies, which means that some advanced search filters available in other parts of the Impresso Web App are not supported on this page.</p>
 
-## Why are search filters limited on search results? {#how-search-work-with-search-filters}
+## Why are some of my search filters ignored? {#how-search-work-with-search-filters}
 
-### Some search filters are only available for specific types of searches, such as image search or text reuse.
+### Some filters are specific to particular search tools. When you switch between tools, Impresso may ignore filters that the current tool does not support. Ignored filters do not restrict your search results.
 
-<p>If you applied filters related to Search Image or Text Reuse, they may not work in the general search results page because these filters are specific to those tools.</p>
-
-<p>To use image-specific filters, go to the <strong>Search Images</strong> page in the Impresso Web App. These filters are only supported there.</p>
-
-<p>To use text reuse filters, open the <strong>Text Reuse</strong> page in the Impresso Web App. Filters related to text reuse analysis are limited to this section.</p>
-
-<p>General search results currently support only the standard search facets and filters available for content item transcript searches.</p>
+<p>Different search tools work with different types of data. For example, image search lets you filter images by their visual characteristics, while text reuse analysis lets you filter groups of matching passages by their size or similarity.</p>
+<p>When you switch to another search tool, you may see a warning that some filters have been ignored. To see which filters were ignored, follow these steps.</p>
+<ol>
+  <li>Click the information icon next to the warning.</li>
+  <li>Expand <b>Details</b> to see the list of ignored filters.</li>
+</ol>
+<p>If a filter is essential to your research, return to the search tool that supports it. Otherwise, you can remove it and continue working with the remaining filters.</p>
+<p>Keep this in mind when comparing result counts across different search tools. The same set of visible filters may produce different results because only the supported filters are applied.</p>
 
 ## What is the difference between SUM and %? {#relative-vs-absolute-year-graph}
 
@@ -108,6 +109,24 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## How do search modes work? {#how-do-search-modes-work}
 
-### Choose the search mode that best matches how you want to explore the corpus. Switching modes changes how your query is processed without losing your active dataset filters.
+### Use Keywords to search for particular words or phrases, Semantic to find passages with similar meanings, and Prompt to get help formulating your search. You can use Keywords without an account. Semantic and Prompt require you to sign in.
 
-Keywords performs exact text and Boolean matching against original digitized documents, making it ideal for named entities, specific phrases, or precise archival references. Semantic uses vector AI to search by concept and meaning, retrieving contextually relevant passages even when exact historical terminology varies. Prompt connects directly with the Barista Agent to let you ask complex research questions, generate query expansions, or receive guided assistance with your search criteria.
+<p><b>Keywords</b></p>
+<p>Use <b>Keywords</b> when you know which words or phrases you want to find. You can combine keywords using AND, OR and NOT and narrow your results with filters.</p>
+<p>For example, search for <i>grippe espagnole</i> to investigate how French-language newspapers referred to the Spanish flu.</p>
+<p>Keyword searches rely on the machine-readable text of newspapers and radio transcripts. Historical spelling variations, optical character recognition (OCR) errors and automatic speech recognition (ASR) errors can prevent you from finding relevant items.</p>
+
+<p><b>Semantic</b></p>
+<p>Use <b>Semantic</b> when you are interested in a concept or idea that may be expressed in different words.</p>
+<p>For example, you could search for <i>measures taken to prevent the spread of infectious diseases</i> to explore passages discussing quarantine, school closures or other public health measures.</p>
+<p>Semantic search uses computational models to identify similarities in meaning between your query and passages in the corpus. Relevant passages may contain none of the exact words in your query. Conversely, some results may be only loosely related to your research question.</p>
+
+<p><b>Prompt</b></p>
+<p>Use <b>Prompt</b> when you would like help developing a search strategy. You can describe your research interests in everyday language and ask Impresso’s AI assistant, Barista, to suggest search terms or help refine your query.</p>
+<p>For example, you could ask Barista the following question.</p>
+<blockquote><p>Which French and German search terms could I use to investigate public reactions to the Spanish flu in Switzerland between 1918 and 1920?</p></blockquote>
+<p>Review the suggested terms and filters before using them. AI-generated suggestions can contain errors or overlook historical terminology.</p>
+<p>Prompt is available when the Barista service is enabled.</p>
+
+<p><b>Switching between search modes</b></p>
+<p>Select a different mode above the search field to change how you enter your next query. Switching modes alone does not clear your existing keyword filters. Check the active filters when starting a new search, as they may affect your results.</p>
