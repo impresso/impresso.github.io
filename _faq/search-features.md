@@ -14,19 +14,62 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## What do ngrams show? {#what-are-ngram}
 
-### Ngrams in the Impresso web app display the frequencies of keywords' occurrences within the Impresso collection over a timeline. This count is calculated for each year and reflects the number of times a keyword appears, without grouping these occurrences by article.
+### The Ngram Viewer shows how frequently individual words occur in the Impresso corpus over time. It displays their yearly frequency per million tokens, allowing you to compare periods with different amounts of digitised material.
 
-<p>The ngram viewer visualizes n consecutive tokens (e.g., unique keywords). Currently, the platform supports unigrams, which represent single words, but it will soon expand to include bigrams, representing two consecutive keywords (e.g., 'Spanish flu').</p><p>The process of generating ngrams involves several steps:<ol><li><b>Tokenization:</b> All items in the collection, such as articles, advertisements, and obituaries, are broken down into unique words (tokens).</li><li><b>Stop words removal:</b>Non-essential words like prepositions and articles (e.g., le, la, les, der, die, das) are removed to focus on meaningful keywords.</li><li><b>Normalization:</b> Our SOLR IR engine applies language-specific spelling normalizations to the words (e.g. removing diacritics “Zürich” and “Zurich” are considered the same).</li><li><b>Filtering:</b> The token count can be refined using standard search filters, such as date, language, newspaper title, topic, and person.</li></ol></p><p>Limitations: Currently, it is not possible to search for multi-word expressions such as “Spanish flu”.</p><p><b>Usage example</b> To visualize how frequently the term “Europe” appeared in historical newspapers, you can use the <a href='https://impresso-project.ch/app/search/ngrams?sq='>ngram viewer</a> to see its occurrences year by year.</p><p><img src='/assets/images/faqs/ngram-viewer-screen.png'></p><p>The graph shows a timeline of yearly unigram mentions per million tokens (ppm), which helps to track the frequency of a term over time. For instance, a spike in the graph indicates periods when the word was mentioned more frequently.</p>Since the number of tokens in the corpus varies for every year, a relative measure like mentions per million tokens (ppm) allows for meaningful comparisons across different time periods. The formula is:</p><blockquote><b>ppm=Sum_search_token / Total_sum_tokens * 1.000.000</b></blockquote><p>For example, the graph shows a notable spike where the term “Europe” reached 316.488 ppm, meaning it was mentioned 316.488 times per million tokens in that specific year. This suggests a period of increased discussion or references to Europe, likely driven by significant events or heightened public interest.</p><p>However, it’s important to note that in years where the total number of tokens in the corpus is relatively low (less than 1 million), this measure can be skewed. For instance, between January 1, 1738, and December 31, 1740, “Europe” was mentioned 2 times in 2 articles, with a total of 2,811 tokens during this period. Because the corpus size was relatively small, the proportion of mentions led to a high frequency calculation of 711.74 ppm. This spike in the graph doesn’t necessarily indicate a widespread discussion about Europe but rather reflects the lower volume of content, where a few mentions can disproportionately influence the results.</p><p><img src='/assets/images/faqs/ngrams-spike-screen.png'></p><p>It’s helpful to keep in mind that for the majority of years covered, the Impresso corpus contains millions of tokens, making smaller numbers like 2,811 very unusual. In these rare cases, the smaller dataset for certain years can lead to exaggerated spikes in frequency, which may not accurately represent the term’s prominence compared to years with more substantial content.</p><p><b>Further reading</b> For more detailed information on the processing and analysis of word unigrams, you can refer to this interactive e-book with 50 instructional videos and extensive exercises. :<ul><li><a href='https://dlf.uzh.ch/openbooks/statisticsforlinguists/chapter/50/'>Schneider, G. & Lauber, M. (n.d.). Statistics for Linguists: A Patient, Slow-Paced Introduction to Statistics and the Programming Language R.</a></li></ul></p>
+<p>An <i>n-gram</i> is a sequence of one or more consecutive tokens. A unigram consists of a single token, such as <i>grippe</i>, while a bigram consists of two consecutive tokens, such as <i>grippe espagnole</i>.</p>
+<p>The Impresso Ngram Viewer currently supports unigrams. You can compare up to ten unigrams at a time.</p>
 
-<p>You can compare up to 10 unigrams at the same time.</p>
+<p><b>How to use the Ngram Viewer</b></p>
+<ol>
+  <li>Open <a href='https://impresso-project.ch/app/search/ngrams'>Ngrams</a>.</li>
+  <li>Enter a word, such as <i>grippe</i>, in the <b>Enter unigram(s)</b> field and press Enter.</li>
+  <li>Add further words, such as <i>influenza</i> or <i>épidémie</i>, to compare their frequencies.</li>
+  <li>Use the filters on the left to restrict your analysis to particular languages, media sources or periods.</li>
+</ol>
+<p>Each word is represented by a separate colour in the chart.</p>
+<p><img src='/assets/images/faqs/unigram-trends-2x.png' alt='Yearly mentions per million tokens for grippe, influenza and épidémie. The curve for grippe peaks in 1918.'></p>
 
-## Why are search filters limited on ngram trends? {#how-search-ngrams-work-with-search-filters}
+<p><b>What is being counted?</b></p>
+<p>The Ngram Viewer counts individual occurrences of a word. If an article contains the word <i>grippe</i> five times, it contributes five occurrences to the unigram count. In a regular keyword search, the same article would count as one search result.</p>
 
-### Currently, the ngram trends page on the Impresso platform has limited search filtering options.
+<p><b>How is the frequency calculated?</b></p>
+<p>The amount of material available in Impresso varies considerably from year to year. To make frequencies comparable, the Ngram Viewer calculates the number of occurrences per million tokens (ppm).</p>
+<p><b>Frequency in ppm = (number of occurrences ÷ total number of tokens) × 1,000,000</b></p>
+<p>Both counts refer to the same year and the material selected by your filters.</p>
+<p>For example, suppose the word <i>grippe</i> occurs as follows.</p>
+<table class='table table-sm'>
+  <thead><tr><th scope='col'>Year</th><th scope='col'>Count</th><th scope='col'>Tokens</th><th scope='col'>Rate</th></tr></thead>
+  <tbody>
+    <tr><th scope='row'>1918</th><td>500</td><td>10,000,000</td><td>50 ppm</td></tr>
+    <tr><th scope='row'>1919</th><td>600</td><td>20,000,000</td><td>30 ppm</td></tr>
+  </tbody>
+</table>
+<p>Although <i>grippe</i> occurs more often in 1919 in absolute terms, it accounts for a larger share of the text in 1918.</p>
 
-<p>You can use any of the filter facets e.g. for newspapers, collections, or topics. But you cannot directly narrow down results by applying additional keyword queries to filter ngram frequencies.</p> 
+<p><b>How should I interpret peaks?</b></p>
+<p>Be particularly careful when interpreting years for which little material is available. Even a few occurrences can produce a high relative frequency.</p>
+<p>For example, two occurrences in a corpus of only 2,811 tokens correspond to approximately 712 ppm. Such a peak provides little evidence on its own that the word was widely used at the time.</p>
+<p>Changes in newspaper coverage, the languages represented in the corpus and text recognition quality can also influence the observed trends.</p>
+<p>Use <b>See articles</b> to examine the underlying material and investigate how a word was used in context. You can also download the chart data using <b>Download data as JSON</b>.</p>
 
-<p>Ngram trends are calculated on aggregated word frequencies, which means that some advanced search filters available in other parts of the Impresso Web App are not supported on this page.</p>
+<p><b>Further reading</b></p>
+<p>Schneider, G. &amp; Lauber, M. (n.d.). <a href='https://dlf.uzh.ch/openbooks/statisticsforlinguists/chapter/50/'>Statistics for Linguists: A Patient, Slow-Paced Introduction to Statistics and the Programming Language R.</a></p>
+
+## Which filters can I use in the Ngram Viewer? {#how-search-ngrams-work-with-search-filters}
+
+### You can use filters to select the material included in an ngram analysis. However, you cannot use an additional keyword or phrase filter to restrict the texts in which unigram occurrences are counted.
+
+<p>The Ngram Viewer distinguishes between the words you want to count and the material in which you want to count them.</p>
+<ul>
+  <li><b>Enter unigram(s)</b> specifies the words whose frequencies you want to investigate.</li>
+  <li><b>Search filters</b> determine which material is included in the analysis.</li>
+</ul>
+<p>For example, you can investigate how frequently <i>grippe</i> appeared in French-language newspapers published in Switzerland between 1910 and 1930. Enter <i>grippe</i> as your unigram and select the corresponding language, country of publication, media type and date filters.</p>
+<p><img src='/assets/images/faqs/unigram-filters-2x.png' alt='Ngrams filtered to French-language newspapers published in Switzerland from 1910 to 1930.'></p>
+<p>You cannot directly restrict this calculation to articles that also contain the word <i>vaccin</i>.</p>
+<p>Adding <i>vaccin</i> as a second unigram displays its frequency alongside that of <i>grippe</i>. Each word is counted independently.</p>
+<p>If you want to find articles containing both words, use <b>Search Text</b> and combine the two keywords with AND.</p>
+<p>When you switch from a keyword search to the Ngram Viewer, Impresso warns you if an existing keyword or phrase filter cannot be applied.</p>
 
 ## Why are search filters limited on search results? {#how-search-work-with-search-filters}
 
@@ -42,21 +85,87 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## What is the difference between SUM and %? {#relative-vs-absolute-year-graph}
 
-### <b>SUM</b> shows the total number of articles that mention your keyword for each year (absolute frequency). <b>%</b> displays the relative number of articles that mention your keyword, compared to all articles in the Impresso corpus for that year.
+### SUM shows how many content items match your search in each year. % shows what proportion of all content items indexed in Impresso for that year match your search. Use % to compare years with different amounts of available material.
 
-<p>The graph represents the number of articles, not the raw number of times the keyword appears within those articles. For example, if you search for “Einstein”, and the results show 12,681 articles, those articles may contain 18,637 individual mentions of “Einstein”, but the graph only counts the articles themselves. The highest result per year will be shown as a number above the graph.</p> 
+<p>In the <b>Publication Date</b> timeline in Search Text, you can switch between two ways of displaying your results.</p>
+<ul>
+  <li><b>SUM (absolute frequency)</b> shows the number of matching content items in each year.</li>
+  <li><b>% (relative frequency)</b> shows the number of matching content items divided by the total number of content items in Impresso for that year, expressed as a percentage.</li>
+</ul>
+<p>Suppose you search for <i>grippe</i> and obtain the following results.</p>
+<table class='table table-sm'>
+  <thead><tr><th scope='col'>Year</th><th scope='col'>Matching items</th><th scope='col'>All indexed items</th><th scope='col'>Percentage</th></tr></thead>
+  <tbody>
+    <tr><th scope='row'>1918</th><td>200</td><td>10,000</td><td>2%</td></tr>
+    <tr><th scope='row'>1919</th><td>300</td><td>30,000</td><td>1%</td></tr>
+  </tbody>
+</table>
+<p>The SUM view shows more matching items in 1919. The % view shows that a larger proportion of the available material mentioned <i>grippe</i> in 1918.</p>
+<p>The screenshots below show the two views for an actual search for <i>grippe</i> across the corpus.</p>
+<p><img src='/assets/images/faqs/timeline-sum-2x.png' alt='SUM shows the number of items matching grippe each year, with a peak of 6,791 items.'></p>
+<p><img src='/assets/images/faqs/timeline-percent-2x.png' alt='The same search with % selected shows the share of matching items each year, peaking at 1.5%.'></p>
 
-## What is the difference between LINEAR and POWER scale? {#linear-vs-power-scale-year-graph}
+<p><b>What happens when I apply filters?</b></p>
+<p>Your filters determine which items count as matches. The reference total for each year remains the total number of indexed content items for that year.</p>
+<p>For example, if you restrict your search to a particular newspaper, the percentage shows how much of the entire indexed corpus for that year consists of matching items from that newspaper.</p>
 
-### A <b>LINEAR</b> scale increases by a constant amount each step (e.g., +10 articles per year: 10, 20, 30...). A <b>POWER</b> is a scale power (“pow”) scale, similar to linear scales, except an exponential transform is applied to the input domain value before the output range value is computed.
+<p><b>How does this differ from the Ngram Viewer?</b></p>
+<p>The publication date timeline counts content items. An article that mentions <i>grippe</i> five times contributes one matching item.</p>
+<p>The Ngram Viewer counts individual occurrences of the word and expresses their frequency per million tokens.</p>
 
-<p>This means the number of articles per year grows much faster over time compared to linear or quartic trends.</p> 
+## What is the difference between the LINEAR and POWER scales? {#linear-vs-power-scale-year-graph}
+
+### LINEAR displays equal differences in value as equal distances on the vertical axis. POWER makes high peaks stand out more prominently and compresses smaller values. Switching scales changes the appearance of the chart without changing the underlying data.
+
+<p>The publication date timeline offers two vertical scales.</p>
+
+<p><b>LINEAR</b></p>
+<p>Use the linear scale when you want to compare the magnitude of differences between years.</p>
+<p>For example, the increase from 100 to 200 matching items is displayed as the same vertical distance as the increase from 500 to 600 matching items.</p>
+<p><img src='/assets/images/faqs/timeline-sum-2x.png' alt='LINEAR shows the peak for grippe in 1918 alongside smaller peaks in other years.'></p>
+
+<p><b>POWER</b></p>
+<p>Use the power scale when you want to identify particularly pronounced peaks.</p>
+<p>Impresso uses a fourth-power transformation. This makes large values stand out more strongly, while differences between smaller values become harder to distinguish.</p>
+<p><img src='/assets/images/faqs/timeline-power-2x.png' alt='POWER SCALE emphasises the same 1918 peak and compresses the smaller peaks towards the baseline.'></p>
+<p>For example, if one year’s value is half the maximum value in the chart, it reaches half the chart height on a linear scale but only one-sixteenth of the chart height on the power scale.</p>
+
+<p><b>Which scale should I use?</b></p>
+<ul>
+  <li>Choose <b>LINEAR</b> to compare values and assess differences between years.</li>
+  <li>Choose <b>POWER SCALE</b> to identify exceptionally high peaks.</li>
+  <li>Switch between both scales to see how the choice of visualisation affects your interpretation.</li>
+</ul>
+<p>You can use either scale with SUM or %. The choice between SUM and % determines what is measured. The choice between LINEAR and POWER determines how those values are displayed.</p>
 
 ## How can I filter results by transcript length? {#filter-range}
 
-### Transcript length is measured by the number of tokens, which are essentially individual words or symbols in the transcript. The transcript length filter uses a histogram to display the distribution of transcripts according to their length, grouping them into intervals of similar length.
+### Use the Transcript length filter to find shorter or longer content items. The histogram shows how many items fall within different length ranges. Move the sliders to select a range and click Apply.
 
-<p>The x-axis represents the number of tokens (words) in the transcript, while the y-axis indicates the number of transcripts that fall within each length range. For example, if an interval shows 700 tokens with 35 results, it means there are 35 transcripts of approximately 700 words in length.</p><p><img src='/assets/images/faqs/content-length-screen.png'></p><p>By adjusting the sliders on either side of the histogram, you can set a desired length range to filter your search results. Once you've selected the desired range, click “Apply” to narrow down your results based on transcript length. This is particularly useful when you're looking for more detailed or longer pieces, such as feature articles, or shorter pieces like news briefs.</p>
+<p>Transcript length is measured in tokens. For this filter, Impresso counts tokens by splitting the transcript at spaces. The resulting count gives an approximation of the number of words in the text.</p>
+
+<p><b>How to read the histogram</b></p>
+<ul>
+  <li>The horizontal axis represents transcript length in tokens.</li>
+  <li>Each bar represents a range of transcript lengths.</li>
+  <li>The height of a bar indicates how many content items fall within that range.</li>
+</ul>
+<p>Move your pointer over a bar to see its length range and the number of corresponding content items.</p>
+<p><img src='/assets/images/faqs/transcript-interval-2x.png' alt='The highlighted bar represents 3,404 content items with transcripts between 5,629 and 5,829 tokens long.'></p>
+
+<p><b>How to select a length range</b></p>
+<ol>
+  <li>Locate <b>Transcript length</b> in the search filters.</li>
+  <li>Move the left slider to set the minimum length.</li>
+  <li>Move the right slider to set the maximum length.</li>
+  <li>Click <b>Apply</b> to update your search results.</li>
+</ol>
+<p><img src='/assets/images/faqs/transcript-range-2x.png' alt='The right slider sets the maximum length to 52,721 tokens. The Apply button is below the slider.'></p>
+<p>To change an existing restriction, adjust the sliders and click <b>Apply changes</b>. Select <b>Reset</b> to remove the restriction.</p>
+
+<p><b>When is this useful?</b></p>
+<p>If you are looking for extended discussions of a subject, you can exclude very short items such as brief notices. Conversely, restricting your search to shorter transcripts can help you investigate news briefs or other short forms of reporting.</p>
+<p>Keep in mind that transcript length depends on the quality of text recognition and the way documents have been divided into individual content items. A short transcript may also result from incomplete text recognition or incorrect segmentation.</p>
 
 ## How does image search work? {#how-does-the-image-search-work}
 
