@@ -91,3 +91,44 @@ order: 6
 <p>If your search produces too many results, narrow it by publication date, media source, language or other criteria relevant to your research.</p>
 <p>For example, you could create separate collections for individual decades and compare them later.</p>
 <p>If you need to work with particularly large datasets, explore the <a href='https://impresso-project.ch/datalab/'>Impresso Datalab</a> or contact <a href='mailto:info@impresso-project.ch'>info@impresso-project.ch</a>.</p>
+
+## How do I export search results or collections as CSV? {#how-do-i-export-search-results-or-collections}
+
+### You can export search results, selected items or an entire collection as a CSV file for further analysis. The export can include metadata, automatically generated annotations and transcript text, depending on your access permissions.
+
+<p><b>Exporting search results</b></p>
+<ol>
+  <li>Sign in and run a search in <b>Search Text</b>.</li>
+  <li>Refine the results using the available filters.</li>
+  <li>Open <b>Save / Export</b> above the results.</li>
+  <li>Select <b>Export result list as CSV</b>.</li>
+</ol>
+<p>To export only particular items, select them in the results list first. Then open <b>Save / Export</b> and choose <b>Export selected items as CSV</b>.</p>
+<p><img src='/assets/images/faqs/export-options-2x.png' alt='Save / Export menu showing separate CSV options for the selected items and the entire result list.'></p>
+
+<p><b>Exporting a collection</b></p>
+<p>Open <b>Collections</b>, select the collection you want to download and click <b>Export collection</b>.</p>
+
+<p><b>Downloading the file</b></p>
+<p>Impresso prepares the export in the background. Open <b>Tasks</b> to follow its progress. When the task is complete, select <b>Download CSV</b>. Extract the CSV file from the ZIP archive before opening it in a spreadsheet or processing it with Python or R.</p>
+<p><img src='/assets/images/faqs/export-task-2x.png' alt='Example of a completed export in Tasks with the Download CSV button.'></p>
+
+<p><b>What does the CSV contain?</b></p>
+<p>The available fields depend on the material and your permissions.</p>
+<table class='table table-sm'>
+  <thead><tr><th scope='col'>Category</th><th scope='col'>Examples</th></tr></thead>
+  <tbody>
+    <tr><td>Identifiers</td><td>Content item ID, issue ID</td></tr>
+    <tr><td>Publication metadata</td><td>Media source, publication date, country, provider</td></tr>
+    <tr><td>Content</td><td>Title, transcript, language, content type, text length</td></tr>
+    <tr><td>Semantic enrichments</td><td>Persons, locations, organisations, news agencies, topics</td></tr>
+    <tr><td>Digitisation</td><td>Estimated OCR quality</td></tr>
+    <tr><td>Access information</td><td>Copyright status</td></tr>
+  </tbody>
+</table>
+<p>Some fields contain multiple values, such as the persons or topics associated with an article. These may appear as structured JSON data within a single CSV cell.</p>
+<p>The CSV contains text and structured data. It does not include newspaper page scans, image files or audio recordings.</p>
+
+<p><b>Why is some text missing from my export?</b></p>
+<p>You may be able to read a document in the Web App without permission to export its full transcript. Export permissions depend on your user plan and the conditions that apply to the source. Transcripts or annotations may also be missing because they have not been generated for a particular item.</p>
+<p>Check the <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> and the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Impresso corpus overview</a> for details. For bulk access, see <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>Can I download metadata, text and images?</a></p>
