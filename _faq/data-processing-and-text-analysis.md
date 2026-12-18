@@ -220,23 +220,89 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 </ul>
 <p>To report a problem, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
 
-## What is topic modeling ? {#what-is-topic-modeling}
+## What is topic modelling? {#what-is-topic-modeling}
 
-### Topic modeling is a purely data-driven technique that helps identify underlying themes within a collection of texts. It operates under the assumption that each document covers multiple themes, and those themes can be detected through patterns of word usage. In other words, topic modeling uncovers the 'word distributions' that define a particular topic within a collection.
+### Topic modelling is a statistical method that identifies groups of words that frequently occur together in a collection of texts. These groups, called topics, can help reveal recurring themes, subjects and types of content.
 
-<p>Each document in the Impresso corpus may elaborate on multiple topics, and topic modeling helps in identifying and assigning proportions of these topics to individual articles. This results in a soft clustering of the collection, meaning a single article can belong to several topics with varying degrees of relevance. As a data-driven, unsupervised technique, topic modeling provides a way to navigate the vast number of Impresso articles, offering insights into the themes represented in the newspaper corpus. Each article is described by several relevant topics.</p><p>To recommend related articles, we choose articles with the most similar topic distribution.The topics are computed monolingually for German, French and Luxembourgish over the whole Impresso period. The suggested articles may come from different time periods, linked by the shared topics. This is a means to expand your readings and make you aware of related articles that may not have appeared in the results of your initial keyword search. The topic distribution may not be the identical for the suggested similar articles than from article currently displayed, nonetheless main topics must have similar relevance.</p><p><b>Further reading</b> The following resources provide more in-depth explanations of topic modeling.</p><ul><li><a href='https://tedunderwood.com/2012/04/07/topic-modeling-made-just-simple-enough/'>Underwood, Ted. Topic Modeling Made Just Simple Enough. The Stone and the Shell (blog), April 7, 2012.</a></li><li><a href='https://doi.org/10.1037/0033-295X.114.2.211'>Griffiths, Thomas L., Mark Steyvers, and Joshua B. Tenenbaum. Topics in Semantic Representation. Psychological Review, 2007.</a></li><li><a href='https://doi.org/10.1145/2133806.2133826'>Blei, D. M. Probabilistic Topic Models. Communications of the ACM, 2012.</a></li><li><a href='https://www.c2dh.uni.lu/thinkering/nibbling-text-identifying-discourses-europe-large-collection-historical-newspapers-using'>Nibbling at Text: Identifying Discourses on Europe in Historical Newspapers Using Topic Modeling.</a></li></ul> 
+<p>For example, a topic containing the words <i>school</i>, <i>teacher</i>, <i>pupil</i>, <i>examination</i> and <i>university</i> may reflect discussions about education.</p>
+<p>A topic containing <i>price</i>, <i>market</i>, <i>wheat</i>, <i>flour</i> and <i>trade</i> may reflect agricultural markets or commodity prices.</p>
+<p>Researchers do not need to define all these categories in advance. The model learns patterns of word use from the texts.</p>
 
-## How was topic modeling applied to this collection? {#how-topic}
+<p><b>Can a document have several topics?</b></p>
+<p>Yes. An article about the construction of a new school might combine topics associated with education, municipal politics and public expenditure.</p>
+<p>The model estimates the relative contribution of different topics to each document. This allows an item to be associated with several topics to different degrees.</p>
 
-### We generated topic models for French and German language newspapers with the goal of supporting content exploration. These are the topics you see on display in the interface. If you want to do topic modeling on your specific subcollection, we advise you to export your collection and use your preferred topic modeling tool of choice.
+<p><b>Does every topic represent a historical theme?</b></p>
+<p>Some topics reflect recurring subjects, while others capture particular writing styles, newspaper sections, advertisements or recurring text recognition errors.</p>
+<p>To interpret a topic, examine both its characteristic words and the documents associated with it.</p>
 
-<p>For the global topic modeling, we used MALLET and applied the following steps to prepare the data and ease the interpretation of the topics:<ul><li>Language identification</li><li>Part-of-speech tagging to be able to select only nouns and proper nouns for the topic modeling. As nouns are more meaningful in isolation than adjectives or verbs, we do this to improve interpretability of the data-driven topics.</li><li>Lemmatization of inflected word forms into their singular base form. Note that historical spellings ('Bundesraths') in German are not lemmatized unless they are very frequent.</li></ul></p><p>Topic models have been trained on articles which contain a minimum of 10 nouns. In this context, training means the following: Given a set of documents and a predefined number of topics, in our case 100 topics per language, we compute topic-word (the topics) and topic-document (the soft clustering of documents) distributions that give our existing documents a high probability of being sampled. Topic inference: Given a precomputed topic model and a new document, we determine a topic distribution for the document that assigns its observed words a high probability of being sampled by the topic-word distribution.</p><p>Large datasets like ours cannot be easily processed with MALLET, instead we subsample the articles to be able to process them. For the sample, we randomly select about 30% of the articles for French (as we did not have that much of German articles, we did not sample for this language so far).</p><p>MALLET requires us to pre-determine the number of topics it should generate. We set this number to 100. This number is arbitrary but represents our attempt to capture the complexity of the newspaper content without overburdening users by offering too many topics to inspect.</p><p>In the interface, a topic is linked to an article if its proportion is at least 2%. This is to ensure that topics remain distinctive and can indeed serve as search facets.</p><p><b>Further reading</b><ul><li><a href='https://mimno.github.io/Mallet/index'>MALLET Homepage</a></li><li><a href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html'>About Topic Modeling on historical newspapers</a></li></ul></p>
+<p><b>Learn more</b></p>
+<ul>
+  <li><a href='https://tedunderwood.com/2012/04/07/topic-modeling-made-just-simple-enough/'>Underwood, Ted. Topic Modeling Made Just Simple Enough. The Stone and the Shell (blog), April 7, 2012.</a></li>
+</ul>
+<p><b>Methods and research</b></p>
+<ul>
+  <li><a href='https://doi.org/10.1037/0033-295X.114.2.211'>Griffiths, Thomas L., Mark Steyvers, and Joshua B. Tenenbaum. Topics in Semantic Representation. Psychological Review, 2007.</a></li>
+  <li><a href='https://doi.org/10.1145/2133806.2133826'>Blei, D. M. Probabilistic Topic Models. Communications of the ACM, 2012.</a></li>
+  <li><a href='https://www.c2dh.uni.lu/thinkering/nibbling-text-identifying-discourses-europe-large-collection-historical-newspapers-using'>Nibbling at Text: Identifying Discourses on Europe in Historical Newspapers Using Topic Modeling.</a></li>
+</ul>
 
-## Why did we apply topic modeling to Impresso? How can I interpret and read the topics? {#how-to-read-the-topics}
+## How was topic modelling applied to the Impresso corpus? {#how-topic}
 
-### We applied topic modeling to the Impresso interface to help users navigate the vast amounts of digitized newspaper articles. Instead of offering definitive interpretations or classifications, topic models provide a way for users to explore the composition of the corpus and refine their searches.
+### Impresso uses separate topic models for English, French, German and Luxembourgish. Each model contains 100 topics learned from historical newspaper texts. Impresso applies these models to individual content items to support exploration and filtering.
 
-<p>Integrated as facets in the search interface, topics enable users to filter results by selecting relevant themes or excluding unrelated ones, making the search and exploration process more efficient. The topics generated from the entire Impresso collection offer valuable insights into the distribution of themes across the corpus. Since this process is purely data-driven, without relying on predefined categories, it helps uncover the themes present in press articles over time, enhancing the understanding of historical content.</p><p>What makes these topics particularly informative is the specific combination of nouns associated with each theme. For example, if you search for the word “école” (school) you might see in the topic list two different topics that reveal distinct uses of the word:<ol><li>One usage is linked to an educational context, where “école” appears alongside terms like “cours · enseignement · professeur · année” (lessons - teaching - teacher - year). This can reveal discussions about classroom activities, instruction, and the role of teachers within the academic year.</li><li>The second usage reflects an administrative and infrastructural context, where “école” is associated with words such as “conseil · commune · construction · crédit · ville” (council - municipality - construction - loan - city). This can reveal discussions on the development, funding, and management of school infrastructure by local governments and communities.</li></ol></p><p><img src='/assets/images/faqs/topics-example-screen.png'></p><p>This ability to account for the polysemy (multiple meanings) of words is one of the strengths of topic modeling. It helps distinguish between different contexts in which a word might be used, allowing you to better understand how themes evolve and differ within the corpus.</p><p>For more collection-specific topic modeling, you can export your search results and collections as .csv files for further analysis done by yourself.</p>
+<p><b>How were the models trained?</b></p>
+<p>Impresso uses Latent Dirichlet Allocation (LDA), a statistical topic modelling method implemented in the <a href='https://mimno.github.io/Mallet/index'>MALLET</a> software package. The following steps describe the version 3.0 models in the <a href='https://impresso-project.ch/app/topics'>Topics explorer</a>.</p>
+<ol>
+  <li><b>Language identification.</b> The language of a text determines which language-specific processing to apply.</li>
+  <li><b>Linguistic analysis.</b> Words are analysed to identify their grammatical category and base form.</li>
+  <li><b>Vocabulary preparation.</b> Nouns and proper nouns are selected, and word forms are normalised to make recurring patterns easier to identify.</li>
+  <li><b>Sampling.</b> Training material is sampled across newspaper titles and decades to represent different parts of the corpus.</li>
+  <li><b>Model training.</b> MALLET estimates which words tend to occur together and how strongly they are associated with each topic.</li>
+  <li><b>Topic inference.</b> The trained models are applied to individual texts to estimate their topic distributions.</li>
+</ol>
+
+<p><b>Why are there 100 topics per language?</b></p>
+<p>The number of topics is a modelling choice. A smaller number tends to produce broader topics, while a larger number can reveal more specific distinctions. Impresso uses 100 topics per language to provide a manageable set of topics for exploration.</p>
+
+<p><b>Can I compare topics across languages?</b></p>
+<p>Each language has its own model. Topics in different languages may describe similar subjects, but they are learned independently.</p>
+<p>For example, a French topic about education does not necessarily have an exact German or English equivalent. Compare their characteristic words and associated documents before treating them as corresponding topics.</p>
+
+<p><b>Can I generate topics for my own collection?</b></p>
+<p>Applying a search filter or selecting a personal collection changes the material you are exploring. It does not train a new topic model.</p>
+<p>To identify topics specific to your research collection, you can train a separate model using text that you are permitted to export and analyse.</p>
+
+<p><b>Methods and research</b></p>
+<p>For historical background, see Impresso’s <a href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html'>2018 introduction to topic modelling on historical newspapers</a>.</p>
+
+## How can I interpret and use topics? {#how-to-read-the-topics}
+
+### A topic is a group of words that frequently occur together. Look at its characteristic words and examine several associated content items to understand what it represents. Use the Topic filter to explore or refine your search results.
+
+<p><b>How to explore a topic</b></p>
+<ol>
+  <li>Open <a href='https://impresso-project.ch/app/topics'>Topics</a> or expand the <b>Topic</b> filter in Search Text.</li>
+  <li>Examine the topic label and its characteristic words.</li>
+  <li>In Topics, open the topic and select <b>Metadata</b> to inspect its terms and weights.</li>
+  <li>Select <b>Content items</b> and read several examples to check whether the topic corresponds to your research interests.</li>
+</ol>
+
+<p><b>Example — Education and schools</b></p>
+<p>The French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a> includes the following characteristic words.</p>
+<p><i>ecole · professeur · eleve · examen · universite</i></p>
+<p>These words suggest a connection with schools, teachers, pupils, examinations and universities.</p>
+<p><img src='/assets/images/faqs/topic-education-2x.png' alt='Metadata for the French topic Education and schools. The word ecole has a weight of 6.71% and cours has a weight of 3.27%.'></p>
+<p>A higher weight means the model assigns a greater probability to that word within the topic. Some words appear without accents or in their base form because of the linguistic preprocessing used for topic modelling.</p>
+
+<p><b>How can topics improve my search?</b></p>
+<p>Suppose you are researching the history of education. A keyword search for <i>école</i> retrieves texts containing that word. The education topic can help you discover related material that uses other vocabulary.</p>
+<p>You can also combine a topic with a keyword, date range or media source to investigate a more specific question.</p>
+
+<p><b>How reliable are topic labels?</b></p>
+<p>Topic labels provide a convenient interpretation of the characteristic words. Individual documents may cover several subjects, and the same topic can appear in different historical contexts.</p>
+<p>Some topics reflect features of the digitised material itself. For example, the French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp09_fr/metadata'>OCR measurement fragments</a> contains recurring word fragments associated with recognition noise.</p>
+<p>Always examine a sample of the underlying documents before interpreting a topic as evidence of a historical phenomenon.</p>
 
 ## What are 'word embeddings,' and how do they enhance searches? {#how-are-word-embeddings-generated}
 
