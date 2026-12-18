@@ -4,31 +4,133 @@ lang: en
 order: 3
 ---
 
-Impresso enriches the digitized newspapers with automated processes such as **OCR**, named entity recognition, topic modeling, and text reuse detection. This section explains how each of them works and where its limits lie.
+Impresso uses automated methods to make historical newspapers and radio broadcasts searchable and easier to explore. This section explains how transcripts are generated, how people, places, organisations and topics are identified, and how to interpret the results and limitations of these methods.
 
 ## What are OCR, OLR, METS/ALTO and ASR? {#What-OCR-AST}
 
-### OCR and OLR describe the automated recognition of text and article layouts. METS and ALTO are xml standards used to store this information together with other metadata. ASR is the process and related technology for converting spoken language into text.
+### OCR converts printed text into machine-readable text, OLR identifies the structure of a page, and ASR transcribes speech. METS and ALTO are XML standards used to organise and store information about digitised documents.
 
-<ol><li><b>OCR (Optical Character Recognition):</b> OCR is the automated process of identifying and converting printed text from scanned images into machine-readable text. In addition to recognizing letters and characters, OCR tools can detect elements like images, tables, and preserve the coordinates of each character within the scanned image. These coordinates allow features such as keyword highlighting in facsimile views of articles (highlighted in yellow in the Impresso app), making it easier to locate text within the original layout.</li><li><b>OLR (Optical Layout Recognition):</b> OLR identifies the structure of a scanned newspaper page by recognizing article boundaries. This is displayed in blue within the Impresso app and helps distinguish between different types of content, such as news articles, advertisements, or obituaries. OLR enhances the search and classification experience by allowing for more structured and accurate text searches.</li><li><b>METS/ALTO:</b> METS and ALTO are XML standards used to store the output of OCR and OLR processes. These standards, developed by the Library of Congress, ensure that the data from scanned images is well-organized and accessible.<ul><li><b>METS (Metadata Encoding and Transmission Schema):</b> Stores metadata such as article titles, publication dates, and structural information about the newspaper issue.</li><li><b>ALTO (Analyzed Layout and Text Object):</b> Stores the layout data, including the position of text, images, and article boundaries on the page.</li></ul></li><li><b>ASR (Automated Speech Recognition):</b> ASR is the technology used to convert spoken language into machine-readable text. It processes audio content by recognizing speech patterns and transcribing them into written form. ASR is commonly employed in applications such as voice assistants, transcription services, and multimedia processing. In the context of historical research, ASR can be used to transcribe digitized broadcasts, interviews, and oral histories, making audio-based sources accessible for textual analysis, similar to the way OCR enables the processing of printed materials.</li></ol><p><b>Impact on Impresso:</b> The quality of Impresso's text processing (including features like topic modeling and named entity recognition) depends heavily on the quality of OCR, OLR and ASR outputs. For printed materials, the effectiveness of OCR and OLR can vary significantly based on the resolution of the source material. For example, high-resolution paper scans generally yield better results than lower-resolution microfilm scans. Similarly, the clarity of ASR outputs for audio sources depends on the quality of the original recordings, with factors like background noise and speaker clarity affecting accuracy. However, tools for OCR, OLR, and ASR are continuously evolving. Many libraries regularly update their collections with improved OCR/OLR technologies, and the quality of ASR models continues to improve, particularly with advancements in machine learning. For lower-quality scans, the Impresso team from Zurich <a href='https://www.zora.uzh.ch/id/eprint/177164/'>demonstrated</a> that techniques used for Handwritten Text Recognition (HTR) can outperform standard OCR tools.</p><p><b>Further reading</b></p><ul><li><a href='https://en.wikipedia.org/w/index.php?title=Optical_character_recognition&oldid=920815843'>Wikipedia “Optical Character Recognition.”</a></li><li><a href='http://www.loc.gov/standards/mets'>Library of Congress. “METS Specifications.”</a></li><li><a href='https://www.sciencedirect.com/topics/engineering/automatic-speech-recognition'>ScienceDirect “Automatic Speech Recognition - an overview.</a></li><li><a href='https://ranke2.uni.lu/u/archival-digital-turn/'>Ranke.2 lesson “The digitisation of newspapers: how to turn a page”: Bunout, Estelle, and Marten Düring. “The Digitisation of Newspapers: How to Turn a Page.” In <i>From the Archival to the Digital Turn · Ranke.2.</i></a></li><li><a href='https://www.zora.uzh.ch/id/eprint/177164/'>Ströbel, Phillip Benjamin, and Simon Clematide. “Improving OCR of Black Letter in Historical Newspapers: The Unreasonable Effectiveness of HTR Models on Low-Resolution Images.”</a></li></ul>
+<p><b>OCR — Optical Character Recognition</b></p>
+<p>OCR converts the printed characters on a scanned newspaper page into machine-readable text. This makes it possible to search the text, display transcripts and perform automated linguistic analysis.</p>
+<p>OCR output can also include the position of words on the original page. Impresso uses this information, where available, to highlight search terms in the scanned document.</p>
+
+<p><b>OLR — Optical Layout Recognition</b></p>
+<p>OLR identifies the layout and structure of a scanned page. It helps distinguish columns, headlines, paragraphs, illustrations and other elements.</p>
+<p>This information can help determine which parts of a page belong together and in which order they should be read. For example, an article may extend across several columns or continue on another page.</p>
+
+<p><b>METS and ALTO</b></p>
+<p>Two XML standards are commonly used in newspaper digitisation.</p>
+<ul>
+  <li><a href='https://www.loc.gov/standards/mets/'>METS</a> (Metadata Encoding and Transmission Standard) describes the structure of a digitised document and links its constituent files and metadata.</li>
+  <li><a href='https://www.loc.gov/standards/alto/'>ALTO</a> (Analyzed Layout and Text Object) stores recognised text and information about its position and layout on a page.</li>
+</ul>
+<p>Impresso converts material from different institutions into a common format for further analysis.</p>
+
+<p><b>ASR — Automatic Speech Recognition</b></p>
+<p>ASR converts spoken language into written text. In Impresso, it makes radio broadcasts searchable and allows you to read a transcript alongside a recording, subject to access permissions.</p>
+<p>Background noise, overlapping speakers, regional accents and historical recording quality can affect transcription accuracy.</p>
+<p>Whenever the exact wording matters, compare the transcript with the original scan or recording where available.</p>
+
+<p><b>Learn more</b></p>
+<ul>
+  <li><a href='https://en.wikipedia.org/w/index.php?title=Optical_character_recognition&amp;oldid=920815843'>Wikipedia “Optical Character Recognition.”</a></li>
+  <li><a href='https://www.sciencedirect.com/topics/engineering/automatic-speech-recognition'>ScienceDirect “Automatic Speech Recognition - an overview.”</a></li>
+  <li><a href='https://ranke2.uni.lu/u/archival-digital-turn/'>Bunout, Estelle, and Marten Düring. “The Digitisation of Newspapers: How to Turn a Page.” In <i>From the Archival to the Digital Turn · Ranke.2.</i></a></li>
+</ul>
+<p><b>Methods and research</b></p>
+<ul>
+  <li><a href='https://www.zora.uzh.ch/id/eprint/177164/'>Ströbel, Phillip Benjamin, and Simon Clematide. “Improving OCR of Black Letter in Historical Newspapers: The Unreasonable Effectiveness of HTR Models on Low-Resolution Images.”</a></li>
+</ul>
 
 ## What is the OCR quality filter and why use it? {#What-does-OCR-filter-mean}
 
-### The OCR quality filter works by checking the quality score assigned to each content item. This score (from 0, very poor quality to 1, excellent quality) reflects how well the words in the text were recognized.
+### The OCR quality filter lets you restrict your search to texts with a particular estimated recognition quality. Higher scores generally indicate more readable transcripts, although individual words may still be incorrect.
 
-The OCR quality filter allows you to limit your search results to documents with high OCR quality scores. By doing this, you only retrieve texts where most words were accurately recognized by the OCR system, making the results more useful and reliable for reading, searching, or analysis. Read more about how we estimate OCR quality in the next FAQ item.
+<p>The OCR quality score ranges from 0 to 1. A higher score indicates that a larger proportion of the distinct word forms assessed appear in the reference vocabulary. See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#What-OCR'>How does Impresso estimate OCR quality?</a> for a worked example.</p>
 
-## How did you estimate the quality of OCR? {#What-OCR}
+<p><b>How to use the filter</b></p>
+<ol>
+  <li>Locate <b>OCR quality</b> in the search filters.</li>
+  <li>Move the sliders to select the desired range.</li>
+  <li>Click <b>Apply</b> to update your results.</li>
+</ol>
+<p>For example, to focus on relatively readable material, move the left slider to 80 and leave the right slider at its maximum. The selected range appears as <b>OCR quality [0.8 to 1]</b> after you apply the filter.</p>
+<p><img src='/assets/images/faqs/ocr-filter-2x.png' alt='OCR quality histogram with the lower slider at 80, corresponding to a minimum score of 0.8.'></p>
 
-### The OCR quality in the Impresso dataset varies widely because the data comes from multiple providers using different OCR systems, some of which are more than 20 years old. As a result, OCR outputs range from fairly good to very poor, depending on the source and processing method.
+<p><b>When should I use it?</b></p>
+<p>A minimum OCR quality threshold can be useful when you want to read large numbers of transcripts, analyse vocabulary or work with automatically extracted information.</p>
+<p>Applying a threshold can also introduce a bias into your selection. Some newspapers, periods, languages and printing styles may have systematically lower scores than others.</p>
+<p>Before excluding lower-quality material, compare your results with and without the filter. Check whether particular sources or periods disappear from your selection.</p>
 
-<p>Additional challenges stem from the use of mixed font classes (Fraktur and Antiqua), which were not always correctly handled by the OCR systems. Moreover, historical spelling conventions, ligatures, and archaic word forms further complicate automatic recognition and lexical matching.</p><p>To assess OCR quality, we use a simple but effective lexical approach (Ströbel, 2023, Chapter 5): we calculate the proportion of unique word types in the text that are recognized in a large reference corpus (primarily Wikipedia), supplemented by other lexical resources. This provides a rough but useful estimate of text cleanliness, based on how many words are known to the system.</p><p>We also compile and use lists of typical OCR error patterns (for instance, “nne” instead of “une” in French) to better understand and contextualize common recognition mistakes. This helps both in interpreting quality scores and in planning corrections.</p><p>The OCR quality score ranges from 0 (very poor quality—no or almost no words recognized) to 1 (high quality—most or all words recognized). For example, a score of 0.85 indicates that roughly 85% of the unique word types were found in the reference corpus, suggesting generally good OCR with some noise. Due to our approach, a lower number might also indicate the use of old spelling, especially in Luxembourgish.</p><p>To test OCR quality on your own data, we offer a demo pipeline integrated into the <a href='https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/ocrqa_pipeline_demo.ipynb'>Impresso Datalab notebooks</a>. This allows you to apply the same assessment method used in our project to your own newspaper texts, with minimal setup. For more advanced use cases or local processing, detailed technical documentation and the full implementation are available in our <a href='https://github.com/impresso/impresso-pipelines'>GitHub repository</a>, including guidance on installation, configuration, and running assessments via Python scripts.</p><p><b>Example</b></p><p>As an example of OCR quality computation for a relatively short text (note that OCR quality estimates are typically more reliable for longer texts), let's look at this piece from the Luxembourgish newspaper <i>D’Wäschfra</i>, published on Sunday, January 6, 1884, p. 1:</p><p><img src='/assets/images/faqs/ocr-quality.png'></p><p>OCR transcription for this poem snippet:</p><p><i><blockquote><dl><dd>Zum Abschied hat das alte Jahr schon wieder ]</dd><dd>Die Hand gereicht und Lebewohl gesagt.</dd><dd>Der dunkle Zritenvorhang rauschte nieder —</dd><dd>Em mues Stück beginnt — und Alles fragt :</dd><dd>Was bringt es uns ?— Sind's Lust-, sind's Trauerlieder?</dd><dd>Wird froh gelacht? Wird thräuenvoll geklagt?</dd><dd>Die Coreff blickt zurück iv's Jahr, das alte,</dd><dd>Damit das neue sich vor ihr entfalte.</dd></dl></blockquote></i></p><p>For OCR quality estimation, we apply the following preprocessing steps:</p><ul><li>lowercase all characters</li><li>replace all punctuation characters with whitespace</li><li>split the text at whitespace boundaries</li></ul><p>Results:</p><p><i><blockquote><dl><dd>zum abschied hat das alte jahr schon wieder</dd><dd>die hand gereicht und lebewohl gesagt</dd><dd>der dunkle zritenvorhang rauschte nieder</dd><dd>em mues stück beginnt   und alles fragt</dd><dd>was bringt es uns    sind s lust   sind s trauerlieder</dd><dd>wird froh gelacht  wird thräuenvoll geklagt</dd><dd>die coreff blickt zurück iv s jahr  das alte</dd><dd>damit das neue sich vor ihr entfalte</dd></dl></blockquote></i></p><p>Now, we apply the following computation steps:</p><ul><li>compute the set of known words: abschied, alles, alte, beginnt, blickt, bringt, damit, das, der, die, dunkle, em, entfalte, es, fragt, froh, geklagt, gelacht, gereicht, gesagt, hand, hat, ihr, iv, jahr, lebewohl, lust, mues, neue, nieder, rauschte, s, schon, sich, sind, stück, trauerlieder, und, uns, vor, was, wieder, wird, zum, zurück (45)</li><li>compute the set of unknown words: coreff, thräuenvoll, zritenvorhang (3)</li><li>compute the ratio: known/(unknown+known) = 45/48 =  0.9375</li><li>round to one decimal place to reflect the coarseness of the computation: 0.9</li></ul><p>You might have noticed that some OCR errors were counted as known words: <i>em, iv, mues</i>. These words appear frequently enough in our lexical resources that they count as known. You might wonder where mues comes from: it is a German surname that appears often enough in Wikipedia to be included in our lexical list. If we observe many OCR errors that are falsely recognized as relatively rare words, we can add them to a manually curated internal list of words that are mostly OCR errors.</p><p>This simple measure will never be a perfect score, as you might understand now; therefore, we consciously round it to one decimal place to avoid any expectation of over-accuracy.</p><p><b>Further reading</b></p><ul><li><a href='https://www.zora.uzh.ch/id/eprint/234886/1/Stroebel_Phillip_Benjamin_Dissertation.pdf#%5B%7B%22num%22%3A116%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C85.039%2C714.556%2Cnull%5D'>Ströbel, Phillip. “Evaluation Methods for ATR in the Absence of a Ground Truth.” <i>Flexible Techniques for Automatic Text Recognition of Historical Documents</i>, chap. 5, University of Zurich, 2023. PhD dissertation.</a></li></ul>
+## How does Impresso estimate OCR quality? {#What-OCR}
 
-## How did you identify content types? {#metadata-category-article-type}
+### Impresso estimates OCR quality by checking how many distinct word forms in a transcript are found in a reference vocabulary. This gives an indication of text quality without requiring a manually corrected transcription.
 
-### The identification of article types happens during the Optical Layout Recognition (OLR) phase of the newspaper digitization process.
+<p><b>Why does OCR quality vary?</b></p>
+<p>The Impresso corpus brings together material digitised by different institutions at different times and with different technologies. Recognition quality depends on the condition of the newspaper, the quality of the scan, the typeface and the complexity of the page layout.</p>
+<p>Historical typefaces such as Fraktur, mixtures of Fraktur and Antiqua, ligatures and unusual spelling conventions can make recognition particularly difficult.</p>
 
-<p>Specific object types such as articles, obituaries, and advertisements are tagged based on visual features present in the scanned newspapers. This process was supervised by the partners of Impresso and executed by external service providers for most cases. Each partner defined the categories of newspapers articles that the external service provider should tag. As a result, Impresso inherits these predefined categories, which vary from one partner and newspaper title to another.</p><p><b>For example,</b> the National Library of Luxembourg tagged obituaries, advertisements, and in some cases, weather sections in their digitized newspapers. Because article identification relies on visual features, which can change significantly over time and across different newspaper titles, this process can require intensive manual annotation. This makes the segmentation of the newspapers into different article types very costly and difficult to reuse from one newspaper title to another.</p><p><img src='/assets/images/faqs/obituary1-screen.png'>Example of an obituary. <i>L’Union</i>, February 28, 1867, p.4. Available on Impresso: <a>https://impresso-project.ch/app/issue/lunion-1867-02-28-a/view?&p=4&articleId=i0034</a>. Accessed: 22 April 2025.</p><p><img src='/assets/images/faqs/obituary2-screen.png'>Another example of an obituary.  <i>d'Letzeburger Land</i>, June 12, 1959, p.2. Available on Impresso: <a>https://impresso-project.ch/app/issue/luxland-1959-06-12-a/view?p=2&articleId=i0140</a>Accessed: 22 April 2025.</p>
+<p><b>How is the score calculated?</b></p>
+<p>Impresso splits the transcript into units called tokens and checks them against a reference vocabulary for the relevant language. Each distinct token contributes once, regardless of how often it occurs in the text.</p>
+<p><b>OCR quality score = distinct tokens found in the vocabulary ÷ all distinct tokens assessed</b></p>
+
+<p><b>Example from a historical newspaper</b></p>
+<p>Compare this extract from <i>D’Wäschfra</i> (6 January 1884, p. 1) with its OCR transcript.</p>
+<p><img src='/assets/images/faqs/ocr-quality.png' alt='Scanned German poem beginning “Zum Abschied hat das alte Jahr” in D’Wäschfra.'></p>
+<blockquote><p>Zum Abschied hat das alte Jahr schon wieder ]<br>
+Die Hand gereicht und Lebewohl gesagt.<br>
+Der dunkle Zritenvorhang rauschte nieder —<br>
+Em mues Stück beginnt — und Alles fragt :<br>
+Was bringt es uns ?— Sind's Lust-, sind's Trauerlieder?<br>
+Wird froh gelacht? Wird thräuenvoll geklagt?<br>
+Die Coreff blickt zurück iv's Jahr, das alte,<br>
+Damit das neue sich vor ihr entfalte.</p></blockquote>
+<p>In the fourth line, the scan reads <i>Ein neues Stück</i>, but the transcript reads <i>Em mues Stück</i>.</p>
+<p>With version 1.0.6 of the German OCR quality assessment vocabulary, the system recognises 45 of the 48 distinct tokens in this transcript. The score is 45 ÷ 48 = 0.9375, or approximately 0.94.</p>
+<p>The result depends on how the text is split into tokens and which vocabulary is used. With version 2.0.1, the same transcript yields 45 recognised tokens out of 55, or approximately 0.82. The scan and transcript are identical in both calculations.</p>
+
+<p><b>What are the limitations?</b></p>
+<p>Some correctly recognised words may be absent from the reference vocabulary, especially historical spellings, uncommon surnames, place names and specialised terminology.</p>
+<p>Conversely, an OCR error may produce another valid word. For example, the French word <i>mer</i> (sea) might be misread as <i>mur</i> (wall). Both words occur in French, so a vocabulary-based assessment may overlook the error.</p>
+<p>A score of 0.94 does not mean that 94% of the characters or words were transcribed correctly. For research that depends on precise wording, compare the transcript with the original document.</p>
+
+<p><b>Methods and research</b></p>
+<ul>
+  <li><a href='https://www.zora.uzh.ch/id/eprint/234886/1/Stroebel_Phillip_Benjamin_Dissertation.pdf#%5B%7B%22num%22%3A116%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C85.039%2C714.556%2Cnull%5D'>Ströbel, Phillip. “Evaluation Methods for ATR in the Absence of a Ground Truth.” <i>Flexible Techniques for Automatic Text Recognition of Historical Documents</i>, chap. 5, University of Zurich, 2023. PhD dissertation.</a></li>
+</ul>
+<p><b>Try it yourself</b></p>
+<ul>
+  <li><a href='https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/ocrqa_pipeline_demo.ipynb'>Impresso OCR quality assessment notebook</a></li>
+  <li><a href='https://github.com/impresso/impresso-pipelines'>Impresso processing pipelines</a></li>
+</ul>
+
+## How are content item types identified? {#metadata-category-article-type}
+
+### The Item type filter distinguishes different kinds of content, such as articles, advertisements, obituaries and radio documentaries. These classifications depend on the material supplied by partner institutions and the processing applied to it.
+
+<p><b>Newspapers</b></p>
+<p>During digitisation, newspaper pages may be divided into individual content items. Layout and visual appearance can help identify different types of material.</p>
+<p>For example, an obituary may be recognisable by its distinctive border, typography and arrangement of names. Advertisements may also have characteristic layouts.</p>
+<p><img src='/assets/images/faqs/obituary1-screen.png' alt='German death notice with a dark border and the name Michel Mayrisch in large Fraktur type.'></p>
+<p>Obituary in <a href='https://impresso-project.ch/app/issue/lunion-1867-02-28-a/view?p=4&amp;articleId=i0034'><i>L’Union</i>, 28 February 1867, p. 4</a>. Accessed 22 April 2025.</p>
+<p><img src='/assets/images/faqs/obituary2-screen.png' alt='French death notice for Victor Prost with his name centred in large type inside a black border.'></p>
+<p>Obituary in <a href='https://impresso-project.ch/app/issue/luxland-1959-06-12-a/view?p=2&amp;articleId=i0140'><i>d’Letzeburger Land</i>, 12 June 1959, p. 2</a>. Accessed 22 April 2025.</p>
+<p>Partner institutions have followed different digitisation and classification practices. Some have identified advertisements, obituaries and weather reports separately, while others have provided less detailed classifications.</p>
+<p>Impresso also uses automated classification methods to identify particular types of content, such as advertisements.</p>
+
+<p><b>Radio broadcasts</b></p>
+<p>For radio material, item types describe the nature of the broadcast or segment. For example, a content item may be classified as a radio documentary. The available classifications depend on the information supplied by the archive and the processing of the recording.</p>
+
+<p><b>Which filter should I use?</b></p>
+<ul>
+  <li><b>Source medium</b> describes the medium in which the material was originally distributed, such as print.</li>
+  <li><b>Media type</b> describes the kind of media source, such as a newspaper.</li>
+  <li><b>Item type</b> describes the individual content item, such as an advertisement.</li>
+</ul>
+
+<p><b>Are classifications complete?</b></p>
+<p>Classification coverage varies across sources and periods. An item without a particular label may still belong to that category.</p>
+<p>If you are studying advertisements or obituaries, inspect a sample of the underlying material before drawing conclusions from the number of classified items.</p>
 
 ## What is named entity processing? {#what-is-nep}
 
