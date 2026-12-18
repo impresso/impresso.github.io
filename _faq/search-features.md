@@ -76,11 +76,30 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 <p><b>Viewing images in context</b></p>
 <p>Where available, select <b>Read content item</b> to see the image in its original newspaper context. If a result shows <b>No access</b>, your account or the access conditions of the source may prevent you from viewing the image.</p>
 
-## Why does the image search have limited filters? {#why-does-the-image-search-have-limited-filters}
+## Which filters are available in image search? {#why-does-the-image-search-have-limited-filters}
 
-### Due to technical limitations, the image search has fewer filters than the full-text search: results can be sorted by newspaper title, publication date and whether the images appear on the front page.
+### You can filter images by publication date, media source, appearance on the front page and characteristics of the images themselves. Some full-text search filters do not apply to images.
 
+<p><b>Filtering by publication context</b></p>
+<p>Use <b>Publication date</b> to restrict your search to a particular period and <b>Media source</b> to select one or more newspapers. Switch on <b>Frontpage</b> to see only images published on the front page.</p>
 
+<p><b>Filtering by image characteristics</b></p>
+<p>Expand a filter with the <b>+</b> button to see its options.</p>
+<ul>
+  <li><b>Visual content</b> distinguishes regions classified as <i>Image</i> from those classified as <i>Not an Image</i>.</li>
+  <li><b>Technique</b> distinguishes photographs from other material.</li>
+  <li><b>Communication goal</b> describes the purpose of the image, such as advertising or entertainment.</li>
+  <li><b>Content type</b> describes what the image shows or the form it takes. Examples include portraits, landscapes and caricatures.</li>
+</ul>
+<p>Impresso classifies images automatically. Classifications can be incorrect or missing.</p>
+<p><img src='/assets/images/faqs/image-filters-2x.png' alt='Expanded Visual content, Technique, Communication goal and Content type filters in the image search sidebar.'></p>
+
+<p><b>Combining filters</b></p>
+<p>For example, to find front-page photographs from selected newspapers during a particular period, set the publication date and media source, switch on <b>Frontpage</b> and select <b>Photograph</b> under <b>Technique</b>.</p>
+<p>Image search uses a separate index from full-text search. When you switch search views, check the sidebar for any filters that Impresso has ignored.</p>
+
+<p><b>Sorting results</b></p>
+<p>Use <b>Order By</b> to show the oldest images first (<b>Date ascending</b>) or the newest first (<b>Date descending</b>). When you search for visually similar images, Impresso displays the results by similarity.</p>
 
 ## How do search modes work? {#how-do-search-modes-work}
 
