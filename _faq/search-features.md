@@ -8,9 +8,45 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## How do I make AND, OR and NOT queries? {#how-to-make-and-and-or-queries}
 
-### When searching within the Impresso platform, you can refine or expand your search results by using AND, OR and NOT queries to control how multiple keywords interact within your search.
+### Use AND to find items containing all your keywords, OR to find items containing at least one of them, and NOT to exclude items containing a particular keyword. You can combine these conditions using the keyword filters.
 
-<p>By default, the keywords you enter will yield articles where those exact keywords have been detected. However, several options are available to tailor your query further:</p><ul><li><b>AND Queries (narrowing down results):</b> To find articles that contain all of the keywords you’re interested in, you can select the option to include “all of the following”. This will return results where every listed keyword appears together in the articles.</li><li><b>OR Queries (expanding results):</b> To find articles that contain at least one of several keywords, you can group those keywords using the “at least one of the following” option. This approach broadens your search to include any articles that mention any of the listed keywords.</li><li><b>NOT Queries (excluding keywords):</b> To exclude certain keywords from your search results, enter the keyword in the search box and select “NOT contains”. Group all keywords you want to exclude within the same search pill to refine your search further.</li></ul><p>Additionally, you can enhance your search by using the “find similar” feature, which suggests alternative spellings, synonyms, or frequent OCR (Optical Character Recognition) mistakes, powered by word embeddings.</p><p><b>Usage example</b> Let’s say you’re researching articles on the influenza pandemic and want to find articles that discuss the virus, vaccines, or quarantine measures.</p><ol><li><b>AND Query (narrowing down results)</b>: You want to find articles that mention both “grippe” (influenza) and “vaccin” (vaccine) in the same text. To do this, you would use an AND query by selecting “all of the following” and entering both “grippe” and “vaccin”. This will return articles where both keywords appear together, narrowing down your results to articles focused on both influenza and vaccines.</li><p><img src='/assets/images/faqs/and-query-screen.png'></p><li><b>OR Query (expanding results):</b> If you want to broaden your search to find articles that mention either “quarantaine” (quarantine) or “isolement” (isolation), you can use an OR query by selecting “at least one of the following”. This will return articles that mention either of these terms, expanding your results to include any relevant content.</li><p><img src='/assets/images/faqs/or-query-screen.png'></p><li><b>NOT Query (excluding keywords):</b> If you are interested in articles about “virus” but want to exclude content related to “épidémie” (epidemic), you can use a NOT query. This will return articles that mention “virus” but exclude any articles that also mention “épidémie”.</li><p><img src='/assets/images/faqs/not-query-screen.png'></p><li><b>Find Similar (enhancing results):</b> Let’s say you are searching for the term “virus” and want to find related terms or frequent OCR errors. Using the “find similar” feature, the system might suggest words like “virale” (viral) or “pathogène” (pathogenic), helping you expand your search to include relevant synonyms or alternative spellings.</li><p><img src='/assets/images/faqs/similar-query-screen.png'></p></ol><p>By applying these queries, you can refine your search results to better match your research focus on topics like the influenza pandemic, ensuring you capture the most relevant articles from the Impresso platform.</p><p><b>Further reading</b></p><ul><li><a href='https://doi.org/10.1080/01615440.2024.2344004'>Düring, Marten, Estelle Bunout, and Daniele Guido. “Transparent Generosity. Introducing the Impresso Interface for the Exploration of Semantically Enriched Historical Newspapers.” Historical Methods: A Journal of Quantitative and Interdisciplinary History, June 14, 2024, 35–55.</a></li></ul>
+<p>Suppose you are researching influenza and vaccination in French-language newspapers. Select <b>Keywords</b> in <a href='https://impresso-project.ch/app/search'>Search</a> and try the following examples.</p>
+
+<p><b>AND — Find items containing both keywords</b></p>
+<ol>
+  <li>Enter <i>grippe</i> and press Enter.</li>
+  <li>Enter <i>vaccin</i> and press Enter.</li>
+</ol>
+<p>You now have two separate keyword filters. Impresso automatically combines them with AND. Both words must occur in the same item, but they do not need to appear next to each other.</p>
+<p><b>Result</b> — <i>grippe</i> AND <i>vaccin</i></p>
+<p><img src='/assets/images/faqs/and-search-2x.png' alt='Separate keyword filters for grippe and vaccin in Search Text.'></p>
+
+<p><b>OR — Find items containing either keyword</b></p>
+<ol>
+  <li>Start a new search for <i>grippe</i>.</li>
+  <li>Click the <i>grippe</i> filter and select <b>‘OR’ …</b>.</li>
+  <li>Enter <i>vaccin</i> and select <b>Apply changes</b>.</li>
+</ol>
+<p>Impresso returns items containing <i>grippe</i>, <i>vaccin</i> or both. The two keywords are grouped in a single filter.</p>
+<p><b>Result</b> — <i>grippe</i> OR <i>vaccin</i></p>
+<p><img src='/assets/images/faqs/or-search-2x.png' alt='The grippe filter with vaccin added as an alternative, ready to apply.'></p>
+
+<p><b>NOT — Exclude items containing a keyword</b></p>
+<ol>
+  <li>Enter <i>grippe</i> and <i>vaccin</i> as two separate keyword filters, as in the AND example.</li>
+  <li>Click the <i>vaccin</i> filter and select <b>NOT contains</b>.</li>
+  <li>Select <b>Apply changes</b>.</li>
+</ol>
+<p>Impresso returns items containing <i>grippe</i> but excludes those that also contain <i>vaccin</i>.</p>
+<p><b>Result</b> — <i>grippe</i> AND NOT <i>vaccin</i></p>
+<p><img src='/assets/images/faqs/not-search-2x.png' alt='The vaccin filter with NOT contains selected above the Apply changes button.'></p>
+
+<p><b>Combining conditions</b></p>
+<p>You can combine these strategies. For example, to find discussions of influenza or epidemics that also mention vaccination, group <i>grippe</i> and <i>épidémie</i> in one filter using OR, then add <i>vaccin</i> as a separate filter.</p>
+<p><b>Result</b> — (<i>grippe</i> OR <i>épidémie</i>) AND <i>vaccin</i></p>
+<p><img src='/assets/images/faqs/combined-search-2x.png' alt='One filter groups grippe OR épidémie. A second filter requires vaccin.'></p>
+
+<p>If your search returns too few results, try removing a filter or adding alternative spellings with OR. Historical spelling variations and text recognition errors can affect keyword searches.</p>
 
 ## What do ngrams show? {#what-are-ngram}
 
