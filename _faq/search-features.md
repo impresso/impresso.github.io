@@ -85,15 +85,58 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## What is the difference between SUM and %? {#relative-vs-absolute-year-graph}
 
-### <b>SUM</b> shows the total number of articles that mention your keyword for each year (absolute frequency). <b>%</b> displays the relative number of articles that mention your keyword, compared to all articles in the Impresso corpus for that year.
+### SUM shows how many content items match your search in each year. % shows what proportion of all content items indexed in Impresso for that year match your search. Use % to compare years with different amounts of available material.
 
-<p>The graph represents the number of articles, not the raw number of times the keyword appears within those articles. For example, if you search for “Einstein”, and the results show 12,681 articles, those articles may contain 18,637 individual mentions of “Einstein”, but the graph only counts the articles themselves. The highest result per year will be shown as a number above the graph.</p> 
+<p>In the <b>Publication Date</b> timeline in Search Text, you can switch between two ways of displaying your results.</p>
+<ul>
+  <li><b>SUM (absolute frequency)</b> shows the number of matching content items in each year.</li>
+  <li><b>% (relative frequency)</b> shows the number of matching content items divided by the total number of content items in Impresso for that year, expressed as a percentage.</li>
+</ul>
+<p>Suppose you search for <i>grippe</i> and obtain the following results.</p>
+<table class='table table-sm'>
+  <thead><tr><th scope='col'>Year</th><th scope='col'>Matching items</th><th scope='col'>All indexed items</th><th scope='col'>Percentage</th></tr></thead>
+  <tbody>
+    <tr><th scope='row'>1918</th><td>200</td><td>10,000</td><td>2%</td></tr>
+    <tr><th scope='row'>1919</th><td>300</td><td>30,000</td><td>1%</td></tr>
+  </tbody>
+</table>
+<p>The SUM view shows more matching items in 1919. The % view shows that a larger proportion of the available material mentioned <i>grippe</i> in 1918.</p>
+<p>The screenshots below show the two views for an actual search for <i>grippe</i> across the corpus.</p>
+<p><img src='/assets/images/faqs/timeline-sum-2x.png' alt='SUM shows the number of items matching grippe each year, with a peak of 6,791 items.'></p>
+<p><img src='/assets/images/faqs/timeline-percent-2x.png' alt='The same search with % selected shows the share of matching items each year, peaking at 1.5%.'></p>
 
-## What is the difference between LINEAR and POWER scale? {#linear-vs-power-scale-year-graph}
+<p><b>What happens when I apply filters?</b></p>
+<p>Your filters determine which items count as matches. The reference total for each year remains the total number of indexed content items for that year.</p>
+<p>For example, if you restrict your search to a particular newspaper, the percentage shows how much of the entire indexed corpus for that year consists of matching items from that newspaper.</p>
 
-### A <b>LINEAR</b> scale increases by a constant amount each step (e.g., +10 articles per year: 10, 20, 30...). A <b>POWER</b> is a scale power (“pow”) scale, similar to linear scales, except an exponential transform is applied to the input domain value before the output range value is computed.
+<p><b>How does this differ from the Ngram Viewer?</b></p>
+<p>The publication date timeline counts content items. An article that mentions <i>grippe</i> five times contributes one matching item.</p>
+<p>The Ngram Viewer counts individual occurrences of the word and expresses their frequency per million tokens.</p>
 
-<p>This means the number of articles per year grows much faster over time compared to linear or quartic trends.</p> 
+## What is the difference between the LINEAR and POWER scales? {#linear-vs-power-scale-year-graph}
+
+### LINEAR displays equal differences in value as equal distances on the vertical axis. POWER makes high peaks stand out more prominently and compresses smaller values. Switching scales changes the appearance of the chart without changing the underlying data.
+
+<p>The publication date timeline offers two vertical scales.</p>
+
+<p><b>LINEAR</b></p>
+<p>Use the linear scale when you want to compare the magnitude of differences between years.</p>
+<p>For example, the increase from 100 to 200 matching items is displayed as the same vertical distance as the increase from 500 to 600 matching items.</p>
+<p><img src='/assets/images/faqs/timeline-sum-2x.png' alt='LINEAR shows the peak for grippe in 1918 alongside smaller peaks in other years.'></p>
+
+<p><b>POWER</b></p>
+<p>Use the power scale when you want to identify particularly pronounced peaks.</p>
+<p>Impresso uses a fourth-power transformation. This makes large values stand out more strongly, while differences between smaller values become harder to distinguish.</p>
+<p><img src='/assets/images/faqs/timeline-power-2x.png' alt='POWER SCALE emphasises the same 1918 peak and compresses the smaller peaks towards the baseline.'></p>
+<p>For example, if one year’s value is half the maximum value in the chart, it reaches half the chart height on a linear scale but only one-sixteenth of the chart height on the power scale.</p>
+
+<p><b>Which scale should I use?</b></p>
+<ul>
+  <li>Choose <b>LINEAR</b> to compare values and assess differences between years.</li>
+  <li>Choose <b>POWER SCALE</b> to identify exceptionally high peaks.</li>
+  <li>Switch between both scales to see how the choice of visualisation affects your interpretation.</li>
+</ul>
+<p>You can use either scale with SUM or %. The choice between SUM and % determines what is measured. The choice between LINEAR and POWER determines how those values are displayed.</p>
 
 ## How can I filter results by transcript length? {#filter-range}
 
