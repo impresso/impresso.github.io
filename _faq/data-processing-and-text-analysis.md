@@ -134,15 +134,91 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 ## What is named entity processing? {#what-is-nep}
 
-### Named entities correspond to elements of interest that appear in texts, usually of type Person, Location or Organisation.
+### Named entity processing automatically identifies names in texts, classifies them as people, locations or organisations, and, where possible, links them to the particular people, places or organisations they refer to.
 
-<p>They are referential units which underlie the meaning of texts. Their definition is quite vague, but as a rule of thumb, they correspond more or less to proper names. The important criteria is here the name, which acts as a ‘rigid designator’: to differentiate for instance a common definite description  such as ‘the pope’ referring to any pope, from the mention of a particular named entity such as ‘Pope Francis’.</p><p>In a first step, Named Entity Recognition and Classification (NERC) automatically detects  and categorize mentions of e.g. a person in a text. For now we make use of a rule-based system, and will also apply machine learning techniques at a later stage. A rule-based system tries to recognize patterns based on morphological and lexical clues. For example, the pattern  [uppercase token + uppercase letter + punctuation + known surname] could recognize ‘George W. Bush’. A machine learning-based system requires, for its part, a large number of annotated entities in texts (examples of persons, institutions and locations), from which it will “learn” what they look like and how to identify them. In a second step we try to link entity mentions to a knowledge base containing entities (with their unique identifiers). We use AIDA Light for the linking and Wikidata as the reference knowledge base. This allows us to link one mention of a person named ‘Winston Churchill’ to the former British prime minister across the corpus (when it works). Finally, in the near future we will be looking for relations between entities, for example  a born_in relation between a person and a location entity, colleague_of between two persons, alma_mater between a person and an organisation (in this case could be of subtype ‘Educational’).</p><p>These are baselines, and the improvement of automated recognition and linking of named entities in historical texts is one of impresso’s <a href='https://impresso-project.ch/project/objectives/'>research objectives</a>.</p><p><b>Further reading </b></p><ul><li><a href='https://impresso-project.ch/news/nlp/documentation/2018/06/12/tradingzone-ner.html'>Impresso blog post: Named entity processing in a nutshell.</a></li><li><a href='https://github.com/Impresso/named-entity-tutorial-dh2019'>Impresso. Named Entity Tutorial for Digital Humanities 2019.</a></li><li><a href='https://doi.org/10.1075/li.30.1.03nad'>Nadeau, David, and Satoshi Sekine. A survey of named entity recognition and classification. Lingvisticae Investigationes, 2007.</a></li><li><a href='https://hal.science/hal-01359440'>Nouvel, Damien, Maud Ehrmann, and Sophie Rosset. Named Entities for Computational Linguistics. Wiley, 2016.</a></li><li><a href='https://tel.archives-ouvertes.fr/tel-01639190'>Ehrmann, Maud. Les Entités Nommées, de la linguistique au TAL : Statut théorique et méthodes de désambiguïsation. Informatique et langage [cs.CL], Paris Diderot University, 2008.</a></li><li><a href='https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/ambiverse-nlu/aida'>AIDA System Overview – Max Planck Institute for Informatics.</a></li></ul>
+<p><b>Recognising names</b></p>
+<p>Named entity recognition (NER) identifies passages in a text that contain names. Consider this example.</p>
+<blockquote><p>Marie Curie visited the University of Zurich.</p></blockquote>
+<p>The system may identify <i>Marie Curie</i> and <i>University of Zurich</i> as named entity mentions.</p>
 
-## Why are there errors in the text and entities? {#i-have-noticed-mistakes}
+<p><b>Classifying names</b></p>
+<p>The system assigns a category to each detected mention. Here are examples of three categories.</p>
+<ul>
+  <li><b>Person</b> — Marie Curie</li>
+  <li><b>Location</b> — Zurich</li>
+  <li><b>Organisation</b> — University of Zurich</li>
+</ul>
+<p>The same name can have different meanings in different contexts. For example, <i>Washington</i> may refer to a person, a city or a state.</p>
 
-### We use advanced tools to improve Optical Character Recognition (OCR) and identify named entities like persons and locations. However, errors can still occur due to various factors, including the quality of the original source material and limitations of the technology.
+<p><b>Linking names to entities</b></p>
+<p>Named entity linking attempts to determine which particular person, place or organisation a mention refers to.</p>
+<p>For example, the names <i>Zürich</i>, <i>Zurich</i> and <i>Zurigo</i> may all refer to the same Swiss city. Linking these mentions to a common identifier can help researchers find references across languages and spelling variants.</p>
+<p>Where available, links to external knowledge bases such as Wikidata provide additional information about the identified entity.</p>
 
-Poor OCR results can affect the accuracy of subsequent processes like named entity recognition (NER), leading to inconsistencies across different newspapers or time periods, especially when dealing with lower-quality scans. While OCR and NER tools are improving, some errors are inevitable due to variations in source material.
+<p><b>Why is this useful?</b></p>
+<p>You can use <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> to refine searches and investigate relationships between people, places and organisations.</p>
+<p>Recognition and linking are automated processes. Some names may be missed, incorrectly classified or linked to the wrong entity.</p>
+
+<p><b>Learn more</b></p>
+<ul>
+  <li><a href='https://impresso-project.ch/news/nlp/documentation/2018/06/12/tradingzone-ner.html'>Impresso blog post: Named entity processing in a nutshell.</a></li>
+  <li><a href='https://github.com/Impresso/named-entity-tutorial-dh2019'>Impresso. Named Entity Tutorial for Digital Humanities 2019.</a></li>
+</ul>
+<p><b>Methods and research</b></p>
+<ul>
+  <li><a href='https://doi.org/10.1075/li.30.1.03nad'>Nadeau, David, and Satoshi Sekine. A survey of named entity recognition and classification. Lingvisticae Investigationes, 2007.</a></li>
+  <li><a href='https://hal.science/hal-01359440'>Nouvel, Damien, Maud Ehrmann, and Sophie Rosset. Named Entities for Computational Linguistics. Wiley, 2016.</a></li>
+  <li><a href='https://tel.archives-ouvertes.fr/tel-01639190'>Ehrmann, Maud. Les Entités Nommées, de la linguistique au TAL : Statut théorique et méthodes de désambiguïsation. Informatique et langage [cs.CL], Paris Diderot University, 2008.</a></li>
+</ul>
+
+## What do the Person, Location and Organisation filters match? {#what-do-person-location-and-organisation-filters-match}
+
+### These filters let you find content items in which Impresso has automatically identified particular people, places or organisations. A matching item may mention an entity only briefly, even when its main subject is something else.
+
+<p>In <a href='https://impresso-project.ch/app/search'>Search Text</a>, expand a filter to see the names available for your current search.</p>
+<p><img src='/assets/images/faqs/entity-filters-2x.png' alt='Person, Location and Organisation in the search sidebar, each with a plus button to expand the list.'></p>
+
+<p><b>Person</b></p>
+<p>Use <b>Person</b> to find references to individuals, such as Albert Einstein or Marie Curie. An article mentioning Einstein in a discussion of scientific developments may appear alongside articles devoted entirely to his life and work.</p>
+
+<p><b>Location</b></p>
+<p>Use <b>Location</b> to find references to geographical places, such as Zurich or New York.</p>
+<p>A newspaper published in Luxembourg may mention Zurich. To restrict your search by where a newspaper was published, use <b>Country of publication</b>. To select a particular newspaper, use <b>Media source</b>.</p>
+
+<p><b>Organisation</b></p>
+<p>Use <b>Organisation</b> to find references to institutions, associations, companies and other organisations, such as the International Olympic Committee.</p>
+
+<p><b>How does this differ from a keyword search?</b></p>
+<p>A keyword search looks for matching text in the transcript. An entity filter uses the information produced by automated named entity processing.</p>
+<p>For example, a keyword search for <i>Washington</i> can retrieve different uses of that name. An entity filter can help you focus on a particular interpretation where the system has successfully identified it.</p>
+<p>For a more comprehensive search, compare the results of entity filtering with keyword searches for alternative names, spellings and abbreviations.</p>
+
+## Why are there errors in transcripts and named entities? {#i-have-noticed-mistakes}
+
+### Transcription and named entity processing are automated. Errors can occur when recognising text or speech, identifying names, assigning categories or linking names to particular entities. Compare the result with the original source whenever possible.
+
+<p><b>Errors in transcripts</b></p>
+<p>Newspaper scans may contain damaged characters, faded print, unusual typefaces or complicated layouts. These can lead to missing words, incorrect characters or text appearing in the wrong order.</p>
+<p>In radio recordings, background noise, overlapping speech and unfamiliar names can lead to transcription errors.</p>
+
+<p><b>Errors in named entities</b></p>
+<p>Even when the transcript is correct, the system may make several kinds of mistakes.</p>
+<ul>
+  <li>Fail to detect a name.</li>
+  <li>Identify an ordinary word as a name.</li>
+  <li>Assign a name to the wrong category.</li>
+  <li>Link a name to the wrong person, place or organisation.</li>
+</ul>
+<p>For example, an OCR error in a surname may prevent the system from recognising a person. Alternatively, a correctly transcribed place name may be linked to another location with the same name.</p>
+
+<p><b>What can I do?</b></p>
+<ul>
+  <li>Compare the transcript with the original scan or recording where available.</li>
+  <li>Check the context in which a name appears.</li>
+  <li>Try alternative spellings and compare entity filters with keyword searches.</li>
+  <li>Inspect several examples before drawing conclusions from automatically generated statistics.</li>
+</ul>
+<p>To report a problem, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
 
 ## What is topic modeling ? {#what-is-topic-modeling}
 
