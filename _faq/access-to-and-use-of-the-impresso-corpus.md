@@ -4,13 +4,42 @@ lang: en
 order: 2
 ---
 
-Access to the full corpus requires a user account and a signed Non-Disclosure Agreement, while copyright and the **Terms of Use** define how the material may be used, downloaded, and cited.
+You can explore Impresso without an account. What you can read, listen to or download depends on your user plan and the permissions for each item. The [Terms of Use](https://impresso-project.ch/app/terms-of-use) explain how you may use the material.
 
 ## Why can’t I access the entire corpus? {#how-can-i-get-access}
 
-### To gain access to the entire collection you need to register an account and comply with our terms of use by signing a Non-Disclosure-Agreement (NDA).
+### Impresso brings together material from many archives. Each archive has its own access conditions. Even with an account, you may be able to read a transcript but have no access to the original scan or recording.
 
-<p>From a legal perspective, there is a risk that content creators could make claims to their rights to texts and images which were published in a newspaper. This is why unrestricted access is only possible for the subset of newspapers which are in the public domain. To gain access to the whole collection, you need to sign a Non Disclosure Agreement (NDA).</p><p>The <a href='https://impresso-project.ch/assets/documents/impresso_NDA.pdf'>NDA</a> can be found on the <a href='https://impresso-project.ch/app/'>Impresso-app homepage</a>. We will provide you with a user account upon reception of your signed NDA.</p><p>Please see the <a href='/app/terms-of-use'>Terms of Use</a> to learn more about the usage rights for the Impresso corpus.</p>
+<p>Open <a href='https://impresso-project.ch/app/plans'>Data Access → User Plans</a> to see what your plan covers. Some collections require additional permission from the institution that provided them.</p>
+<p>If you already have an account, make sure you’re signed in. If your student status or academic affiliation has changed, you can request a change of plan.</p>
+
+## What can I access with each user plan? {#what-can-i-access-with-each-user-plan}
+
+### Guests can explore the public-domain collections, metadata and semantic enrichments. A free account lets you save collections and use the API. Students and academic researchers can request access to additional protected material.
+
+<ul>
+  <li><b>Guest User</b> — Explore Impresso without creating an account. You can search metadata and automatically identified information such as people, places and topics.</li>
+  <li><b>Basic User</b> — Create, save and export personal collections, obtain an API token and access some protected material.</li>
+  <li><b>Student User</b> — With proof of enrolment, you can access additional protected material alongside the Basic User features.</li>
+  <li><b>Academic User</b> — With proof of academic affiliation, you can access additional protected material alongside the Basic User features.</li>
+</ul>
+<p>The <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> lists permissions separately for scans, transcripts, images, audio and exports. Check the entry for the type of material you need.</p>
+
+## How do I request a change of user plan? {#how-do-i-request-a-change-of-user-plan}
+
+### Sign in, open the menu under your name in the top-right corner and select Request change of plan. Choose the plan that matches your current status.
+
+<p>For the Student User plan, provide proof of enrolment. For the Academic User plan, provide proof of academic affiliation. Follow the instructions in the form and submit your request for review.</p>
+<p>You can <a href='https://impresso-project.ch/app/plans'>compare the plans</a> before you apply.</p>
+
+## Why can I find an item but not read its transcript, see its scan or play its audio? {#why-is-access-to-an-item-restricted}
+
+### Search results can include items whose title, transcript, scan or recording is restricted. You may still see information such as the source and publication date.
+
+<p>For example, you can explore the <i>Journal de Genève</i> with a Basic User account. Exporting its transcripts requires at least a Student User plan. Check the <a href='https://impresso-project.ch/datalab/corpus-overview/'>corpus overview</a> for the requirements that apply to your source.</p>
+<p>For radio broadcasts, sign in to open the item. Access to the transcript and permission to play the recording can differ.</p>
+<p>In text search, use <b>Availability in Web App</b>, <b>Transcript availability</b> or <b>Facsimile availability</b> to narrow your results. A facsimile is a scan of the original page. Check the item’s access information to see what you can open with your plan.</p>
+<p>If a page or recording is missing from the archive, changing plans won’t make it available.</p>
 
 ## Can I use Impresso in the classroom? {#can-i-use-impresso-interface-in-the-classroom}
 
