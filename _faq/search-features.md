@@ -140,9 +140,32 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## How can I filter results by transcript length? {#filter-range}
 
-### Transcript length is measured by the number of tokens, which are essentially individual words or symbols in the transcript. The transcript length filter uses a histogram to display the distribution of transcripts according to their length, grouping them into intervals of similar length.
+### Use the Transcript length filter to find shorter or longer content items. The histogram shows how many items fall within different length ranges. Move the sliders to select a range and click Apply.
 
-<p>The x-axis represents the number of tokens (words) in the transcript, while the y-axis indicates the number of transcripts that fall within each length range. For example, if an interval shows 700 tokens with 35 results, it means there are 35 transcripts of approximately 700 words in length.</p><p><img src='/assets/images/faqs/content-length-screen.png'></p><p>By adjusting the sliders on either side of the histogram, you can set a desired length range to filter your search results. Once you've selected the desired range, click “Apply” to narrow down your results based on transcript length. This is particularly useful when you're looking for more detailed or longer pieces, such as feature articles, or shorter pieces like news briefs.</p>
+<p>Transcript length is measured in tokens. For this filter, Impresso counts tokens by splitting the transcript at spaces. The resulting count gives an approximation of the number of words in the text.</p>
+
+<p><b>How to read the histogram</b></p>
+<ul>
+  <li>The horizontal axis represents transcript length in tokens.</li>
+  <li>Each bar represents a range of transcript lengths.</li>
+  <li>The height of a bar indicates how many content items fall within that range.</li>
+</ul>
+<p>Move your pointer over a bar to see its length range and the number of corresponding content items.</p>
+<p><img src='/assets/images/faqs/transcript-interval-2x.png' alt='The highlighted bar represents 3,404 content items with transcripts between 5,629 and 5,829 tokens long.'></p>
+
+<p><b>How to select a length range</b></p>
+<ol>
+  <li>Locate <b>Transcript length</b> in the search filters.</li>
+  <li>Move the left slider to set the minimum length.</li>
+  <li>Move the right slider to set the maximum length.</li>
+  <li>Click <b>Apply</b> to update your search results.</li>
+</ol>
+<p><img src='/assets/images/faqs/transcript-range-2x.png' alt='The right slider sets the maximum length to 52,721 tokens. The Apply button is below the slider.'></p>
+<p>To change an existing restriction, adjust the sliders and click <b>Apply changes</b>. Select <b>Reset</b> to remove the restriction.</p>
+
+<p><b>When is this useful?</b></p>
+<p>If you are looking for extended discussions of a subject, you can exclude very short items such as brief notices. Conversely, restricting your search to shorter transcripts can help you investigate news briefs or other short forms of reporting.</p>
+<p>Keep in mind that transcript length depends on the quality of text recognition and the way documents have been divided into individual content items. A short transcript may also result from incomplete text recognition or incorrect segmentation.</p>
 
 ## How does image search work? {#how-does-the-image-search-work}
 
