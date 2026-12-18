@@ -42,17 +42,47 @@ order: 6
 <p><b>Does a collection update automatically?</b></p>
 <p>A collection keeps the items you saved until you change its contents. New matches are not added automatically. Repeating the original search may produce different results as the corpus and its annotations evolve.</p>
 
-## Can I set a collection as a filter? {#set-collection-as-filter}
+## How can I use a collection as a search filter? {#set-collection-as-filter}
 
-### Yes, you can set your collections as filters in the search, Inspect & Compare and Text reuse features.
+### You can restrict a search to items in one or more personal collections. Combine a collection with keywords, dates, media sources, topics or other filters to investigate a particular subset of your research material.
 
-<p>Once you've saved a collection of articles, you can apply it as a filter, similar to how you would filter by publication date or language. Additionally, you can combine your personal collection with other filters, such as topics, newspaper title, or content length, to explore trends and patterns within your curated set of articles.</p><p><img src='/assets/images/faqs/collection-search-filter-screen.png'></p><p>You can also explore your collections using the Inspect & Compare feature. This allows you to inspect or compare two collections, or a collection and a query. For instance, if you want to inspect your collection of election coverage from 1920 in Switzerland with coverage in France, you can:</p><ol><li>Select your collection as a filter in both the A and B areas.</li><li>Refine the filters—set A for election coverage in Switzerland and B for France.</li></ol><p><img src='/assets/images/faqs/IC-collection-screen.png'></p><p>Similarly, you can use collections as filters in the Text Reuse feature, as shown in the screenshot below.</p><p><img src='/assets/images/faqs/TR-collection-screen.png'></p>
+<p><b>Searching within a collection</b></p>
+<p>Open your collection under <b>Collections</b> and select <b>Open in search page</b>. To add a collection to an existing search, follow these steps.</p>
+<ol>
+  <li>Open <a href='https://impresso-project.ch/app/search'>Search Text</a> while signed in.</li>
+  <li>Switch on <b>Enable Collections</b> in the search sidebar.</li>
+  <li>Expand the <b>Collection</b> filter.</li>
+  <li>Tick the box next to your collection and select <b>Apply</b>.</li>
+</ol>
+<p><img src='/assets/images/faqs/collection-filter-2x.png' alt='Enable Collections switched on with Election Coverage 1920 selected in the Collection filter.'></p>
+<p>For example, if your <i>Election Coverage 1920</i> collection includes newspapers from several countries, you could search for a candidate, restrict the results to Switzerland, or focus on the weeks before an election. These filters leave the saved collection unchanged.</p>
+
+<p><b>Using collections in Inspect &amp; Compare</b></p>
+<p>Open <a href='https://impresso-project.ch/app/compare'>Inspect &amp; Compare</a> and use <b>Refine</b> to add the same collection to queries A and B. For example, use the <b>Media source</b> filter to select Swiss newspapers for A and French newspapers for B. Use <b>Inspect</b> to read the two sets side by side, even if they have no items in common.</p>
 
 ## How can I merge collections? {#how-merge-collections}
 
-### To merge collections, you can select them as search filters in the search page, and create a new collection from the results.
+### Select two or more collections together in the Collection filter and save the combined search results as a new collection. The original collections remain unchanged.
 
-<p>For example, if you have two collections on the coverage of the First Moroccan Crisis (1905-06) and the Second Moroccan Crisis (1911), and want to merge them, simply select both collections as search filters. Once the combined results are displayed, you can export them as a new collection.</p><p><img src='/assets/images/faqs/collection-merge-screen.png'></p>
+<p>Suppose you have separate collections covering the First Moroccan Crisis (1905–1906) and the Second Moroccan Crisis (1911). To analyse the coverage of both crises together, create a combined collection.</p>
+<ol>
+  <li>Open <b>Search Text</b> and clear existing search terms and filters.</li>
+  <li>Switch on <b>Enable Collections</b>.</li>
+  <li>Expand the <b>Collection</b> filter and tick both collections in the same list.</li>
+  <li>Check that the filter includes items belonging to at least one selected collection (<b>OR</b>).</li>
+  <li>Select <b>Apply</b> and check the number of results.</li>
+  <li>Open <b>Save / Export</b> and select <b>Create Collection from Search Results</b>.</li>
+  <li>Give the new collection a name, such as <i>The Moroccan Crises</i>, and select <b>Create Collection</b>.</li>
+</ol>
+<p><img src='/assets/images/faqs/collection-merge-2x.png' alt='The two Moroccan Crisis collections selected together. The filter accepts items belonging to either collection.'></p>
+
+<p><b>What is the difference between OR and AND?</b></p>
+<ul>
+  <li><b>A OR B</b> includes items from either collection. Items in both appear only once.</li>
+  <li><b>A AND B</b> includes only items belonging to both collections.</li>
+</ul>
+<p>For example, if A contains 100 items and B contains 80, with 20 in common, their union contains 100 + 80 − 20 = <b>160 distinct items</b>. Their intersection contains <b>20 items</b>.</p>
+<p>To examine the intersection, open the results in the middle column of <b>Inspect &amp; Compare</b>.</p>
 
 ## How many items can I save in a collection? {#why-collections-are-limited}
 
