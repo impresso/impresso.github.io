@@ -1,16 +1,26 @@
 ---
-title: 'About the impresso project'
+title: 'About the Impresso project'
 lang: en
 order: 1
 ---
 
-**Impresso** is a Swiss-Luxembourgish research project that brings together historians, computational linguists, and designers to enrich historical newspapers and radio archives and to make them explorable for critical research.
+Learn more about the Impresso project, the historical media collections available through the Web App and the resources offered by the Impresso Datalab.
 
 ## Who is behind Impresso? {#who-is-behind-impresso}
 
-### The Impresso project is a Swiss-Luxembourgish research project dedicated to the computational enrichment of historical newspapers and radio archives and the development of new workflows for (digital) historians in a newly designed user interface.
+### Impresso is a Swiss-Luxembourgish research project that brings together historians, computational linguists, designers and developers to make historical newspapers and radio archives accessible for research.
 
-<p>The <a href='https://impresso-project.ch/project/objectives/'>objective</a> of the Impresso project is to enable critical text mining of media archives with an interdisciplinary consortium implementing a technological framework to extract, process, link, and explore data from print media and radio archives.</p><p>The core team consists of computational linguists, designers/developers as well as historians based at the <a href='http://dhlab.epfl.ch'>DHLAB of the École polytechnique fédérale de Lausanne (EPFL)</a>, the <a href='https://www.cl.uzh.ch/de.html'>Institute of Computational Linguistics at the University of Zurich</a>, the <a href='http://c2dh.uni.lu'>Luxembourg Centre for Contemporary and Digital History (C2DH)</a> and the <a href='https://www.unil.ch/hist/fr/home.html'>History Department of the University of Lausanne</a>. The project is funded by the <a href='http://www.snf.ch'>Swiss National Science foundation</a> (Grants CR-SII5_173719 and 213585) and the <a href='https://www.fnr.lu/'>Luxembourg National Research Fund</a> (Grant No. 17498891).</p><p>Our project is supported by associated partners who have agreed to contribute their media collections as well as their expertise and know-how in cultural heritage data curation, management and research. These include the National Library of Switzerland, the National Library of Luxembourg, the Austrian National Library, the Berlin State Library, the British Library, the French National Library, the Hamburg State and University Library, the Royal Library of Belgium, the Royal Library of the Netherlands, the Cantonal and University Library of Lausanne, the Radio Television Suisse, the Austrian Broadcasting Corporation, the British Broadcasting Corporation, DeutschlandRadio, the French National Audiovisual Institute, the Netherlands Institute for Sounds and Vision, Le Temps, Neue Zürcher Zeitung, the Entangled Media Histories Research Network for European Media Historians, Memoriav (the Swiss network for audiovisual cultural heritage preservation), and infoclio.</p><p>Take a look at our <a href='https://impresso-project.ch/'>project homepage</a> for more details.</p>
+<p>The <a href='https://impresso-project.ch/project/'>Impresso project</a> develops computational methods and interactive tools for exploring historical media across languages, national borders and different types of sources.</p>
+<p>Our <a href='https://impresso-project.ch/consortium/team/'>research team</a> is based at four institutions.</p>
+<ul>
+  <li>The Digital Humanities Laboratory (DHLAB) at the École polytechnique fédérale de Lausanne (EPFL)</li>
+  <li>The Department of Computational Linguistics at the University of Zurich</li>
+  <li>The Luxembourg Centre for Contemporary and Digital History (C²DH) at the University of Luxembourg</li>
+  <li>The History Department at the University of Lausanne</li>
+</ul>
+<p>Our <a href='https://impresso-project.ch/consortium/associated-partners/'>associated partners</a> contribute historical media collections and expertise in the preservation, management and study of cultural heritage.</p>
+<p><b>Funding</b></p>
+<p>The first Impresso project was funded by the Swiss National Science Foundation (SNSF, grant 173719). The second project is funded by the SNSF (grant 213585) and the Luxembourg National Research Fund (FNR, grant 17498891).</p>
 
 ## What data do you have in your corpus? {#which-newspapers}
 
@@ -20,6 +30,13 @@ order: 1
 
 ## What is the Impresso Datalab? {#what-impresso-datalab}
 
-### An Impresso Datalab is currently under development.
+### The Impresso Datalab provides resources for exploring the Impresso corpus and working with historical media data programmatically. It includes a corpus catalogue, documentation, Jupyter notebooks and access to the Impresso API.
 
-If you’re interested in the Impresso Datalab and would like to keep updated on our latest releases, make sure to subscribe to our <a href='https://mailchi.mp/1a05f946a602/w826p8gjtz'>mailing list</a>. 
+<p>The <a href='https://impresso-project.ch/datalab/'>Impresso Datalab</a> complements the interactive search and analysis tools available in the Web App.</p>
+<p><b>Explore the available data</b></p>
+<p>Use the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Corpus Catalogue</a> to investigate which collections are available, their temporal coverage and the conditions under which you can access the data.</p>
+<p><b>Work with the data in Python</b></p>
+<p>The Datalab provides Jupyter notebooks that demonstrate how to retrieve, process and analyse Impresso data. You can adapt these examples to your own research questions.</p>
+<p>For example, the <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> shows how to search for a term and filter the results using the Impresso API.</p>
+<p><b>Access the API</b></p>
+<p>Sign in to the Datalab to <a href='https://impresso-project.ch/datalab/token/'>obtain a personal API token</a>. Your access permissions also apply when retrieving data programmatically.</p>
