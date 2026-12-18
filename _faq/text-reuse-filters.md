@@ -4,25 +4,48 @@ lang: en
 order: 8
 ---
 
-The **text reuse filters** narrow down clusters of reused passages by year, cluster size, lexical overlap, and time span.
+Use the **text reuse filters** to explore when passages appeared, how often they were reproduced and how closely their wording resembles other passages in the same cluster. You can combine these filters with keywords, media sources and other search criteria.
 
-## How to read histograms? {#how-to-read-histograms}
+## How do I read the text reuse histograms? {#how-to-read-histograms}
 
-### Each histogram is divided into 100 slots and results are evenly distributed across them. For more details, please refer below to each specific text reuse filter.
+### Each histogram groups matching passages by cluster size, lexical overlap or time span. Each bar represents a value or range of values. Its height indicates the number of matching passages in that range.
 
-<p>To explore a specific slot in a histogram, you can click on it and explore the passages in the range in a modal dialogue window. There you can modify the ranges and set them as an additional search criteria.</p><p><img src='/assets/images/faqs/TR-histogram-screen.png'></p>
+<p><b>Reading a histogram</b></p>
+<p>Read the values along the horizontal axis. Move the pointer over a bar to see its range and the corresponding number of results. The ranges depend on your search and may change when you apply additional filters.</p>
+<p>Several matching passages can belong to the same cluster. A bar can therefore represent many more passages than clusters.</p>
 
-## What is the number of passages per year? {#text-reuse-filter-year}
+<p><b>Filtering your results</b></p>
+<p>Use the sliders below a histogram to restrict the range. Alternatively, click a bar to preview the corresponding passages.</p>
+<p>Adjust the minimum and maximum values and select <b>Preview filter</b> to inspect the results. For example, enter 2 in both fields under <b>Cluster size</b> to find pairs of passages.</p>
+<p><img src='/assets/images/faqs/reuse-preview-2x.png' alt='Cluster size preview with both limits set to 2 and the Preview filter button.'></p>
+<p>Select <b>Add to search</b> to combine the range with your current search or <b>Replace current search</b> to start a new search using the selected range.</p>
 
-### This filter displays the total count of text reuse passages per year for a given query.
+## What does the number of passages per year show? {#text-reuse-filter-year}
 
-<p> It provides a first indication of the years during which text reuse occurred most frequently.</p><p><b>Usage example</b></p> You can use time sliders or enter precise date ranges to inspect how text reuse was distributed over time.<p><img src='/assets/images/faqs/TR-number-years-screen.png'></p>
+### The number of passages per year shows how many passages matching your search were published in each year. It helps you identify periods when the material you are investigating appeared particularly often.
+
+<p>Each passage counts towards the year of publication of the newspaper item in which it appears. Passages from the same cluster can therefore contribute to different years.</p>
+<p>Suppose a report appears in three newspapers in December 1918 and two more in January 1919. If all five passages match your search, three count towards 1918 and two towards 1919.</p>
+<p>A peak may reflect widespread circulation of a report or extensive coverage of an event. It may also reflect differences in the availability of newspapers, the volume of published material or the coverage of text reuse detection. Inspect the underlying passages and sources before drawing historical conclusions.</p>
 
 ## What is cluster size? {#text-reuse-filter-textReuseClusterSize}
 
-### The cluster size filter shows the distribution of text reuse cluster sizes, meaning how many passages each cluster contains.
+### Cluster size is the total number of passages belonging to a text reuse cluster. Use this filter to focus on texts that occur only a few times or on material that circulated more widely.
 
-<p>The histogram provides a visual overview of this distribution, highlighting the highest cluster size count. It groups clusters by size and displays their total number.</p><p>To determine the range each slot in the histogram represents, we take the largest cluster size from the query results and divide it by 100. For example, if the largest cluster has 400 passages, we calculate 400 / 100 = 4. This means that each slot in the histogram covers a range of 4 passages. The first slot represents clusters with 2 to 5 passages (with 2 being the minimum possible size), the next slot represents clusters with 6 to 10 passages, and so on.</p><p><img src='/assets/images/faqs/TR-cluster-size1-screen.png'></p><p>It's important to note that the data may include very large clusters with zero or very low lexical overlap. For example, there is a cluster with over 45,000 passages but 0% lexical overlap. To make the results more meaningful, we recommend setting a lexical overlap filter to at least 1% to exclude these large, less relevant clusters and obtain more intelligible insights.</p><p><b>Usage example</b> You can use the sliders to specify a range of interest for cluster sizes. For example, you can filter out smaller clusters or focus on larger ones, depending on the type of content you're interested in analyzing. Filtering by cluster size allows you to exclude or focus on outliers, but keep in mind that different cluster sizes can correspond to different types of content.</p><p><img src='/assets/images/faqs/TR-cluster-size2-screen.png'></p>
+<p>Several passages can come from the same newspaper. The cluster size can therefore exceed the number of different newspapers represented.</p>
+
+<p><b>How does a search affect the count?</b></p>
+<p>Suppose a cluster contains five passages from four newspapers. Only two passages contain your search term.</p>
+<ul>
+  <li>The cluster size remains <b>5</b>.</li>
+  <li>Your search returns <b>2 matching passages</b> from this cluster.</li>
+  <li>Both passages contribute to the histogram bar whose range includes 5.</li>
+</ul>
+
+<p><b>How can I use this filter?</b></p>
+<p>Set both limits to <b>2</b> to investigate pairs of related passages. Your other filters may match just one passage in a pair.</p>
+<p><img src='/assets/images/faqs/reuse-size-2x.png' alt='Cluster size restricted to 2 for passages containing grippe and excluding vaccin.'></p>
+<p>Select larger clusters to investigate material that circulated more widely. Large clusters may contain recurring advertisements, standardised notices or loosely related passages. Combine cluster size with lexical overlap and inspect individual examples to assess their relevance.</p>
 
 ## What is lexical overlap? {#text-reuse-filter-textReuseClusterLexicalOverlap}
 
