@@ -101,6 +101,30 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 <p><b>Sorting results</b></p>
 <p>Use <b>Order By</b> to show the oldest images first (<b>Date ascending</b>) or the newest first (<b>Date descending</b>). When you search for visually similar images, Impresso displays the results by similarity.</p>
 
+## How do I find, listen to and cite a radio broadcast? {#how-do-i-find-listen-to-and-cite-a-radio-broadcast}
+
+### You can search radio transcripts and use the Media type filter to show only radio broadcasts. Sign in to open a broadcast. Access to the transcript and permission to play the recording may differ.
+
+<p><b>Finding radio broadcasts</b></p>
+<p>Enter a keyword in <a href='https://impresso-project.ch/app/search'>Search Text</a> and press Enter. For example, search for <i>grippe</i> to find discussions of influenza on French-language radio.</p>
+<p>Expand <b>Media type</b>, tick the box next to <b>radio broadcast</b> and select <b>Apply</b>. Clicking the label itself opens a panel with more information.</p>
+<p><img src='/assets/images/faqs/radio-filter-2x.png' alt='Media type filter with radio broadcast ticked and the Apply button below.'></p>
+<p>Use the date and <b>Media source</b> filters to narrow the results to a particular period or programme. To see which programmes and years are available, open <a href='https://impresso-project.ch/app/sources'>Explore → Sources</a>.</p>
+<p><img src='/assets/images/faqs/radio-results-2x.png' alt='Search results for grippe restricted to radio broadcasts, showing a result from Le téléphone sonne with its date, listening time and archive.'></p>
+
+<p><b>Listening and following the transcript</b></p>
+<p>Open a broadcast from the results. For example, <a href='https://impresso-project.ch/app/audio-content-item/TelSonne-1995-09-21-a-i0001'>Les ravages de la grippe et comment s’en protéger</a> is an episode of <i>Le téléphone sonne</i> broadcast on 21 September 1995 and provided by the Institut national de l’audiovisuel (INA).</p>
+<p>The <b>Transcript</b> tab shows the available transcription and audio player. <b>Listening time</b> indicates the duration of the recording.</p>
+<p>Select <b>Play</b> to listen to the recording. As the audio plays, the corresponding words in the transcript are highlighted automatically, allowing you to follow the spoken text.</p>
+<p>Conversely, click any word in the aligned transcript to jump to the corresponding point in the recording. You can also use the playback slider to navigate through the broadcast.</p>
+<p>With partial access, you may see the player and read the transcript even if you cannot play the recording.</p>
+
+<p><b>How reliable are the transcripts?</b></p>
+<p>Impresso uses automatic speech recognition (ASR) to convert speech into searchable text. Names and unfamiliar words can be misrecognised, especially when speakers overlap or the recording quality is poor. Before analysing or quoting a passage, check it against the recording whenever possible.</p>
+
+<p><b>Citing a radio broadcast</b></p>
+<p>Open the <b>Cite as</b> tab for citation details. Include the episode title, programme, broadcast date, archive and a link to the item. If you refer to a particular passage, add its timestamp. See the <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#how-can-i-cite-impresso'>guidance on citing Impresso material</a> for examples and conditions on quotations.</p>
+
 ## How do search modes work? {#how-do-search-modes-work}
 
 ### Choose the search mode that best matches how you want to explore the corpus. Switching modes changes how your query is processed without losing your active dataset filters.
