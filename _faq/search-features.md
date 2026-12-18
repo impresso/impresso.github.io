@@ -48,6 +48,20 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 <p>If your search returns too few results, try removing a filter or adding alternative spellings with OR. Historical spelling variations and text recognition errors can affect keyword searches.</p>
 
+## Why does my search return no results? {#why-does-my-search-return-no-results}
+
+### A search may return no results because your filters are too restrictive, the material is missing from the corpus, or the words you are looking for were written or recognised differently. Start with a simpler query and add filters gradually.
+
+<p>Try the following steps.</p>
+<ul>
+  <li><b>Check your filters.</b> Remove filters one at a time to identify which condition excludes the results you expected.</li>
+  <li><b>Try alternative spellings.</b> Historical names, place names and other words may have changed over time. Use OR to include different variants.</li>
+  <li><b>Try a shorter search.</b> A distinctive word may be easier to find than a complete phrase, especially when the digitised text contains recognition errors.</li>
+  <li><b>Consider other languages.</b> The same event may have been described using different terms in different languages.</li>
+  <li><b>Check the available sources.</b> Open <a href='https://impresso-project.ch/app/sources'>Sources</a> to verify that the publication and period you are interested in are covered.</li>
+</ul>
+<p>If you know the publication and date of a particular article, try browsing the corresponding issue directly. A scanned page may be available even if its text cannot be found through a keyword search.</p>
+
 ## What do ngrams show? {#what-are-ngram}
 
 ### Ngrams in the Impresso web app display the frequencies of keywords' occurrences within the Impresso collection over a timeline. This count is calculated for each year and reflects the number of times a keyword appears, without grouping these occurrences by article.
