@@ -4,61 +4,122 @@ lang: en
 order: 2
 ---
 
-Access to the full corpus requires a user account and a signed Non-Disclosure Agreement, while copyright and the **Terms of Use** define how the material may be used, downloaded, and cited.
+You can explore Impresso without an account. What you can read, listen to or download depends on your user plan and the permissions for each item. The [Terms of Use](https://impresso-project.ch/app/terms-of-use) explain how you may use the material.
 
 ## Why can’t I access the entire corpus? {#how-can-i-get-access}
 
-### To gain access to the entire collection you need to register an account and comply with our terms of use by signing a Non-Disclosure-Agreement (NDA).
+### Impresso brings together material from many archives. Each archive has its own access conditions. Even with an account, you may be able to read a transcript but have no access to the original scan or recording.
 
-<p>From a legal perspective, there is a risk that content creators could make claims to their rights to texts and images which were published in a newspaper. This is why unrestricted access is only possible for the subset of newspapers which are in the public domain. To gain access to the whole collection, you need to sign a Non Disclosure Agreement (NDA).</p><p>The <a href='https://impresso-project.ch/assets/documents/impresso_NDA.pdf'>NDA</a> can be found on the <a href='https://impresso-project.ch/app/'>Impresso-app homepage</a>. We will provide you with a user account upon reception of your signed NDA.</p><p>Please see the <a href='/app/terms-of-use'>Terms of Use</a> to learn more about the usage rights for the Impresso corpus.</p>
+<p>Open <a href='https://impresso-project.ch/app/plans'>Data Access → User Plans</a> to see what your plan covers. Some collections require additional permission from the institution that provided them.</p>
+<p>If you already have an account, make sure you’re signed in. If your student status or academic affiliation has changed, you can request a change of plan.</p>
+
+## What can I access with each user plan? {#what-can-i-access-with-each-user-plan}
+
+### Guests can explore the public-domain collections, metadata and semantic enrichments. A free account lets you save collections and use the API. Students and academic researchers can request access to additional protected material.
+
+<ul>
+  <li><b>Guest User</b> — Explore Impresso without creating an account. You can search metadata and automatically identified information such as people, places and topics.</li>
+  <li><b>Basic User</b> — Create, save and export personal collections, obtain an API token and access some protected material.</li>
+  <li><b>Student User</b> — With proof of enrolment, you can access additional protected material alongside the Basic User features.</li>
+  <li><b>Academic User</b> — With proof of academic affiliation, you can access additional protected material alongside the Basic User features.</li>
+</ul>
+<p>The <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> lists permissions separately for scans, transcripts, images, audio and exports. Check the entry for the type of material you need.</p>
+
+## How do I request a change of user plan? {#how-do-i-request-a-change-of-user-plan}
+
+### Sign in, open the menu under your name in the top-right corner and select Request change of plan. Choose the plan that matches your current status.
+
+<p>For the Student User plan, provide proof of enrolment. For the Academic User plan, provide proof of academic affiliation. Follow the instructions in the form and submit your request for review.</p>
+<p>You can <a href='https://impresso-project.ch/app/plans'>compare the plans</a> before you apply.</p>
+
+## Why can I find an item but not read its transcript, see its scan or play its audio? {#why-is-access-to-an-item-restricted}
+
+### Search results can include items whose title, transcript, scan or recording is restricted. You may still see information such as the source and publication date.
+
+<p>For example, you can explore the <i>Journal de Genève</i> with a Basic User account. Exporting its transcripts requires at least a Student User plan. Check the <a href='https://impresso-project.ch/datalab/corpus-overview/'>corpus overview</a> for the requirements that apply to your source.</p>
+<p>For radio broadcasts, sign in to open the item. Access to the transcript and permission to play the recording can differ.</p>
+<p>In text search, use <b>Availability in Web App</b>, <b>Transcript availability</b> or <b>Facsimile availability</b> to narrow your results. A facsimile is a scan of the original page. Check the item’s access information to see what you can open with your plan.</p>
+<p>If a page or recording is missing from the archive, changing plans won’t make it available.</p>
 
 ## Can I use Impresso in the classroom? {#can-i-use-impresso-interface-in-the-classroom}
 
-### Of course! With the same restrictions as for other uses. Impresso is already being used in a variety of educational settings, we would be very happy to hear about your experience!
+### Yes. For classroom activities, choose public-domain material or protected material that explicitly permits Educational Use. Check that your students can open the items you assign.
 
-<p>All material restrictions apply equally in a teaching context, please see the <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use page</a>. It could be a good opportunity to introduce legal matters related to primary sources and research data to the students.</p><p><b>Further reading</b> For more insight into educational material related to Impresso you can refer to the following sources:</p><ul><li><a href='https://ranke2.uni.lu/u/archival-digital-turn/'>Ranke.2 lesson “The digitisation of newspapers: how to turn a page”: Bunout, Estelle, and Marten Düring. “The Digitisation of Newspapers: How to Turn a Page.” In <i>From the Archival to the Digital Turn · Ranke.2.</i></a></li><li><a href='https://doi.org/10.1080/01615440.2024.2344004'>Düring, Marten, Estelle Bunout, and Daniele Guido. “Transparent Generosity. Introducing the Impresso Interface for the Exploration of Semantically Enriched Historical Newspapers.” Historical Methods: A Journal of Quantitative and Interdisciplinary History, June 14, 2024, 35–55.</a></li><li><a href='https://impresso-project.ch/assets/impresso-challenges-1.2.3.pdf'>Learn Impresso with the Impresso Challenges</a></li><li><a href='https://www.youtube.com/@impressoproject978'>Impresso Project Youtube channel</a></li></ul>
+<p>For example, if you plan to discuss a scanned page, check access to the scan itself. Students may have different permissions from yours. Share the Impresso link so that each student can open the item with their own account where required.</p>
+<p>See <a href='https://impresso-project.ch/app/terms-of-use'>section 7 of the Terms of Use</a> for permitted uses.</p>
+<p><b>Teaching resources</b></p>
+<ul>
+  <li><a href='https://impresso-project.ch/assets/impresso-challenges-1.2.3.pdf'>Impresso Challenges</a> offers practical exercises for exploring the Web App.</li>
+  <li><a href='https://ranke2.uni.lu/u/archival-digital-turn/'>The Digitisation of Newspapers: How to Turn a Page</a> introduces the choices involved in digitising newspapers.</li>
+  <li><a href='https://www.youtube.com/@impressoproject978'>Impresso video tutorials</a> demonstrate research workflows.</li>
+  <li><a href='https://doi.org/10.1080/01615440.2024.2344004'>Transparent Generosity</a> discusses the design of the Impresso interface.</li>
+</ul>
 
 ## What about copyrights? {#what-are-the-copyrights}
 
-### Newspapers accessible through the Impresso interface are governed by varying copyright conditions, which are determined at the issue level for each newspaper.
+### Check the copyright status and permitted uses of the material you want to use. Being able to view an item in Impresso does not automatically give you permission to redistribute it.
 
-<p>These conditions specify how users may access and utilize the content, and they are essential to understand for responsible usage of the platform.</p><p>Most newspapers in the Impresso collection are available for free personal and academic use, as outlined in the ‘Personal and Academic Use’ section of the <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a>. Additionally, some newspapers are in the public domain, meaning they are not subject to any restrictions. Specifically, newspapers from the National Library of Luxembourg can be used without restriction up to 1877, but from 1878 onwards, they are available only for personal and academic use.</p><p>The specific copyright information for each newspaper can be found in three places on the Impresso platform:</p><ul><li><b>On the individual newspaper page</b>: This page provides details about the copyright status and conditions of use for the entire newspaper.</li><li><b>In exported collections:</b> The CSV file includes the copyright information for each article.</li><li><b>In the search results snippets.</b></li></ul><p>To filter articles based on their copyright status, you can use the 'filter by access rights' option within the platform. This allows you to select articles that fall under specific categories of licenses.</p><p><img src='/assets/images/faqs/access-rights-screen.png'></p>
+<p>Use the <b>Copyright Status</b> filter in search. You can also check the copyright information on an item or in an exported results list.</p>
+<ul>
+  <li><b>Public Domain</b> means that copyright protection has expired or does not apply.</li>
+  <li><b>Protected Domain</b> means that copyright still applies. Check which uses the item allows. These may include <b>Research Use</b>, <b>Educational Use</b> or <b>Personal Use</b>.</li>
+</ul>
+<p>For example, an item available for research may require separate permission for classroom use. If the status is unclear, treat the material as protected and <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a>.</p>
+<p>The <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a>, sections 6–8, also set limits on mass downloading, redistribution and commercial use.</p>
 
 ## What do you mean by ‘Impresso material’? {#what-do-you-mean-by-impresso-material}
 
-### This includes all images, text, metadata, the semantic annotations and the interface.
+### Impresso gives you access to historical sources, information about those sources and the results of automated analysis. Different conditions apply to each.
 
-<p>We distinguish between the following assets:</p><ul><li>newspaper images and text, subject to copyrights (see the rights statements pages).</li><li>newspaper metadata, free for use under a <a href='https://creativecommons.org/licenses/by/4.0/deed.en'>CC BY 4.0 license</a>.</li><li>newspaper metadata, free for use under a <a href='https://creativecommons.org/licenses/by/4.0/deed.en'>CC BY 4.0 license</a>.</li><li>semantic annotations, free for use under a <a href='https://creativecommons.org/licenses/by-sa/4.0/deed.en'>CC BY SA 4.0 license</a> (will be released at the end of the project).</li><li>Impresso interface, including front end design and back end database and system architecture, under a <a href='https://www.gnu.org/licenses/agpl-3.0.en.html'>GNU AGPLv3 license</a> (will be released at the end of the project).</li></ul>
+<ul>
+  <li><b>Archive material</b> includes newspaper scans, images, radio recordings and transcripts. Check the permissions for the material you want to use.</li>
+  <li><b>Metadata</b> describes an item, for example its title, source and publication date. Unless otherwise specified, Impresso makes metadata available under <a href='https://creativecommons.org/publicdomain/zero/1.0/'>CC0 1.0</a>.</li>
+  <li><b>Semantic enrichments</b> include automatically identified names, places and topics. Unless otherwise specified, these are available under <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>, which requires attribution and sharing adaptations under the same terms.</li>
+</ul>
+<p>If you want to reuse Impresso software, check the licence in the relevant <a href='https://github.com/impresso'>Impresso code repository</a>.</p>
 
 ## How shall I cite documents and the project? {#how-can-i-cite-impresso}
 
-### You can cite all Impresso material, in accordance with good scientific practices. Read more below.
+### Open an item and select Cite as. Include the source details, the data owner, the Impresso link and, where available, the archive’s permanent link. If you used Impresso to analyse the material, cite the project as well.
 
-<b>Citing newspaper articles from Impresso</b><p>When citing individual newspaper articles found on Impresso, please include both the traditional citation information (author, title, newspaper, and publication date) along with the URL and the date of access to the digitized version. This ensures that readers know you are referencing a digitized source and allows them to locate the same material.</p><p><b>Example:</b> To cite the article <i>'Sous le joug de l’Office suisse de compensation'</i>, written by Emile Duperrex on November 7, 1950, in the <i>Journal de Genève</i>, accessed via Impresso on September 20, 2024, using the Chicago Manual of Style, the citation would look like:</p><ul><li>Duperrex, Emile. 'Sous le joug de l’Office suisse de compensation.' <i>Journal de Genève</i>, November 7, 1950, p. 7. Available on Impresso: <a>https://Impresso-project.ch/app/issue/JDG-1950-11-07-a/view?p=7&articleId=i0087</a>. Accessed: 20 September 2024.</li></ul><p>Ensure you adjust the citation style based on the standards required by your institution or discipline.</p><b>Citing the Impresso Project</b><p>When referencing the Impresso project itself, please use the following citation format. This is especially relevant when citing the platform in introductions or methodologies in research papers.</p><ul><li>“Impresso - Media Monitoring of the Past II. Beyond Borders: Connecting Historical Newspapers and Radio” (“Impresso”) funded by the Swiss National Science Foundation (SNSF 213585) and the Luxembourg National Research Fund (17498891), <a>https://impresso-project.ch</a></li></ul><p>Additionally, publications on the web app, system architecture, and data publications can be found on the <a href='https://impresso-project.ch/outputs/'>project website</a>.</p>
+<p><b>Newspaper articles</b></p>
+<p>Give the author and article title where available, followed by the newspaper, date and page. Add the archive details and links. Here is an example from the Le Temps archives.</p>
+<blockquote><p>Duperrex, Emile. “Sous le joug de l’Office suisse de compensation.” <i>Journal de Genève</i>, 7 November 1950, p. 7. Le Temps archives. <a href='https://impresso-project.ch/app/issue/JDG-1950-11-07-a/view?p=7&amp;articleId=i0087'>View in Impresso</a>. Accessed 20 September 2024.</p></blockquote>
+<p><b>Radio broadcasts</b></p>
+<p>Give the episode title, programme, broadcast date and archive. If you refer to a particular passage, add its timestamp.</p>
+<blockquote><p>“Les ravages de la grippe et comment s’en protéger.” <i>Le téléphone sonne</i>, 21 September 1995. Institut national de l’audiovisuel (INA). <a href='https://impresso-project.ch/app/audio-content-item/TelSonne-1995-09-21-a-i0001'>View in Impresso</a>. Accessed 18 December 2026.</p></blockquote>
+<p>Check any conditions the data owner places on quotations. <a href='https://impresso-project.ch/app/terms-of-use'>Section 9 of the Terms of Use</a> includes specific guidance for INA recordings.</p>
+<p><b>The Impresso project</b></p>
+<blockquote><p><a href='https://impresso-project.ch/'>Impresso – Media Monitoring of the Past II. Beyond Borders: Connecting Historical Newspapers and Radio</a>. Funded by the Swiss National Science Foundation (SNSF 213585) and the Luxembourg National Research Fund (17498891).</p></blockquote>
+<p>If you used a particular dataset or method, see the <a href='https://impresso-project.ch/outputs/'>project publications</a> for references.</p>
 
 ## Can I download metadata, text and images? {#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts}
 
-### While users can download a limited number of items from the Impresso platform, automatic mass-downloads of newspaper images and texts, particularly those that may be protected by copyright, are not allowed.
+### You can export search results as a CSV file. Your permissions determine which fields contain data. The Impresso Terms of Use prohibit mass downloading through the Web App and API, including for public-domain material.
 
-<p>However, you are allowed to download up to 10,000 items, including metadata, text, and annotations, for academic or personal use in accordance with our <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a>. For larger or customized data exports, particularly for scientific research purposes, bulk use may be possible under specific conditions. In such cases, please contact the Impresso team at <a>info@impresso-project.ch</a> to discuss your needs and request permission.</p>
+<p>In text search, open <b>Save / Export → Export result list as CSV</b>. The file can include metadata, semantic enrichments and transcript text where permitted. A CSV export does not include the page scans or image files themselves.</p>
+<p>For scans and images, check the individual item’s access conditions. If you need a complete dataset or a large research collection, <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> to ask what is available. See <a href='https://impresso-project.ch/app/terms-of-use'>section 8 of the Terms of Use</a>.</p>
 
 ## Why are some pages or issues not searchable? {#why-are-some-pages-or-issues-not-searchable}
 
-### In most cases, we rely on the data provided by our partners who used Optical Character Recognition (OCR) and Optical Layout Recognition (OLR) to process their collections. However, these tools are not flawless, and errors sometimes occur during processing.
+### You may be able to browse a scanned page even when a keyword search misses it. Search relies on machine-readable text, which may be missing or contain recognition errors.
 
-<p>This can result in certain pages or issues being unsearchable, either due to limitations in text recognition or technical issues with our search engine.If a page is present but not searchable, it may be due to the failure of the OCR to recognize the text accurately, meaning that the page may still be visible for browsing but cannot be retrieved through a keyword search. While we make an effort to minimize these issues, some errors are inevitable when dealing with large-scale historical digitized collections.</p>
+<p>Optical character recognition (OCR) converts the printed page into text. If the software misreads a name, a search for the correct spelling may miss the article. Errors in identifying article boundaries can also separate a headline from its text.</p>
+<p>If you know the newspaper and date, try browsing the issue directly. If you know only the name or phrase, try a shorter search or a spelling variant.</p>
 
 ## Why are some documents and newspaper issues incomplete? {#why-are-some-documents-or-issues-incomplete}
 
-### The corpus we build is a product of collaboration with multiple partners, and there are various reasons why some content may be missing or incomplete.
+### A library’s holdings may have gaps. Other pages or issues may be missing because they were never digitised or because files were lost or damaged during processing or transfer.
 
-<p>Here are a few key factors:<ul><li><b>Digitization gaps:</b> Not all issues were available for digitization from our partner libraries due to incomplete collections. Additionally, in some cases, single pages or entire issues may have been missed during the digitization process. This means the newspaper overview may show that an issue exists, but the corresponding files may be missing. There are also cases where pages were digitized but were not processed by OCR, making them available for browsing but not searchable.</li><li><b>Data transfer issues:</b> The digitization process involves multiple partners and transfers across different stages, such as between libraries, OCR providers, hosting services, and finally, Impresso. During these transfers, issues such as file corruption or missing files can occur. For instance, unreadable .zip files found during data transfer from hard drives could not be recovered, and full traceability of these errors remains a challenge.</li></ul></p><p>To help users understand what’s available, we display the total count of pages and issues per year in the <a href='https://impresso-project.ch/app/newspapers/'>Newspaper Overview</a>. If you’re conducting date-specific queries, we recommend checking how much content is missing in those periods. In future updates, we plan to offer more detailed views of missing content for individual newspapers.</p>
+<p>Check <a href='https://impresso-project.ch/app/sources'>Sources</a> to see which years are covered. For a particular date or page, compare the issue with the partner archive’s catalogue or digital copy where available.</p>
+<p>If you can see a scan but cannot find its text by searching, the problem may be text recognition. If the item displays an access restriction, check your user plan.</p>
 
 ## Do you have an API? {#do-you-have-an-api}
 
-### Yes, we provide access to the Impresso platform via an API for advanced users who wish to integrate our data into their own applications or workflows.
+### Yes. You can use the Impresso API to search the corpus, retrieve metadata and work with results in your own code. Your user plan and the item’s permissions still apply.
 
-If you are interested in utilizing the API, please reach out to us at <a>info@impresso-project.ch</a> for more information and access details. 
+<p>Sign in to the <a href='https://impresso-project.ch/datalab/token/'>Impresso Datalab to obtain a personal API token</a>. Tokens expire. Keep yours private and leave it out of shared notebooks and code.</p>
+<p>The <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> shows how to connect, search for a term and filter the results. The <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a> also apply to API requests.</p>
 
 ## I would like to give feedback {#i-would-like-to-give-feedback}
 
