@@ -95,27 +95,31 @@ You can explore Impresso without an account. What you can read, listen to or dow
 
 ## Can I download metadata, text and images? {#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts}
 
-### While users can download a limited number of items from the Impresso platform, automatic mass-downloads of newspaper images and texts, particularly those that may be protected by copyright, are not allowed.
+### You can export search results as a CSV file. Your permissions determine which fields contain data. The Impresso Terms of Use prohibit mass downloading through the Web App and API, including for public-domain material.
 
-<p>However, you are allowed to download up to 10,000 items, including metadata, text, and annotations, for academic or personal use in accordance with our <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a>. For larger or customized data exports, particularly for scientific research purposes, bulk use may be possible under specific conditions. In such cases, please contact the Impresso team at <a>info@impresso-project.ch</a> to discuss your needs and request permission.</p>
+<p>In text search, open <b>Save / Export → Export result list as CSV</b>. The file can include metadata, semantic enrichments and transcript text where permitted. A CSV export does not include the page scans or image files themselves.</p>
+<p>For scans and images, check the individual item’s access conditions. If you need a complete dataset or a large research collection, <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> to ask what is available. See <a href='https://impresso-project.ch/app/terms-of-use'>section 8 of the Terms of Use</a>.</p>
 
 ## Why are some pages or issues not searchable? {#why-are-some-pages-or-issues-not-searchable}
 
-### In most cases, we rely on the data provided by our partners who used Optical Character Recognition (OCR) and Optical Layout Recognition (OLR) to process their collections. However, these tools are not flawless, and errors sometimes occur during processing.
+### You may be able to browse a scanned page even when a keyword search misses it. Search relies on machine-readable text, which may be missing or contain recognition errors.
 
-<p>This can result in certain pages or issues being unsearchable, either due to limitations in text recognition or technical issues with our search engine.If a page is present but not searchable, it may be due to the failure of the OCR to recognize the text accurately, meaning that the page may still be visible for browsing but cannot be retrieved through a keyword search. While we make an effort to minimize these issues, some errors are inevitable when dealing with large-scale historical digitized collections.</p>
+<p>Optical character recognition (OCR) converts the printed page into text. If the software misreads a name, a search for the correct spelling may miss the article. Errors in identifying article boundaries can also separate a headline from its text.</p>
+<p>If you know the newspaper and date, try browsing the issue directly. If you know only the name or phrase, try a shorter search or a spelling variant.</p>
 
 ## Why are some documents and newspaper issues incomplete? {#why-are-some-documents-or-issues-incomplete}
 
-### The corpus we build is a product of collaboration with multiple partners, and there are various reasons why some content may be missing or incomplete.
+### A library’s holdings may have gaps. Other pages or issues may be missing because they were never digitised or because files were lost or damaged during processing or transfer.
 
-<p>Here are a few key factors:<ul><li><b>Digitization gaps:</b> Not all issues were available for digitization from our partner libraries due to incomplete collections. Additionally, in some cases, single pages or entire issues may have been missed during the digitization process. This means the newspaper overview may show that an issue exists, but the corresponding files may be missing. There are also cases where pages were digitized but were not processed by OCR, making them available for browsing but not searchable.</li><li><b>Data transfer issues:</b> The digitization process involves multiple partners and transfers across different stages, such as between libraries, OCR providers, hosting services, and finally, Impresso. During these transfers, issues such as file corruption or missing files can occur. For instance, unreadable .zip files found during data transfer from hard drives could not be recovered, and full traceability of these errors remains a challenge.</li></ul></p><p>To help users understand what’s available, we display the total count of pages and issues per year in the <a href='https://impresso-project.ch/app/newspapers/'>Newspaper Overview</a>. If you’re conducting date-specific queries, we recommend checking how much content is missing in those periods. In future updates, we plan to offer more detailed views of missing content for individual newspapers.</p>
+<p>Check <a href='https://impresso-project.ch/app/sources'>Sources</a> to see which years are covered. For a particular date or page, compare the issue with the partner archive’s catalogue or digital copy where available.</p>
+<p>If you can see a scan but cannot find its text by searching, the problem may be text recognition. If the item displays an access restriction, check your user plan.</p>
 
 ## Do you have an API? {#do-you-have-an-api}
 
-### Yes, we provide access to the Impresso platform via an API for advanced users who wish to integrate our data into their own applications or workflows.
+### Yes. You can use the Impresso API to search the corpus, retrieve metadata and work with results in your own code. Your user plan and the item’s permissions still apply.
 
-If you are interested in utilizing the API, please reach out to us at <a>info@impresso-project.ch</a> for more information and access details. 
+<p>Sign in to the <a href='https://impresso-project.ch/datalab/token/'>Impresso Datalab to obtain a personal API token</a>. Tokens expire. Keep yours private and leave it out of shared notebooks and code.</p>
+<p>The <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> shows how to connect, search for a term and filter the results. The <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a> also apply to API requests.</p>
 
 ## I would like to give feedback {#i-would-like-to-give-feedback}
 
