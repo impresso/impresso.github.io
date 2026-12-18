@@ -49,15 +49,48 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 
 ## What is lexical overlap? {#text-reuse-filter-textReuseClusterLexicalOverlap}
 
-### This filter reveals the distribution of lexical overlap in percentages. Lexical overlap measures how much text is shared between different passages in a cluster.
+### Lexical overlap indicates how much vocabulary the passages in a text reuse cluster have in common. Higher percentages indicate more shared vocabulary. Use the filter to distinguish closely matching texts from passages with greater variation.
 
-<p>If two passages use a lot of the same words, their lexical overlap will be high. If they share fewer words, the overlap will be low.<ul><li>High overlap means the passages are very similar, almost like copies of each other.</li><li>Low overlap means the passages are different, with fewer shared words.</li></ul></p><p>The lexical overlap helps you decide how closely related the passages are to one another when searching through large collections of text.</p><p>The lexical overlap histogram is divided into 100 slots, each representing a 1% range. The results are evenly distributed across these slots. When you hover over a specific slot, the histogram displays the number of results for that percentage value. For example, if the mouseover shows “value: 72% 368 results”, it means there are 368 passages with a lexical overlap score of 72%.</p><p><img src='/assets/images/faqs/LO-histo-screen.png'></p><p><b>Usage example</b> If you want to identify near-duplicates, you can focus on clusters with high lexical overlap. On the other hand, to find passages that are related but not identical, look for clusters with lower lexical overlap.</p><p><img src='/assets/images/faqs/LO-histo2-screen.png'></p>
+<p><b>How is lexical overlap calculated?</b></p>
+<p>For the original Impresso text reuse data, the calculation compares sets of distinct words after converting text to lower case and removing digits and selected punctuation. Repeated occurrences of a word count only once per passage.</p>
+<p>Divide the number of distinct words shared by all passages by the number of distinct words in the passage with the largest vocabulary. Multiply by 100 to express the result as a percentage.</p>
 
-## What is time span in days? {#text-reuse-filter-textReuseClusterDayDelta}
+<p><b>Simplified example</b></p>
+<ul>
+  <li>Passage A — The government announced new measures.</li>
+  <li>Passage B — The government announced new restrictions.</li>
+</ul>
+<p>Each passage contains five distinct words. Four occur in both passages, giving a lexical overlap of <b>4 ÷ 5 × 100 = 80%</b>.</p>
 
-### The time span in days filter helps you analyse the temporal distribution of text reuse within clusters of articles.
+<p><b>How should I interpret the score?</b></p>
+<ul>
+  <li><b>High overlap</b> can help you locate near-identical versions of a text.</li>
+  <li><b>Lower overlap</b> can reflect additions, omissions, editorial changes or OCR errors.</li>
+  <li><b>Zero overlap</b> can occur when no single word appears in every passage, even though individual pairs of passages share wording.</li>
+</ul>
+<p>Lexical overlap ignores word order. A score of 80% does not mean that 80% of a passage was copied verbatim.</p>
 
-<p>It calculates the number of days between the earliest and latest publication dates of articles that share reused text passages. This is particularly useful for identifying the speed and pattern of text reuse over time, whether it happens quickly or slowly.</p><p>The histogram divides the maximum time span from your query results by 100, with each slot representing a specific range of days. For example, if a query returns clusters with a maximum time span of 6,000 days, each slot in the histogram would cover 60 days. The first slot represents the range 1-59 days, the second covers 60-119 days, and so on.</p><p><b>Usage example</b> Suppose you're researching the spread of articles related to the Watergate scandal across various newspapers. By using the “time span in days” filter, you can analyze how quickly news of the scandal was picked up and republished by different media outlets.</p><p><img src='/assets/images/faqs/TS-histo-screen.png'></p><p>You can either set the time span through the slider, or by adding a custom span through the search bar as shown below:</p><p><img src='/assets/images/faqs/TR-timespan-filter-screen.png'></p>
+<p><b>How can I use this filter?</b></p>
+<p>Start with a high minimum overlap to find closely matching passages. Lower the threshold to explore more substantial variations. <a href='https://impresso-project.ch/faq/text-reuse-filters/#how-to-compare-text-reuse-passages'>Compare individual passages</a> to see what accounts for the differences.</p>
+<p><img src='/assets/images/faqs/reuse-overlap-span-2x.png' alt='Lexical overlap and Time span in days histograms with sliders for selecting a percentage range and an interval in days.'></p>
+
+## What is the time span of a text reuse cluster? {#text-reuse-filter-textReuseClusterDayDelta}
+
+### The time span of a text reuse cluster is the number of days between the earliest and latest publication dates of its passages. A span of zero days means all passages appeared on the same date.
+
+<p><b>Examples</b></p>
+<table class='table table-sm'>
+  <thead><tr><th scope='col'>Earliest publication</th><th scope='col'>Latest publication</th><th scope='col'>Time span</th></tr></thead>
+  <tbody>
+    <tr><td>31 May 1833</td><td>31 May 1833</td><td>0 days</td></tr>
+    <tr><td>12 May 1833</td><td>17 May 1833</td><td>5 days</td></tr>
+    <tr><td>1 January 1900</td><td>1 January 1901</td><td>365 days</td></tr>
+  </tbody>
+</table>
+
+<p><b>How can I use this filter?</b></p>
+<p>Use the <b>Time span in days</b> sliders to select short intervals when investigating reports published by several newspapers on the same day or within a few days. Select longer intervals to explore recurring advertisements, commemorative articles or texts republished years later.</p>
+<p>The interval alone cannot tell you how often a text appeared during that period or how quickly it travelled from one newspaper to another. Missing newspapers and gaps in the collections may also affect the observed time span.</p>
 
 ## How to filter by text reuse clusters? {#text-reuse-filter-textReuseCluster}
 
