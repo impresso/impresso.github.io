@@ -60,9 +60,21 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## How does image search work? {#how-does-the-image-search-work}
 
-### The image search feature on the Impresso platform allows users to search for images by querying their captions. This means you can find images by searching the text associated with them, such as descriptions or titles, within the collection.
+### You can search for images using words in their captions or find visually similar images using an example from the Impresso corpus. You can also filter images by their characteristics and publication context.
 
-<p>Note that these captions were identified during the OCR process. Again, OCR quality variabilities determine the reliability of their detection and transcription.</p><p>Additionally, the platform offers a secondary feature that enables users to search for images based on visual similarity. This capability is made possible through advanced deep learning techniques developed in collaboration with our colleague <a href='https://profile.benoitseguin.net/'>Benoit Seguin</a>. By applying these techniques to the large-scale image collection in our corpus, we generated unique visual signatures for each recognized image. These visual signatures are then used to search and retrieve similar images across the entire collection.</p><p><b>Usage example</b> To use the image search feature, navigate to the Image Search tab. You can search within the captions of detected images or pictures. When you select an image from the results, all visually similar images in the corpus will be displayed.</p><p><img src='/assets/images/faqs/image-search-screen.png'></p><p>Due to technical limitations, the image search has fewer filters than the full-text search: results can be sorted by newspaper title, publication date and whether the images appear on the front page.</p><p><b>Further reading</b> For a deeper understanding of the technology behind the image search feature, you can refer to the following resource:<ul><li><a href='https://infoscience.epfl.ch/record/261212'>Seguin, Benoit L. A. “Making Large Art Historical Photo Archives Searchable.” 2018.</a></li></ul></p>
+<p><b>Searching image captions</b></p>
+<p>Open <a href='https://impresso-project.ch/app/search/images'>Search Images</a>, enter one or more words and press Enter. Impresso searches the captions of images detected on newspaper pages. The results summary refers to the caption as the <b>title</b>.</p>
+<p>For example, search for <i>tour Eiffel</i>. The two illustrations below mention the Eiffel Tower in their shared caption, even though neither shows the tower itself. Conversely, a picture of the tower may be missing from your results if its caption is missing, uses different words or contains errors introduced by optical character recognition (OCR).</p>
+<p><img src='/assets/images/faqs/image-captions-2x.png' alt='Search Images results for tour Eiffel showing two illustrations from La Dépêche and the View similar images buttons.'></p>
+
+<p><b>Finding visually similar images</b></p>
+<p>Select <b>View similar images</b> below a result. Impresso uses a machine learning model to compare the selected image with other images in the corpus. If a caption filter is still active, remove it to include images with different captions.</p>
+<p>This can help you trace the circulation of a photograph or find variations of an illustration. For example, the results below show versions of the same drawing in <i>La Charente</i> and <i>La Dépêche</i>. Other results may share a similar composition without depicting the same subject or coming from the same source.</p>
+<p><img src='/assets/images/faqs/image-similarity-2x.png' alt='A reference image from La Dépêche in the sidebar and a similar drawing published in La Charente six days earlier.'></p>
+<p>To return to a regular image search, click the <b>×</b> next to the reference image in the sidebar.</p>
+
+<p><b>Viewing images in context</b></p>
+<p>Where available, select <b>Read content item</b> to see the image in its original newspaper context. If a result shows <b>No access</b>, your account or the access conditions of the source may prevent you from viewing the image.</p>
 
 ## Why does the image search have limited filters? {#why-does-the-image-search-have-limited-filters}
 
