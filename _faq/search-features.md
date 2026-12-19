@@ -4,7 +4,7 @@ lang: en
 order: 4
 ---
 
-The Impresso interface offers several ways to refine a search, from **Boolean queries** and OCR quality filters to image search and n-gram trends over time.
+Learn how to search historical newspapers and radio transcripts, combine keywords and filters, find images and compare word frequencies over time. This section also explains the different search modes and how to troubleshoot unexpected results.
 
 ## How do I make AND, OR and NOT queries? {#how-to-make-and-and-or-queries}
 
@@ -62,7 +62,7 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 </ul>
 <p>If you know the publication and date of a particular article, try browsing the corresponding issue directly. A scanned page may be available even if its text cannot be found through a keyword search.</p>
 
-## What do ngrams show? {#what-are-ngram}
+## What does the Ngram Viewer show? {#what-are-ngram}
 
 ### The Ngram Viewer shows how frequently individual words occur in the Impresso corpus over time. It displays their yearly frequency per million tokens, allowing you to compare periods with different amounts of digitised material.
 
@@ -107,7 +107,7 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## Which filters can I use in the Ngram Viewer? {#how-search-ngrams-work-with-search-filters}
 
-### You can use filters to select the material included in an ngram analysis. However, you cannot use an additional keyword or phrase filter to restrict the texts in which unigram occurrences are counted.
+### Use filters to select the material in which the Ngram Viewer counts words. For example, you can restrict the analysis to a particular language, newspaper or period. You cannot restrict it to texts containing an additional keyword or phrase.
 
 <p>The Ngram Viewer distinguishes between the words you want to count and the material in which you want to count them.</p>
 <ul>

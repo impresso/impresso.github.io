@@ -245,7 +245,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li>Try alternative spellings and compare entity filters with keyword searches.</li>
   <li>Inspect several examples before drawing conclusions from automatically generated statistics.</li>
 </ul>
-<p>To report a problem, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
+<p>To <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#i-would-like-to-give-feedback'>report a problem</a>, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
 
 ## What is topic modelling? {#what-is-topic-modeling}
 
@@ -271,7 +271,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <ul>
   <li><a href='https://doi.org/10.1037/0033-295X.114.2.211'>Griffiths, Thomas L., Mark Steyvers, and Joshua B. Tenenbaum. Topics in Semantic Representation. Psychological Review, 2007.</a></li>
   <li><a href='https://doi.org/10.1145/2133806.2133826'>Blei, D. M. Probabilistic Topic Models. Communications of the ACM, 2012.</a></li>
-  <li><a href='https://www.c2dh.uni.lu/thinkering/nibbling-text-identifying-discourses-europe-large-collection-historical-newspapers-using'>Nibbling at Text: Identifying Discourses on Europe in Historical Newspapers Using Topic Modeling.</a></li>
+  <li><a href='https://www.uni.lu/c2dh-en/articles/nibbling-at-text-identifying-discourses-on-europe-in-a-large-collection-of-historical-newspapers-using-topic-modelling/'>Nibbling at Text: Identifying Discourses on Europe in a Large Collection of Historical Newspapers Using Topic Modelling.</a></li>
 </ul>
 
 ## How was topic modelling applied to the Impresso corpus? {#how-topic}
@@ -510,6 +510,6 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 ### An error ID is a unique identifier associated with a technical error in the Impresso Web App. It helps the Impresso team investigate the problem when you report it.
 
 <p>If an error message includes an error ID, you will find it in square brackets alongside the message.</p>
-<p>Click <b>Send feedback</b> and select <b>Report a Problem</b>. The form may already list the error and its ID under <b>Errors that will be reported</b>.</p>
+<p>Click <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#i-would-like-to-give-feedback'>Send feedback</a> and select <b>Report a Problem</b>. The form may already list the error and its ID under <b>Errors that will be reported</b>.</p>
 <p>Describe what you were doing when the error occurred. If you report the problem by email, include the error ID or a screenshot of the error message, together with a link to the affected page.</p>
 <p>An error ID is different from the identifier of an article or broadcast. Mistakes in a transcription, such as incorrectly recognised words, can be reported as data issues without an error ID.</p>

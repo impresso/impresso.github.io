@@ -98,6 +98,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 ### You can export search results as a CSV file. Your permissions determine which fields contain data. The Impresso Terms of Use prohibit mass downloading through the Web App and API, including for public-domain material.
 
 <p>In text search, open <b>Save / Export → Export result list as CSV</b>. The file can include metadata, semantic enrichments and transcript text where permitted. A CSV export does not include the page scans or image files themselves.</p>
+<p>For step-by-step instructions and an overview of the available fields, see <a href='https://impresso-project.ch/faq/managing-personal-collections/#how-do-i-export-search-results-or-collections'>How do I export search results or collections as CSV?</a></p>
 <p>For scans and images, check the individual item’s access conditions. If you need a complete dataset or a large research collection, <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> to ask what is available. See <a href='https://impresso-project.ch/app/terms-of-use'>section 8 of the Terms of Use</a>.</p>
 
 ## Why are some pages or issues not searchable? {#why-are-some-pages-or-issues-not-searchable}
@@ -137,6 +138,6 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li>What did you expect to happen?</li>
   <li>What actually happened?</li>
 </ul>
-<p>If the problem concerns a particular article, broadcast or search, include a link to it. If an error message displays an error ID, include that ID as well.</p>
+<p>If the problem concerns a particular article, broadcast or search, include a link to it. If an error message displays an <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#error-id'>error ID</a>, include that ID as well.</p>
 <p>Providing your email address in the feedback form is optional. Please include it if you would like a personal reply.</p>
 <p>Alternatively, you can contact us at <a href='mailto:info@impresso-project.ch'>info@impresso-project.ch</a>.</p>

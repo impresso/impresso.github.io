@@ -82,7 +82,7 @@ order: 6
   <li><b>A AND B</b> includes only items belonging to both collections.</li>
 </ul>
 <p>For example, if A contains 100 items and B contains 80, with 20 in common, their union contains 100 + 80 − 20 = <b>160 distinct items</b>. Their intersection contains <b>20 items</b>.</p>
-<p>To examine the intersection, open the results in the middle column of <b>Inspect &amp; Compare</b>.</p>
+<p>To examine the items that both collections have in common, open the <a href='https://impresso-project.ch/faq/inspect-and-compare/#what-is-the-intersection-in-inspect-and-compare'>intersection</a> in the middle column of <b>Inspect &amp; Compare</b>.</p>
 
 ## How many items can I save in a collection? {#why-collections-are-limited}
 
