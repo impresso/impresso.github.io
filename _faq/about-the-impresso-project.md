@@ -31,13 +31,16 @@ Learn more about the Impresso project, the historical media collections availabl
 
 ## What is the Impresso Datalab? {#what-impresso-datalab}
 
-### The Impresso Datalab provides resources for exploring the Impresso corpus and working with historical media data programmatically. It includes a corpus catalogue, documentation, Jupyter notebooks and access to the Impresso API.
+### The Impresso Datalab helps you explore the available data and work with the Impresso corpus programmatically. It provides a corpus catalogue, documentation, example Jupyter notebooks and access to the Impresso API.
 
-<p>The <a href='https://impresso-project.ch/datalab/'>Impresso Datalab</a> complements the interactive search and analysis tools available in the Web App.</p>
+<p><b>When should I use the Web App or the Datalab?</b></p>
+<p>Use the <b>Web App</b> to search, explore and compare historical material interactively. You can also <a href='https://impresso-project.ch/faq/managing-personal-collections/#how-do-i-export-search-results-or-collections'>export search results and personal collections as CSV files</a> for further analysis.</p>
+<p>Use the <a href='https://impresso-project.ch/datalab/'>Datalab</a> if you want to retrieve and process data in your own code, automate searches or develop a reproducible research workflow.</p>
+<p>Your access permissions apply in both environments.</p>
 <p><b>Explore the available data</b></p>
 <p>Use the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Corpus Catalogue</a> to investigate which collections are available, their temporal coverage and the conditions under which you can access the data.</p>
 <p><b>Work with the data in Python</b></p>
 <p>The Datalab provides Jupyter notebooks that demonstrate how to retrieve, process and analyse Impresso data. You can adapt these examples to your own research questions.</p>
-<p>For example, the <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> shows how to search for a term and filter the results using the Impresso API.</p>
+<p>For example, the <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> shows how to search for a term and filter the results using the <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#do-you-have-an-api'>Impresso API</a>.</p>
 <p><b>Access the API</b></p>
 <p>Sign in to the Datalab to <a href='https://impresso-project.ch/datalab/token/'>obtain a personal API token</a>. Your access permissions also apply when retrieving data programmatically.</p>
