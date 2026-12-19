@@ -226,11 +226,11 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 <p>For example, a topic containing the words <i>school</i>, <i>teacher</i>, <i>pupil</i>, <i>examination</i> and <i>university</i> may reflect discussions about education.</p>
 <p>A topic containing <i>price</i>, <i>market</i>, <i>wheat</i>, <i>flour</i> and <i>trade</i> may reflect agricultural markets or commodity prices.</p>
-<p>Researchers do not need to define all these categories in advance. The model learns patterns of word use from the texts.</p>
+<p>Researchers do not need to define all these categories in advance. The model learns patterns of word use from the texts. The topics it identifies depend on which texts and words the researchers include and how many topics they ask the model to find.</p>
 
 <p><b>Can a document have several topics?</b></p>
 <p>Yes. An article about the construction of a new school might combine topics associated with education, municipal politics and public expenditure.</p>
-<p>The model estimates the relative contribution of different topics to each document. This allows an item to be associated with several topics to different degrees.</p>
+<p>The model estimates the proportion of each topic in a document. These estimates are useful for comparing trends across many documents. Interpret them with caution for individual articles.</p>
 
 <p><b>Does every topic represent a historical theme?</b></p>
 <p>Some topics reflect recurring subjects, while others capture particular writing styles, newspaper sections, advertisements or recurring text recognition errors.</p>
@@ -257,9 +257,10 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li><b>Language identification.</b> The language of a text determines which language-specific processing to apply.</li>
   <li><b>Linguistic analysis.</b> Words are analysed to identify their grammatical category and base form.</li>
   <li><b>Vocabulary preparation.</b> Nouns and proper nouns are selected, and word forms are normalised to make recurring patterns easier to identify.</li>
-  <li><b>Sampling.</b> Training material is sampled across newspaper titles and decades to represent different parts of the corpus.</li>
+  <li><b>Sampling.</b> Impresso samples articles separately for each newspaper and decade. Limiting the number of articles from each group reduces the influence of large newspapers and periods with particularly extensive coverage.</li>
   <li><b>Model training.</b> MALLET estimates which words tend to occur together and how strongly they are associated with each topic.</li>
-  <li><b>Topic inference.</b> The trained models are applied to individual texts to estimate their topic distributions.</li>
+  <li><b>Topic labelling.</b> A generative AI model suggests a label for each topic based on its characteristic words.</li>
+  <li><b>Topic inference.</b> Impresso uses the trained models to estimate the mix of topics in individual texts, including articles outside the training sample.</li>
 </ol>
 
 <p><b>Why are there 100 topics per language?</b></p>
