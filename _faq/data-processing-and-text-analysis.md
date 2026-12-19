@@ -275,6 +275,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>To identify topics specific to your research collection, you can train a separate model using text that you are permitted to export and analyse.</p>
 
 <p><b>Methods and research</b></p>
+<p>For an overview of how Impresso selects articles, trains the models and generates topic labels, see <a href='https://github.com/impresso/impresso-mallet-topic-modeling/blob/main/documentation/topic-modeling-overview.md'>Topic Modeling Historical Newspapers in Impresso</a>.</p>
 <p>For historical background, see Impresso’s <a href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html'>2018 introduction to topic modelling on historical newspapers</a>.</p>
 
 ## How are topic labels generated, and how reliable are they? {#how-are-topic-labels-generated}
@@ -313,20 +314,25 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 </ol>
 
 <p><b>Example — Education and schools</b></p>
-<p>The French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a> includes the following characteristic words.</p>
+<p>The French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a> has the following representative terms.</p>
 <p><i>ecole · professeur · eleve · examen · universite</i></p>
 <p>These words suggest a connection with schools, teachers, pupils, examinations and universities.</p>
 <p><img src='/assets/images/faqs/topic-education-2x.png' alt='Metadata for the French topic Education and schools. The word ecole has a weight of 6.71% and cours has a weight of 3.27%.'></p>
-<p>A higher weight means the model assigns a greater probability to that word within the topic. Some words appear without accents or in their base form because of the linguistic preprocessing used for topic modelling.</p>
+
+<p><b>How do Representative terms and Words and relevance differ?</b></p>
+<p>Under <b>Representative terms</b>, you can see the words the AI selected to illustrate the label. Under <b>Words and relevance</b>, you can see how the statistical model ranks words by their probability within the topic.</p>
+<p>For example, <i>cours</i> has the second highest weight (3.27%) in <i>Education and schools</i>, although the AI did not select it as a representative term.</p>
+<p>Some words appear without accents or in their base form because of the linguistic preprocessing used for topic modelling.</p>
 
 <p><b>How can topics improve my search?</b></p>
 <p>Suppose you are researching the history of education. A keyword search for <i>école</i> retrieves texts containing that word. The education topic can help you discover related material that uses other vocabulary.</p>
 <p>You can also combine a topic with a keyword, date range or media source to investigate a more specific question.</p>
 
-<p><b>How reliable are topic labels?</b></p>
-<p>Topic labels provide a convenient interpretation of the characteristic words. Individual documents may cover several subjects, and the same topic can appear in different historical contexts.</p>
-<p>Some topics reflect features of the digitised material itself. For example, the French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp09_fr/metadata'>OCR measurement fragments</a> contains recurring word fragments associated with recognition noise.</p>
-<p>Always examine a sample of the underlying documents before interpreting a topic as evidence of a historical phenomenon.</p>
+<p><b>Learn more</b></p>
+<ul>
+  <li>See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#how-are-topic-labels-generated'>How are topic labels generated, and how reliable are they?</a> for guidance on interpreting labels and confidence ratings.</li>
+  <li>Use the <a href='https://huggingface.co/spaces/simon-clmtd/topics-exploration-v3'>Impresso Topic Explorer</a> on Hugging Face to compare the relative frequency of topics across decades within a language.</li>
+</ul>
 
 ## What are word embeddings and how can they improve my search? {#how-are-word-embeddings-generated}
 
