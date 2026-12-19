@@ -174,6 +174,14 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>For example, the names <i>Zürich</i>, <i>Zurich</i> and <i>Zurigo</i> may all refer to the same Swiss city. Linking these mentions to a common identifier can help researchers find references across languages and spelling variants.</p>
 <p>Where available, links to external knowledge bases such as Wikidata provide additional information about the identified entity.</p>
 
+<p><b>Try it yourself</b></p>
+<p>Explore the two stages of named entity processing in Impresso’s interactive demonstrations.</p>
+<ul>
+  <li><a href='https://huggingface.co/spaces/impresso-project/multilingual-named-entity-recognition'>Multilingual Named Entity Recognition</a> shows how a system identifies names in a text and classifies them as people, locations or organisations.</li>
+  <li><a href='https://huggingface.co/spaces/impresso-project/multilingual-entity-linking'>Multilingual Entity Linking</a> shows how a system connects a mention to an entry in a knowledge base.</li>
+</ul>
+<p>Try <i>Washington commanded the army</i> and <i>The embassy opened in Washington</i>. Does the system recognise <i>Washington</i> in both sentences? How does the surrounding text affect the category and the suggested link?</p>
+
 <p><b>Why is this useful?</b></p>
 <p>You can use <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> to refine searches and investigate relationships between people, places and organisations.</p>
 <p>Recognition and linking are automated processes. Some names may be missed, incorrectly classified or linked to the wrong entity.</p>
