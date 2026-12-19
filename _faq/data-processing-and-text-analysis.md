@@ -153,43 +153,62 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 ## What is named entity processing? {#what-is-nep}
 
-### Named entity processing automatically identifies names in texts, classifies them as people, locations or organisations, and, where possible, links them to the particular people, places or organisations they refer to.
+### Named entity processing automatically identifies names in texts, classifies them into categories such as people, locations and organisations, and, where possible, links them to the particular people, places or organisations they refer to.
 
-<p><b>Recognising names</b></p>
-<p>Named entity recognition (NER) identifies passages in a text that contain names. Consider this example.</p>
-<blockquote><p>Marie Curie visited the University of Zurich.</p></blockquote>
-<p>The system may identify <i>Marie Curie</i> and <i>University of Zurich</i> as named entity mentions.</p>
+<p>Named entity processing helps researchers explore who and what is mentioned in historical sources, where events took place and how references to particular people, places and organisations change over time.</p>
+<p>Impresso uses two complementary machine learning models to perform this task.</p>
 
-<p><b>Classifying names</b></p>
-<p>The system assigns a category to each detected mention. Here are examples of three categories.</p>
-<ul>
-  <li><b>Person</b> — Marie Curie</li>
-  <li><b>Location</b> — Zurich</li>
-  <li><b>Organisation</b> — University of Zurich</li>
-</ul>
-<p>The same name can have different meanings in different contexts. For example, <i>Washington</i> may refer to a person, a city or a state.</p>
+<p><b>Recognising and classifying names</b></p>
+<p>Named entity recognition (NER) identifies names in a text and assigns them to categories.</p>
+<p>Consider the following example.</p>
+<blockquote><p>Marie Curie travelled from Paris to visit the University of Zurich.</p></blockquote>
+<p>The system may identify three named entity mentions.</p>
+<table class='table table-sm'>
+  <thead><tr><th>Mention</th><th>Category</th></tr></thead>
+  <tbody>
+    <tr><td>Marie Curie</td><td>Person</td></tr>
+    <tr><td>Paris</td><td>Location</td></tr>
+    <tr><td>University of Zurich</td><td>Organisation</td></tr>
+  </tbody>
+</table>
+<p>Impresso uses a multilingual language model trained on examples from historical newspapers in which researchers have manually identified and classified names. The model learns to recognise names from their spelling and the context in which they appear.</p>
+<p>The model can also recognise products, dates and times. The Impresso Web App currently provides general <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> for people, locations and organisations.</p>
 
 <p><b>Linking names to entities</b></p>
-<p>Named entity linking attempts to determine which particular person, place or organisation a mention refers to.</p>
-<p>For example, the names <i>Zürich</i>, <i>Zurich</i> and <i>Zurigo</i> may all refer to the same Swiss city. Linking these mentions to a common identifier can help researchers find references across languages and spelling variants.</p>
-<p>Where available, links to external knowledge bases such as Wikidata provide additional information about the identified entity.</p>
+<p>Named entity linking (NEL) attempts to determine which particular person, place or organisation a mention refers to.</p>
+<p>Consider the following examples.</p>
+<ul>
+  <li><i>Washington commanded the army.</i></li>
+  <li><i>The embassy opened in Washington.</i></li>
+  <li><i>The newspaper was published in the state of Washington.</i></li>
+</ul>
+<p>The same name refers to a person, a city and a state respectively.</p>
+<p>Impresso uses a second multilingual language model to identify the most likely Wikipedia entry for a mention in its context. Where possible, the corresponding Wikidata identifier is then retrieved.</p>
+<p>Wikidata assigns a unique identifier to each entity. This allows references in different languages and spelling variants to be associated with the same person, place or organisation.</p>
+<p>For example, <i>Zürich</i>, <i>Zurich</i> and <i>Zurigo</i> may all refer to the same Swiss city.</p>
 
 <p><b>Try it yourself</b></p>
 <p>Explore the two stages of named entity processing in Impresso’s interactive demonstrations.</p>
 <ul>
-  <li><a href='https://huggingface.co/spaces/impresso-project/multilingual-named-entity-recognition'>Multilingual Named Entity Recognition</a> shows how a system identifies names in a text and classifies them as people, locations or organisations.</li>
-  <li><a href='https://huggingface.co/spaces/impresso-project/multilingual-entity-linking'>Multilingual Entity Linking</a> shows how a system connects a mention to an entry in a knowledge base.</li>
+  <li><a href='https://huggingface.co/spaces/impresso-project/multilingual-named-entity-recognition'>Multilingual Named Entity Recognition</a> illustrates how names are identified and classified in a text.</li>
+  <li><a href='https://huggingface.co/spaces/impresso-project/multilingual-entity-linking'>Multilingual Entity Linking</a> illustrates how a name is associated with an entry in a knowledge base.</li>
 </ul>
-<p>Try <i>Washington commanded the army</i> and <i>The embassy opened in Washington</i>. Does the system recognise <i>Washington</i> in both sentences? How does the surrounding text affect the category and the suggested link?</p>
+<p>Try the three examples containing <i>Washington</i> above. How does the surrounding text affect the category and the suggested link?</p>
+<p>The demonstrations illustrate the principles of named entity processing. Their results may differ from the annotations available in the Impresso corpus.</p>
 
-<p><b>Why is this useful?</b></p>
-<p>You can use <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> to refine searches and investigate relationships between people, places and organisations.</p>
-<p>Recognition and linking are automated processes. Some names may be missed, incorrectly classified or linked to the wrong entity.</p>
-
-<p><b>Learn more</b></p>
+<p><b>How can I process my own texts?</b></p>
+<p>The Impresso Datalab notebook <a href='https://impresso-project.ch/datalab/notebooks/ne-processing-with-impresso-hf/'>Named Entity Processing with Impresso Models</a> shows you how to perform the following tasks.</p>
 <ul>
-  <li><a href='https://impresso-project.ch/news/nlp/documentation/2018/06/12/tradingzone-ner.html'>Impresso blog post: Named entity processing in a nutshell.</a></li>
-  <li><a href='https://github.com/Impresso/named-entity-tutorial-dh2019'>Impresso. Named Entity Tutorial for Digital Humanities 2019.</a></li>
+  <li>Identify and classify names in historical texts.</li>
+  <li>Link mentions to Wikipedia and Wikidata.</li>
+  <li>Inspect confidence scores and unsuccessful links.</li>
+  <li>Apply the models to your own texts.</li>
+</ul>
+
+<p><b>Further reading</b></p>
+<ul>
+  <li><a href='https://huggingface.co/impresso-project/ner-hipe2020-mmbert-base-final'>Impresso named entity recognition model</a></li>
+  <li><a href='https://huggingface.co/impresso-project/nel-mgenre-multilingual'>Impresso named entity linking model</a></li>
 </ul>
 <p><b>Methods and research</b></p>
 <ul>
