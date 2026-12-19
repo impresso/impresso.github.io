@@ -277,6 +277,29 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p><b>Methods and research</b></p>
 <p>For historical background, see Impresso’s <a href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html'>2018 introduction to topic modelling on historical newspapers</a>.</p>
 
+## How are topic labels generated, and how reliable are they? {#how-are-topic-labels-generated}
+
+### Impresso uses generative AI to suggest a label for each topic based on its characteristic words. A label can help you find relevant material, but it may be misleading. Check the words and read several associated documents before drawing conclusions.
+
+<p><b>How does the AI choose a label?</b></p>
+<p>Once the statistical model has identified the topics, Impresso gives a language model from OpenAI the highest-weighted words for each topic, along with the language and the name of the topic model. The language model suggests a short English label and a longer description. It does not read the original articles.</p>
+<p>For example, the French words <i>ecole</i>, <i>professeur</i>, <i>eleve</i>, <i>examen</i> and <i>universite</i> suggest the label <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a>.</p>
+
+<p><b>How can I check a label?</b></p>
+<p>Open the topic and select <b>Metadata</b>. Under <b>Topic details</b>, you can see how the AI has interpreted the topic.</p>
+<p><img src='/assets/images/faqs/topic-details-2x.png' alt='Topic details for Education and schools. The category is family everyday life, confidence is high and the label source is OpenAI.'></p>
+<ul>
+  <li><b>Category</b> gives a broad classification, such as political news, advertisements or OCR noise.</li>
+  <li><b>Confidence</b> indicates how confident the AI is in its interpretation of the words (high, medium or low).</li>
+  <li><b>Label source</b> identifies the provider of the AI model that generated the label.</li>
+</ul>
+<p>Under <b>Terms</b>, compare the <b>Representative terms</b> selected by the AI with the full list shown under <b>Words and relevance</b>.</p>
+
+<p><b>Can a label be misleading even when confidence is high?</b></p>
+<p>Yes. Confidence refers to the AI’s interpretation of the word list. It tells you neither how strongly a particular article is associated with the topic nor whether the label is historically accurate.</p>
+<p>For example, the French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp09_fr/metadata'>OCR measurement fragments</a> has high confidence. Its label draws attention to possible text recognition errors such as the fragments <i>ment</i> and <i>tion</i>. Yet several of its highest-weighted words, including <i>gramme</i> and <i>degre</i>, refer to units of measurement.</p>
+<p>Select <b>Content items</b> and read several examples to see how the words are used in context.</p>
+
 ## How can I interpret and use topics? {#how-to-read-the-topics}
 
 ### A topic is a group of words that frequently occur together. Look at its characteristic words and examine several associated content items to understand what it represents. Use the Topic filter to explore or refine your search results.
