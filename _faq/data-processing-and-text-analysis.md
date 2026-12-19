@@ -132,6 +132,25 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Classification coverage varies across sources and periods. An item without a particular label may still belong to that category.</p>
 <p>If you are studying advertisements or obituaries, inspect a sample of the underlying material before drawing conclusions from the number of classified items.</p>
 
+## How is the language of a content item determined? {#how-is-the-language-of-a-content-item-determined}
+
+### The Language filter finds items classified in the language you select. For historical newspapers, Impresso combines predictions from several automatic language identification systems with information about the languages used in each newspaper.
+
+<p><b>Why is language identification necessary?</b></p>
+<p>Language information supplied by partner institutions can be incomplete, missing or inaccurate. A newspaper may also publish material in several languages within a single issue.</p>
+
+<p><b>How does language identification work?</b></p>
+<p>Several systems analyse the text of each content item and predict its language. Impresso trained one of these systems specifically on historical newspaper material, including items from multilingual newspapers in Luxembourg.</p>
+<p>Impresso then applies a set of rules to combine these predictions, taking into account how frequently each language occurs in the newspaper as a whole.</p>
+
+<p><b>What are the limitations?</b></p>
+<p>Each newspaper item receives a single language label, even when it contains passages in several languages. For example, an advertisement containing both German and French may be classified as German. A search restricted to French would then miss it.</p>
+<p>Historical spelling and OCR errors can make language identification difficult. Short texts and lists of names, such as sports results, may also offer few clues about the language.</p>
+<p>If you are studying multilingual material, try repeating your search without the Language filter to see which relevant items you may have missed.</p>
+
+<p><b>Further reading</b></p>
+<p>The <a href='https://github.com/impresso/impresso-language-identification-cookbook'>Impresso Language Identification Cookbook</a> describes the systems and rules used to classify newspaper items.</p>
+
 ## What is named entity processing? {#what-is-nep}
 
 ### Named entity processing automatically identifies names in texts, classifies them as people, locations or organisations, and, where possible, links them to the particular people, places or organisations they refer to.
