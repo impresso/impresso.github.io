@@ -27,7 +27,8 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
 <p>Impresso converts material from different institutions into a common format for further analysis.</p>
 
 <p><b>ASR — Automatic Speech Recognition</b></p>
-<p>ASR converts spoken language into written text. In Impresso, it makes radio broadcasts searchable and allows you to read a transcript alongside a recording, subject to access permissions.</p>
+<p>ASR converts spoken language into written text. The data providers use ASR to transcribe radio broadcasts and supply Impresso with both the recordings and the transcripts. Transcription methods and quality may vary between providers and collections.</p>
+<p>Impresso makes these transcripts searchable. Depending on your access permissions, you can <a href='https://impresso-project.ch/faq/search-features/#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>follow the transcript while listening to the recording</a>.</p>
 <p>Background noise, overlapping speakers, regional accents and historical recording quality can affect transcription accuracy.</p>
 <p>Whenever the exact wording matters, compare the transcript with the original scan or recording where available.</p>
 
@@ -327,8 +328,12 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 <p><b>Errors in transcripts</b></p>
 <p>Newspaper scans may contain damaged characters, faded print, unusual typefaces or complicated layouts. These can lead to missing words, incorrect characters or text appearing in the wrong order.</p>
-<p>In radio recordings, background noise, overlapping speech and unfamiliar names can lead to transcription errors.</p>
-<p>These errors can affect subsequent processing. For example, if optical character recognition transcribes <i>Marie Curie</i> as <i>Marie Curle</i>, the system may fail to recognise or correctly identify her name.</p>
+<p>For example, if optical character recognition transcribes <i>Marie Curie</i> as <i>Marie Curle</i>, the system may fail to recognise or correctly identify her name.</p>
+
+<p><b>Why can a radio transcript be wrong even when the speech is clear?</b></p>
+<p>Background noise and unfamiliar names can cause errors in the automatic speech recognition (ASR) transcripts supplied by the radio archives. Even clearly audible speech can be misrecognised when speakers switch languages, when several people speak at once or when a translated voice-over overlaps with the original speech.</p>
+<p>For example, listen from <b>17:09</b> in this <a href='https://impresso-project.ch/app/audio-content-item/j_midi-1992-09-24-a-i0001'>interview with Roy Lichtenstein broadcast on 24 September 1992</a>. The interviewer speaks French and Lichtenstein replies in English. Before the French voice-over begins, the transcript renders part of his reply as unrelated French words, including the name <i>Gwenaëlle</i>, which he never says in this passage.</p>
+<p>Such errors can cause keyword searches to miss relevant passages or return misleading matches. They can also affect subsequent analyses of the transcript, including named entity recognition and topic modelling.</p>
 
 <p><b>Errors in named entity recognition</b></p>
 <p>Even when the transcript is correct, the system may make several kinds of mistakes.</p>
