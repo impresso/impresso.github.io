@@ -253,11 +253,11 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 <p>For example, a topic containing the words <i>school</i>, <i>teacher</i>, <i>pupil</i>, <i>examination</i> and <i>university</i> may reflect discussions about education.</p>
 <p>A topic containing <i>price</i>, <i>market</i>, <i>wheat</i>, <i>flour</i> and <i>trade</i> may reflect agricultural markets or commodity prices.</p>
-<p>Researchers do not need to define all these categories in advance. The model learns patterns of word use from the texts.</p>
+<p>Researchers do not need to define all these categories in advance. The model learns patterns of word use from the texts. The topics it identifies depend on which texts and words the researchers include and how many topics they ask the model to find.</p>
 
 <p><b>Can a document have several topics?</b></p>
 <p>Yes. An article about the construction of a new school might combine topics associated with education, municipal politics and public expenditure.</p>
-<p>The model estimates the relative contribution of different topics to each document. This allows an item to be associated with several topics to different degrees.</p>
+<p>The model estimates the proportion of each topic in a document. These estimates are useful for comparing trends across many documents. Interpret them with caution for individual articles.</p>
 
 <p><b>Does every topic represent a historical theme?</b></p>
 <p>Some topics reflect recurring subjects, while others capture particular writing styles, newspaper sections, advertisements or recurring text recognition errors.</p>
@@ -284,9 +284,10 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li><b>Language identification.</b> The language of a text determines which language-specific processing to apply.</li>
   <li><b>Linguistic analysis.</b> Words are analysed to identify their grammatical category and base form.</li>
   <li><b>Vocabulary preparation.</b> Nouns and proper nouns are selected, and word forms are normalised to make recurring patterns easier to identify.</li>
-  <li><b>Sampling.</b> Training material is sampled across newspaper titles and decades to represent different parts of the corpus.</li>
+  <li><b>Sampling.</b> Impresso samples articles separately for each newspaper and decade. Limiting the number of articles from each group reduces the influence of large newspapers and periods with particularly extensive coverage.</li>
   <li><b>Model training.</b> MALLET estimates which words tend to occur together and how strongly they are associated with each topic.</li>
-  <li><b>Topic inference.</b> The trained models are applied to individual texts to estimate their topic distributions.</li>
+  <li><b>Topic labelling.</b> A generative AI model suggests a label for each topic based on its characteristic words.</li>
+  <li><b>Topic inference.</b> Impresso uses the trained models to estimate the mix of topics in individual texts, including articles outside the training sample.</li>
 </ol>
 
 <p><b>Why are there 100 topics per language?</b></p>
@@ -301,7 +302,31 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>To identify topics specific to your research collection, you can train a separate model using text that you are permitted to export and analyse.</p>
 
 <p><b>Methods and research</b></p>
+<p>For an overview of how Impresso selects articles, trains the models and generates topic labels, see <a href='https://github.com/impresso/impresso-mallet-topic-modeling/blob/main/documentation/topic-modeling-overview.md'>Topic Modeling Historical Newspapers in Impresso</a>.</p>
 <p>For historical background, see Impresso’s <a href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html'>2018 introduction to topic modelling on historical newspapers</a>.</p>
+
+## How are topic labels generated, and how reliable are they? {#how-are-topic-labels-generated}
+
+### Impresso uses generative AI to suggest a label for each topic based on its characteristic words. A label can help you find relevant material, but it may be misleading. Check the words and read several associated documents before drawing conclusions.
+
+<p><b>How does the AI choose a label?</b></p>
+<p>Once the statistical model has identified the topics, Impresso gives a language model from OpenAI the highest-weighted words for each topic, along with the language and the name of the topic model. The language model suggests a short English label and a longer description. It does not read the original articles.</p>
+<p>For example, the French words <i>ecole</i>, <i>professeur</i>, <i>eleve</i>, <i>examen</i> and <i>universite</i> suggest the label <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a>.</p>
+
+<p><b>How can I check a label?</b></p>
+<p>Open the topic and select <b>Metadata</b>. Under <b>Topic details</b>, you can see how the AI has interpreted the topic.</p>
+<p><img src='/assets/images/faqs/topic-details-2x.png' alt='Topic details for Education and schools. The category is family everyday life, confidence is high and the label source is OpenAI.'></p>
+<ul>
+  <li><b>Category</b> gives a broad classification, such as political news, advertisements or OCR noise.</li>
+  <li><b>Confidence</b> indicates how confident the AI is in its interpretation of the words (high, medium or low).</li>
+  <li><b>Label source</b> identifies the provider of the AI model that generated the label.</li>
+</ul>
+<p>Under <b>Terms</b>, compare the <b>Representative terms</b> selected by the AI with the full list shown under <b>Words and relevance</b>.</p>
+
+<p><b>Can a label be misleading even when confidence is high?</b></p>
+<p>Yes. Confidence refers to the AI’s interpretation of the word list. It tells you neither how strongly a particular article is associated with the topic nor whether the label is historically accurate.</p>
+<p>For example, the French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp09_fr/metadata'>OCR measurement fragments</a> has high confidence. Its label draws attention to possible text recognition errors such as the fragments <i>ment</i> and <i>tion</i>. Yet several of its highest-weighted words, including <i>gramme</i> and <i>degre</i>, refer to units of measurement.</p>
+<p>Select <b>Content items</b> and read several examples to see how the words are used in context.</p>
 
 ## How can I interpret and use topics? {#how-to-read-the-topics}
 
@@ -316,20 +341,25 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 </ol>
 
 <p><b>Example — Education and schools</b></p>
-<p>The French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a> includes the following characteristic words.</p>
+<p>The French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a> has the following representative terms.</p>
 <p><i>ecole · professeur · eleve · examen · universite</i></p>
 <p>These words suggest a connection with schools, teachers, pupils, examinations and universities.</p>
 <p><img src='/assets/images/faqs/topic-education-2x.png' alt='Metadata for the French topic Education and schools. The word ecole has a weight of 6.71% and cours has a weight of 3.27%.'></p>
-<p>A higher weight means the model assigns a greater probability to that word within the topic. Some words appear without accents or in their base form because of the linguistic preprocessing used for topic modelling.</p>
+
+<p><b>How do Representative terms and Words and relevance differ?</b></p>
+<p>Under <b>Representative terms</b>, you can see the words the AI selected to illustrate the label. Under <b>Words and relevance</b>, you can see how the statistical model ranks words by their probability within the topic.</p>
+<p>For example, <i>cours</i> has the second highest weight (3.27%) in <i>Education and schools</i>, although the AI did not select it as a representative term.</p>
+<p>Some words appear without accents or in their base form because of the linguistic preprocessing used for topic modelling.</p>
 
 <p><b>How can topics improve my search?</b></p>
 <p>Suppose you are researching the history of education. A keyword search for <i>école</i> retrieves texts containing that word. The education topic can help you discover related material that uses other vocabulary.</p>
 <p>You can also combine a topic with a keyword, date range or media source to investigate a more specific question.</p>
 
-<p><b>How reliable are topic labels?</b></p>
-<p>Topic labels provide a convenient interpretation of the characteristic words. Individual documents may cover several subjects, and the same topic can appear in different historical contexts.</p>
-<p>Some topics reflect features of the digitised material itself. For example, the French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp09_fr/metadata'>OCR measurement fragments</a> contains recurring word fragments associated with recognition noise.</p>
-<p>Always examine a sample of the underlying documents before interpreting a topic as evidence of a historical phenomenon.</p>
+<p><b>Learn more</b></p>
+<ul>
+  <li>See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#how-are-topic-labels-generated'>How are topic labels generated, and how reliable are they?</a> for guidance on interpreting labels and confidence ratings.</li>
+  <li>Use the <a href='https://huggingface.co/spaces/simon-clmtd/topics-exploration-v3'>Impresso Topic Explorer</a> on Hugging Face to compare the relative frequency of topics across decades within a language.</li>
+</ul>
 
 ## What are word embeddings and how can they improve my search? {#how-are-word-embeddings-generated}
 
