@@ -323,28 +323,47 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 ## Why are there errors in transcripts and named entities? {#i-have-noticed-mistakes}
 
-### Transcription and named entity processing are automated. Errors can occur when recognising text or speech, identifying names, assigning categories or linking names to particular entities. Compare the result with the original source whenever possible.
+### Transcription and named entity processing are automated. Errors can occur when recognising text or speech, identifying names, assigning categories or linking names to particular entities. Compare the results with the original sources whenever possible.
 
 <p><b>Errors in transcripts</b></p>
 <p>Newspaper scans may contain damaged characters, faded print, unusual typefaces or complicated layouts. These can lead to missing words, incorrect characters or text appearing in the wrong order.</p>
 <p>In radio recordings, background noise, overlapping speech and unfamiliar names can lead to transcription errors.</p>
+<p>These errors can affect subsequent processing. For example, if optical character recognition transcribes <i>Marie Curie</i> as <i>Marie Curle</i>, the system may fail to recognise or correctly identify her name.</p>
 
-<p><b>Errors in named entities</b></p>
+<p><b>Errors in named entity recognition</b></p>
 <p>Even when the transcript is correct, the system may make several kinds of mistakes.</p>
 <ul>
   <li>Fail to detect a name.</li>
   <li>Identify an ordinary word as a name.</li>
+  <li>Recognise only part of a name.</li>
   <li>Assign a name to the wrong category.</li>
-  <li>Link a name to the wrong person, place or organisation.</li>
 </ul>
-<p>For example, an OCR error in a surname may prevent the system from recognising a person. Alternatively, a correctly transcribed place name may be linked to another location with the same name.</p>
+<p>Historical spelling conventions, abbreviations and unfamiliar names can make recognition particularly challenging.</p>
+
+<p><b>Errors in entity linking</b></p>
+<p>A name may be correctly recognised but associated with the wrong entity.</p>
+<p>For example, a reference to <i>Cambridge</i> may be linked to the city in England although the article is discussing Cambridge, Massachusetts.</p>
+<p>Historical sources also pose particular challenges because different people, organisations and places may have shared the same name at different times.</p>
+
+<p><b>How does Impresso reduce these errors?</b></p>
+<p>Impresso uses confidence scores and additional checks to identify potentially unreliable links.</p>
+<p>For example, where the relevant dates are available, the system can discard a proposed link to a person born after the newspaper article was published.</p>
+<p>It also checks whether information in Wikidata is compatible with the identified entity and whether the proposed link leads to a Wikipedia disambiguation page.</p>
+<p>These checks reduce errors, although some incorrect links remain and some correct links may be discarded.</p>
+
+<p><b>Are all historical people, places and organisations equally well represented?</b></p>
+<p>The information available in Wikipedia and Wikidata varies considerably.</p>
+<p>Prominent historical figures and major cities are generally better documented than local individuals, small associations or short-lived businesses.</p>
+<p>The models may also perform differently across languages, historical periods, publication types and levels of transcription quality.</p>
+<p>Keep these differences in mind when comparing the visibility of people, places and organisations in historical sources. A low number of identified references may partly reflect limitations of the automated processing or the available knowledge bases.</p>
 
 <p><b>What can I do?</b></p>
 <ul>
   <li>Compare the transcript with the original scan or recording where available.</li>
   <li>Check the context in which a name appears.</li>
+  <li>Inspect the information associated with a linked entity.</li>
   <li>Try alternative spellings and compare entity filters with keyword searches.</li>
-  <li>Inspect several examples before drawing conclusions from automatically generated statistics.</li>
+  <li>Examine several examples before drawing conclusions from automatically generated statistics.</li>
 </ul>
 <p>To <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#i-would-like-to-give-feedback'>report a problem</a>, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
 
