@@ -217,9 +217,68 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li><a href='https://tel.archives-ouvertes.fr/tel-01639190'>Ehrmann, Maud. Les Entités Nommées, de la linguistique au TAL : Statut théorique et méthodes de désambiguïsation. Informatique et langage [cs.CL], Paris Diderot University, 2008.</a></li>
 </ul>
 
+## What is the difference between a mention and a linked entity? {#what-is-the-difference-between-a-mention-and-a-linked-entity}
+
+### A mention is an occurrence of a name in a text. A linked entity is the particular person, place or organisation that the system has associated with that mention. Several mentions can refer to the same entity.
+
+<p>Consider the following example.</p>
+<blockquote><p>Marie Curie arrived in Paris yesterday. Madame Curie will deliver a lecture tomorrow.</p></blockquote>
+<p>The text contains three named entity mentions.</p>
+<table class='table table-sm'>
+  <thead><tr><th>Mention</th><th>Category</th><th>Linked entity</th></tr></thead>
+  <tbody>
+    <tr><td>Marie Curie</td><td>Person</td><td>Marie Curie</td></tr>
+    <tr><td>Paris</td><td>Location</td><td>Paris</td></tr>
+    <tr><td>Madame Curie</td><td>Person</td><td>Marie Curie</td></tr>
+  </tbody>
+</table>
+<p>If the system identifies and links all three mentions correctly, the text contains <b>three mentions of two distinct entities</b>.</p>
+
+<p><b>Different names for the same entity</b></p>
+<p>Historical newspapers may refer to the same person in several ways.</p>
+<ul>
+  <li>Marie Curie</li>
+  <li>Madame Curie</li>
+  <li>Mme Curie</li>
+  <li>Marie Skłodowska-Curie</li>
+</ul>
+<p>Entity linking can associate these different forms with the same Wikidata identifier. This makes it possible to explore references to a person across newspapers, languages and spelling conventions.</p>
+<p>In <b>Search Text</b>, click a name in the <b>Person</b> filter to preview the entity. Marie Curie’s preview shows her Wikidata identifier, <b>Q7186</b>, and the number of content items mentioning her each year.</p>
+<p><img src='/assets/images/faqs/entity-preview-2x.png' alt='Marie Curie’s person preview with her Wikidata identifier Q7186, biographical details and a timeline of content items mentioning her.'></p>
+
+<p><b>The same name for different entities</b></p>
+<p>Conversely, the same name can refer to several different entities.</p>
+<p>For example, <i>Curie</i> may refer to Marie Curie, Pierre Curie or another member of the Curie family.</p>
+<p>The system uses the surrounding text to determine which interpretation is most likely.</p>
+
+<p><b>What happens when a mention cannot be linked?</b></p>
+<p>A name may be correctly recognised and classified even when the system cannot determine whom or what it refers to. This can happen for several reasons.</p>
+<ul>
+  <li>The surrounding text provides too little information.</li>
+  <li>Several people or places have the same name.</li>
+  <li>The name has been incorrectly transcribed.</li>
+  <li>The person, place or organisation has no corresponding entry in the reference knowledge base.</li>
+</ul>
+<p>For example, a local newspaper may mention a village schoolteacher who has no Wikipedia article or Wikidata entry.</p>
+<p>The system can still recognise the name as a person’s name, even though it cannot link it to a specific individual.</p>
+
+<p><b>Why does this distinction matter?</b></p>
+<p>The number of mentions, the number of distinct entities and the number of content items containing these mentions answer different research questions.</p>
+<p>Imagine that Marie Curie is mentioned five times in one article and twice in another.</p>
+<table class='table table-sm'>
+  <thead><tr><th>What is counted?</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td>Mentions of Marie Curie</td><td>7</td></tr>
+    <tr><td>Distinct people represented by these mentions</td><td>1</td></tr>
+    <tr><td>Content items mentioning Marie Curie</td><td>2</td></tr>
+  </tbody>
+</table>
+<p>When interpreting search results and visualisations, check which of these quantities is being counted.</p>
+<p>See also <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>What do the Person, Location and Organisation filters match?</a></p>
+
 ## What do the Person, Location and Organisation filters match? {#what-do-person-location-and-organisation-filters-match}
 
-### These filters let you find content items in which Impresso has automatically identified particular people, places or organisations. A matching item may mention an entity only briefly, even when its main subject is something else.
+### These filters let you find content items in which Impresso has identified particular people, places or organisations. A matching item may mention an entity only briefly, even when its main subject is something else.
 
 <p>In <a href='https://impresso-project.ch/app/search'>Search Text</a>, expand a filter to see the names available for your current search.</p>
 <p><img src='/assets/images/faqs/entity-filters-2x.png' alt='Person, Location and Organisation in the search sidebar, each with a plus button to expand the list.'></p>
@@ -235,9 +294,32 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Use <b>Organisation</b> to find references to institutions, associations, companies and other organisations, such as the International Olympic Committee.</p>
 
 <p><b>How does this differ from a keyword search?</b></p>
-<p>A keyword search looks for matching text in the transcript. An entity filter uses the information produced by automated named entity processing.</p>
-<p>For example, a keyword search for <i>Washington</i> can retrieve different uses of that name. An entity filter can help you focus on a particular interpretation where the system has successfully identified it.</p>
-<p>For a more comprehensive search, compare the results of entity filtering with keyword searches for alternative names, spellings and abbreviations.</p>
+<p>A keyword search looks for matching text in the transcript. An entity filter uses the results of automated <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-is-nep'>named entity recognition and linking</a>.</p>
+<p>Consider a search for Marie Curie.</p>
+<table class='table table-sm'>
+  <thead><tr><th>Search</th><th>What it can retrieve</th></tr></thead>
+  <tbody>
+    <tr><td>Keyword <i>Curie</i></td><td>References to Marie Curie, Pierre Curie and other occurrences of the word.</td></tr>
+    <tr><td>Exact phrase <i>Marie Curie</i></td><td>Occurrences of this particular sequence of words.</td></tr>
+    <tr><td>Person filter <i>Marie Curie</i></td><td>References that the system has associated with Marie Curie, potentially including other forms of her name.</td></tr>
+  </tbody>
+</table>
+<p>Entity filters can therefore help you find references expressed in different ways and distinguish between people, places or organisations with similar names.</p>
+
+<p><b>Why are some references missing?</b></p>
+<p>Impresso uses confidence scores to assess how certain the models are about recognising and linking a name.</p>
+<p>Only identifications that meet the required confidence thresholds are included in the entity index used by the Web App.</p>
+<p>This reduces the number of incorrect identifications, but it also means that some genuine references are missing.</p>
+<p>For example, an article containing <i>Mme Curie</i> may be absent from the results of the <b>Person</b> filter for Marie Curie if the system could not reliably identify which member of the Curie family was meant.</p>
+
+<p><b>How can I make my search more comprehensive?</b></p>
+<ul>
+  <li>Compare the results of an entity filter with those of a keyword search.</li>
+  <li>Try alternative spellings, abbreviations and names in different languages.</li>
+  <li>Examine examples that appear in one set of results but are missing from the other.</li>
+  <li>Check the original sources where available.</li>
+</ul>
+<p>For an explanation of how individual occurrences of names are associated with entities, see <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-is-the-difference-between-a-mention-and-a-linked-entity'>What is the difference between a mention and a linked entity?</a></p>
 
 ## Why are there errors in transcripts and named entities? {#i-have-noticed-mistakes}
 
