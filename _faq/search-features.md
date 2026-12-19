@@ -40,6 +40,36 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 <p>General search results currently support only the standard search facets and filters available for content item transcript searches.</p>
 
+## How do I restrict a search to a date range? {#how-do-i-restrict-a-search-to-a-date-range}
+
+### Use the Publication date filter to limit your search to a day, a month, a year or a longer period. The timeline shows how your results are distributed over time.
+
+<p>Click <b>Add new date filter</b> below the timeline. Select <b>Published between</b> and enter the start and end dates or choose them from the calendars. Click <b>Apply</b>.</p>
+<p>For example, to study newspaper coverage of the opening months of the First World War, enter <b>1914-07-28</b> as the start date and <b>1914-12-31</b> as the end date.</p>
+<p><img src='/assets/images/faqs/publication-date-2x.png' alt='Publication date timeline with Published between set to 28 July and 31 December 1914 and the Apply button below.'></p>
+<p>You can change the dates later or click <b>Reset</b> in the Publication date filter to remove the date restriction.</p>
+<p>Switching between <a href='https://impresso-project.ch/faq/search-features/#relative-vs-absolute-year-graph'>SUM and %</a> or between the <a href='https://impresso-project.ch/faq/search-features/#linear-vs-power-scale-year-graph'>LINEAR and POWER scales</a> changes how the timeline displays your results. It leaves your date range unchanged.</p>
+
+## How do Media source, Provider, Media type and Source medium differ? {#how-do-media-source-provider-media-type-and-source-medium-differ}
+
+### Use Media source to select a newspaper or radio programme and Provider to select the institution that supplied it. Media type distinguishes newspapers from radio broadcasts. Source medium tells you whether the material is preserved as print, audio or typescript.
+
+<p>Each filter answers a different question.</p>
+<ul>
+  <li><b>Media source</b> — Which newspaper or radio programme published or broadcast the item? Examples include <i>Journal de Genève</i> and <i>Le téléphone sonne</i>.</li>
+  <li><b>Provider</b> — Which institution supplied the material to Impresso? One example is the Institut national de l’audiovisuel (INA).</li>
+  <li><b>Media type</b> — Was the item published in a newspaper or broadcast on the radio?</li>
+  <li><b>Source medium</b> — Is the source a printed document, an audio recording or a typescript?</li>
+</ul>
+<p><img src='/assets/images/faqs/source-filters-2x.png' alt='Search filters showing Media source and Provider, with Media type expanded to show newspaper and radio broadcast and Source medium expanded to show print, audio and typescript.'></p>
+
+<p><b>Why distinguish between Media type and Source medium?</b></p>
+<p>A radio broadcast may survive as an audio recording or a written script. Select <b>audio</b> to study a presenter’s pronunciation or delivery. Select <b>typescript</b> to study how broadcasts were prepared in writing.</p>
+
+<p><b>How can I combine these filters?</b></p>
+<p>To research French radio coverage of influenza, search for <i>grippe</i> and select <b>radio broadcast</b> under <b>Media type</b>. Choose <b>INA</b> under <b>Provider</b> and <i>Le téléphone sonne</i> under <b>Media source</b>. Use <b>Source medium</b> to narrow the results further where several formats are available.</p>
+<p>Learn more about <a href='https://impresso-project.ch/faq/about-the-impresso-project/#which-newspapers'>the Impresso corpus</a> and <a href='https://impresso-project.ch/faq/search-features/#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>how to find, listen to and cite a radio broadcast</a>.</p>
+
 ## What is the difference between SUM and %? {#relative-vs-absolute-year-graph}
 
 ### <b>SUM</b> shows the total number of articles that mention your keyword for each year (absolute frequency). <b>%</b> displays the relative number of articles that mention your keyword, compared to all articles in the Impresso corpus for that year.
