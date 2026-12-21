@@ -28,7 +28,7 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
 
 <p><b>ASR — Automatic Speech Recognition</b></p>
 <p>ASR converts spoken language into written text. The data providers use ASR to transcribe radio broadcasts and supply Impresso with both the recordings and the transcripts. Transcription methods and quality may vary between providers and collections.</p>
-<p>Impresso makes these transcripts searchable. Depending on your access permissions, you can <a href='https://impresso-project.ch/faq#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>follow the transcript while listening to the recording</a>.</p>
+<p>Impresso makes these transcripts searchable. Depending on your access permissions, you can <a href='https://impresso-project.ch/app/faq#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>follow the transcript while listening to the recording</a>.</p>
 <p>Background noise, overlapping speakers, regional accents and historical recording quality can affect transcription accuracy.</p>
 <p>Whenever the exact wording matters, compare the transcript with the original scan or recording where available.</p>
 
@@ -173,7 +173,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   </tbody>
 </table>
 <p>Impresso uses a multilingual language model trained on examples from historical newspapers in which researchers have manually identified and classified names. The model learns to recognise names from their spelling and the context in which they appear.</p>
-<p>The model can also recognise products, dates and times. The Impresso Web App currently provides general <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> for people, locations and organisations.</p>
+<p>The model can also recognise products, dates and times. The Impresso Web App currently provides general <a href='https://impresso-project.ch/app/faq#what-do-person-location-and-organisation-filters-match'>named entity filters</a> for people, locations and organisations.</p>
 
 <p><b>Linking names to entities</b></p>
 <p>Named entity linking (NEL) attempts to determine which particular person, place or organisation a mention refers to.</p>
@@ -279,7 +279,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   </tbody>
 </table>
 <p>When interpreting search results and visualisations, check which of these quantities is being counted.</p>
-<p>See also <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>What do the Person, Location and Organisation filters match?</a></p>
+<p>See also <a href='https://impresso-project.ch/app/faq#what-do-person-location-and-organisation-filters-match'>What do the Person, Location and Organisation filters match?</a></p>
 
 ## What do the Person, Location and Organisation filters match? {#what-do-person-location-and-organisation-filters-match}
 
@@ -299,7 +299,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Use <b>Organisation</b> to find references to institutions, associations, companies and other organisations, such as the International Olympic Committee.</p>
 
 <p><b>How does this differ from a keyword search?</b></p>
-<p>A keyword search looks for matching text in the transcript. An entity filter uses the results of automated <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-is-nep'>named entity recognition and linking</a>.</p>
+<p>A keyword search looks for matching text in the transcript. An entity filter uses the results of automated <a href='https://impresso-project.ch/app/faq#what-is-nep'>named entity recognition and linking</a>.</p>
 <p>Consider a search for Marie Curie.</p>
 <table class='table table-sm'>
   <thead><tr><th>Search</th><th>What it can retrieve</th></tr></thead>
@@ -324,7 +324,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li>Examine examples that appear in one set of results but are missing from the other.</li>
   <li>Check the original sources where available.</li>
 </ul>
-<p>For an explanation of how individual occurrences of names are associated with entities, see <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-is-the-difference-between-a-mention-and-a-linked-entity'>What is the difference between a mention and a linked entity?</a></p>
+<p>For an explanation of how individual occurrences of names are associated with entities, see <a href='https://impresso-project.ch/app/faq#what-is-the-difference-between-a-mention-and-a-linked-entity'>What is the difference between a mention and a linked entity?</a></p>
 
 ## Why are there errors in transcripts and named entities? {#i-have-noticed-mistakes}
 
