@@ -27,7 +27,8 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
 <p>Impresso converts material from different institutions into a common format for further analysis.</p>
 
 <p><b>ASR — Automatic Speech Recognition</b></p>
-<p>ASR converts spoken language into written text. In Impresso, it makes radio broadcasts searchable and allows you to read a transcript alongside a recording, subject to access permissions.</p>
+<p>ASR converts spoken language into written text. The data providers use ASR to transcribe radio broadcasts and supply Impresso with both the recordings and the transcripts. Transcription methods and quality may vary between providers and collections.</p>
+<p>Impresso makes these transcripts searchable. Depending on your access permissions, you can <a href='https://impresso-project.ch/faq#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>follow the transcript while listening to the recording</a>.</p>
 <p>Background noise, overlapping speakers, regional accents and historical recording quality can affect transcription accuracy.</p>
 <p>Whenever the exact wording matters, compare the transcript with the original scan or recording where available.</p>
 
@@ -46,7 +47,7 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
 
 ### The OCR quality filter lets you restrict your search to texts with a particular estimated recognition quality. Higher scores generally indicate more readable transcripts, although individual words may still be incorrect.
 
-<p>The OCR quality score ranges from 0 to 1. A higher score indicates that a larger proportion of the distinct word forms assessed appear in the reference vocabulary. See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#What-OCR'>How does Impresso estimate OCR quality?</a> for a worked example.</p>
+<p>The OCR quality score ranges from 0 to 1. A higher score indicates that a larger proportion of the distinct word forms assessed appear in the reference vocabulary. See <a href='https://impresso-project.ch/app/faq#What-OCR'>How does Impresso estimate OCR quality?</a> for a worked example.</p>
 
 <p><b>How to use the filter</b></p>
 <ol>
@@ -132,37 +133,87 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Classification coverage varies across sources and periods. An item without a particular label may still belong to that category.</p>
 <p>If you are studying advertisements or obituaries, inspect a sample of the underlying material before drawing conclusions from the number of classified items.</p>
 
+## How is the language of a content item determined? {#how-is-the-language-of-a-content-item-determined}
+
+### The Language filter finds items classified in the language you select. For historical newspapers, Impresso combines predictions from several automatic language identification systems with information about the languages used in each newspaper.
+
+<p><b>Why is language identification necessary?</b></p>
+<p>Language information supplied by partner institutions can be incomplete, missing or inaccurate. A newspaper may also publish material in several languages within a single issue.</p>
+
+<p><b>How does language identification work?</b></p>
+<p>Several systems analyse the text of each content item and predict its language. Impresso trained one of these systems specifically on historical newspaper material, including items from multilingual newspapers in Luxembourg.</p>
+<p>Impresso then applies a set of rules to combine these predictions, taking into account how frequently each language occurs in the newspaper as a whole.</p>
+
+<p><b>What are the limitations?</b></p>
+<p>Each newspaper item receives a single language label, even when it contains passages in several languages. For example, an advertisement containing both German and French may be classified as German. A search restricted to French would then miss it.</p>
+<p>Historical spelling and OCR errors can make language identification difficult. Short texts and lists of names, such as sports results, may also offer few clues about the language.</p>
+<p>If you are studying multilingual material, try repeating your search without the Language filter to see which relevant items you may have missed.</p>
+
+<p><b>Further reading</b></p>
+<p>The <a href='https://github.com/impresso/impresso-language-identification-cookbook'>Impresso Language Identification Cookbook</a> describes the systems and rules used to classify newspaper items.</p>
+
 ## What is named entity processing? {#what-is-nep}
 
-### Named entity processing automatically identifies names in texts, classifies them as people, locations or organisations, and, where possible, links them to the particular people, places or organisations they refer to.
+### Named entity processing automatically identifies names in texts, classifies them into categories such as people, locations and organisations, and, where possible, links them to the particular people, places or organisations they refer to.
 
-<p><b>Recognising names</b></p>
-<p>Named entity recognition (NER) identifies passages in a text that contain names. Consider this example.</p>
-<blockquote><p>Marie Curie visited the University of Zurich.</p></blockquote>
-<p>The system may identify <i>Marie Curie</i> and <i>University of Zurich</i> as named entity mentions.</p>
+<p>Named entity processing helps researchers explore who and what is mentioned in historical sources, where events took place and how references to particular people, places and organisations change over time.</p>
+<p>Impresso uses two complementary machine learning models to perform this task.</p>
 
-<p><b>Classifying names</b></p>
-<p>The system assigns a category to each detected mention. Here are examples of three categories.</p>
-<ul>
-  <li><b>Person</b> — Marie Curie</li>
-  <li><b>Location</b> — Zurich</li>
-  <li><b>Organisation</b> — University of Zurich</li>
-</ul>
-<p>The same name can have different meanings in different contexts. For example, <i>Washington</i> may refer to a person, a city or a state.</p>
+<p><b>Recognising and classifying names</b></p>
+<p>Named entity recognition (NER) identifies names in a text and assigns them to categories.</p>
+<p>Consider the following example.</p>
+<blockquote><p>Marie Curie travelled from Paris to visit the University of Zurich.</p></blockquote>
+<p>The system may identify three named entity mentions.</p>
+<table class='table table-sm'>
+  <thead><tr><th>Mention</th><th>Category</th></tr></thead>
+  <tbody>
+    <tr><td>Marie Curie</td><td>Person</td></tr>
+    <tr><td>Paris</td><td>Location</td></tr>
+    <tr><td>University of Zurich</td><td>Organisation</td></tr>
+  </tbody>
+</table>
+<p>Impresso uses a multilingual language model trained on examples from historical newspapers in which researchers have manually identified and classified names. The model learns to recognise names from their spelling and the context in which they appear.</p>
+<p>The model can also recognise products, dates and times. The Impresso Web App currently provides general <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> for people, locations and organisations.</p>
 
 <p><b>Linking names to entities</b></p>
-<p>Named entity linking attempts to determine which particular person, place or organisation a mention refers to.</p>
-<p>For example, the names <i>Zürich</i>, <i>Zurich</i> and <i>Zurigo</i> may all refer to the same Swiss city. Linking these mentions to a common identifier can help researchers find references across languages and spelling variants.</p>
-<p>Where available, links to external knowledge bases such as Wikidata provide additional information about the identified entity.</p>
+<p>Named entity linking (NEL) attempts to determine which particular person, place or organisation a mention refers to.</p>
+<p>Consider the following examples.</p>
+<ul>
+  <li><i>Washington commanded the army.</i></li>
+  <li><i>The embassy opened in Washington.</i></li>
+  <li><i>The newspaper was published in the state of Washington.</i></li>
+</ul>
+<p>The same name refers to a person, a city and a state respectively.</p>
+<p>Impresso uses a second multilingual language model to identify the most likely Wikipedia entry for a mention in its context. Where possible, the corresponding Wikidata identifier is then retrieved.</p>
+<p>Wikidata assigns a unique identifier to each entity. This allows references in different languages and spelling variants to be associated with the same person, place or organisation.</p>
+<p>For example, <i>Zürich</i>, <i>Zurich</i> and <i>Zurigo</i> may all refer to the same Swiss city.</p>
+
+<p><b>Try it yourself</b></p>
+<p>Explore the two stages of named entity processing in Impresso’s interactive demonstrations.</p>
+<ul>
+  <li><a href='https://huggingface.co/spaces/impresso-project/multilingual-named-entity-recognition'>Multilingual Named Entity Recognition</a> illustrates how names are identified and classified in a text.</li>
+  <li><a href='https://huggingface.co/spaces/impresso-project/multilingual-entity-linking'>Multilingual Entity Linking</a> illustrates how a name is associated with an entry in a knowledge base.</li>
+</ul>
+<p>Try the three examples containing <i>Washington</i> above. How does the surrounding text affect the category and the suggested link?</p>
+<p>The demonstrations illustrate the principles of named entity processing. Their results may differ from the annotations available in the Impresso corpus.</p>
 
 <p><b>Why is this useful?</b></p>
-<p>You can use <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> to refine searches and investigate relationships between people, places and organisations.</p>
+<p>You can use <a href='https://impresso-project.ch/app/faq#what-do-person-location-and-organisation-filters-match'>named entity filters</a> to refine searches and investigate relationships between people, places and organisations.</p>
 <p>Recognition and linking are automated processes. Some names may be missed, incorrectly classified or linked to the wrong entity.</p>
 
-<p><b>Learn more</b></p>
+<p><b>How can I process my own texts?</b></p>
+<p>The Impresso Datalab notebook <a href='https://impresso-project.ch/datalab/notebooks/ne-processing-with-impresso-hf/'>Named Entity Processing with Impresso Models</a> shows you how to perform the following tasks.</p>
 <ul>
-  <li><a href='https://impresso-project.ch/news/nlp/documentation/2018/06/12/tradingzone-ner.html'>Impresso blog post: Named entity processing in a nutshell.</a></li>
-  <li><a href='https://github.com/Impresso/named-entity-tutorial-dh2019'>Impresso. Named Entity Tutorial for Digital Humanities 2019.</a></li>
+  <li>Identify and classify names in historical texts.</li>
+  <li>Link mentions to Wikipedia and Wikidata.</li>
+  <li>Inspect confidence scores and unsuccessful links.</li>
+  <li>Apply the models to your own texts.</li>
+</ul>
+
+<p><b>Further reading</b></p>
+<ul>
+  <li><a href='https://huggingface.co/impresso-project/ner-hipe2020-mmbert-base-final'>Impresso named entity recognition model</a></li>
+  <li><a href='https://huggingface.co/impresso-project/nel-mgenre-multilingual'>Impresso named entity linking model</a></li>
 </ul>
 <p><b>Methods and research</b></p>
 <ul>
@@ -171,9 +222,68 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li><a href='https://tel.archives-ouvertes.fr/tel-01639190'>Ehrmann, Maud. Les Entités Nommées, de la linguistique au TAL : Statut théorique et méthodes de désambiguïsation. Informatique et langage [cs.CL], Paris Diderot University, 2008.</a></li>
 </ul>
 
+## What is the difference between a mention and a linked entity? {#what-is-the-difference-between-a-mention-and-a-linked-entity}
+
+### A mention is an occurrence of a name in a text. A linked entity is the particular person, place or organisation that the system has associated with that mention. Several mentions can refer to the same entity.
+
+<p>Consider the following example.</p>
+<blockquote><p>Marie Curie arrived in Paris yesterday. Madame Curie will deliver a lecture tomorrow.</p></blockquote>
+<p>The text contains three named entity mentions.</p>
+<table class='table table-sm'>
+  <thead><tr><th>Mention</th><th>Category</th><th>Linked entity</th></tr></thead>
+  <tbody>
+    <tr><td>Marie Curie</td><td>Person</td><td>Marie Curie</td></tr>
+    <tr><td>Paris</td><td>Location</td><td>Paris</td></tr>
+    <tr><td>Madame Curie</td><td>Person</td><td>Marie Curie</td></tr>
+  </tbody>
+</table>
+<p>If the system identifies and links all three mentions correctly, the text contains <b>three mentions of two distinct entities</b>.</p>
+
+<p><b>Different names for the same entity</b></p>
+<p>Historical newspapers may refer to the same person in several ways.</p>
+<ul>
+  <li>Marie Curie</li>
+  <li>Madame Curie</li>
+  <li>Mme Curie</li>
+  <li>Marie Skłodowska-Curie</li>
+</ul>
+<p>Entity linking can associate these different forms with the same Wikidata identifier. This makes it possible to explore references to a person across newspapers, languages and spelling conventions.</p>
+<p>In <b>Search Text</b>, click a name in the <b>Person</b> filter to preview the entity. Marie Curie’s preview shows her Wikidata identifier, <b>Q7186</b>, and the number of content items mentioning her each year.</p>
+<p><img src='/assets/images/faqs/entity-preview-2x.png' alt='Marie Curie’s person preview with her Wikidata identifier Q7186, biographical details and a timeline of content items mentioning her.'></p>
+
+<p><b>The same name for different entities</b></p>
+<p>Conversely, the same name can refer to several different entities.</p>
+<p>For example, <i>Curie</i> may refer to Marie Curie, Pierre Curie or another member of the Curie family.</p>
+<p>The system uses the surrounding text to determine which interpretation is most likely.</p>
+
+<p><b>What happens when a mention cannot be linked?</b></p>
+<p>A name may be correctly recognised and classified even when the system cannot determine whom or what it refers to. This can happen for several reasons.</p>
+<ul>
+  <li>The surrounding text provides too little information.</li>
+  <li>Several people or places have the same name.</li>
+  <li>The name has been incorrectly transcribed.</li>
+  <li>The person, place or organisation has no corresponding entry in the reference knowledge base.</li>
+</ul>
+<p>For example, a local newspaper may mention a village schoolteacher who has no Wikipedia article or Wikidata entry.</p>
+<p>The system can still recognise the name as a person’s name, even though it cannot link it to a specific individual.</p>
+
+<p><b>Why does this distinction matter?</b></p>
+<p>The number of mentions, the number of distinct entities and the number of content items containing these mentions answer different research questions.</p>
+<p>Imagine that Marie Curie is mentioned five times in one article and twice in another.</p>
+<table class='table table-sm'>
+  <thead><tr><th>What is counted?</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td>Mentions of Marie Curie</td><td>7</td></tr>
+    <tr><td>Distinct people represented by these mentions</td><td>1</td></tr>
+    <tr><td>Content items mentioning Marie Curie</td><td>2</td></tr>
+  </tbody>
+</table>
+<p>When interpreting search results and visualisations, check which of these quantities is being counted.</p>
+<p>See also <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>What do the Person, Location and Organisation filters match?</a></p>
+
 ## What do the Person, Location and Organisation filters match? {#what-do-person-location-and-organisation-filters-match}
 
-### These filters let you find content items in which Impresso has automatically identified particular people, places or organisations. A matching item may mention an entity only briefly, even when its main subject is something else.
+### These filters let you find content items in which Impresso has identified particular people, places or organisations. A matching item may mention an entity only briefly, even when its main subject is something else.
 
 <p>In <a href='https://impresso-project.ch/app/search'>Search Text</a>, expand a filter to see the names available for your current search.</p>
 <p><img src='/assets/images/faqs/entity-filters-2x.png' alt='Person, Location and Organisation in the search sidebar, each with a plus button to expand the list.'></p>
@@ -189,36 +299,82 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Use <b>Organisation</b> to find references to institutions, associations, companies and other organisations, such as the International Olympic Committee.</p>
 
 <p><b>How does this differ from a keyword search?</b></p>
-<p>A keyword search looks for matching text in the transcript. An entity filter uses the information produced by automated named entity processing.</p>
-<p>For example, a keyword search for <i>Washington</i> can retrieve different uses of that name. An entity filter can help you focus on a particular interpretation where the system has successfully identified it.</p>
-<p>For a more comprehensive search, compare the results of entity filtering with keyword searches for alternative names, spellings and abbreviations.</p>
+<p>A keyword search looks for matching text in the transcript. An entity filter uses the results of automated <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-is-nep'>named entity recognition and linking</a>.</p>
+<p>Consider a search for Marie Curie.</p>
+<table class='table table-sm'>
+  <thead><tr><th>Search</th><th>What it can retrieve</th></tr></thead>
+  <tbody>
+    <tr><td>Keyword <i>Curie</i></td><td>References to Marie Curie, Pierre Curie and other occurrences of the word.</td></tr>
+    <tr><td>Exact phrase <i>Marie Curie</i></td><td>Occurrences of this particular sequence of words.</td></tr>
+    <tr><td>Person filter <i>Marie Curie</i></td><td>References that the system has associated with Marie Curie, potentially including other forms of her name.</td></tr>
+  </tbody>
+</table>
+<p>Entity filters can therefore help you find references expressed in different ways and distinguish between people, places or organisations with similar names.</p>
+
+<p><b>Why are some references missing?</b></p>
+<p>Impresso uses confidence scores to assess how certain the models are about recognising and linking a name.</p>
+<p>Only identifications that meet the required confidence thresholds are included in the entity index used by the Web App.</p>
+<p>This reduces the number of incorrect identifications, but it also means that some genuine references are missing.</p>
+<p>For example, an article containing <i>Mme Curie</i> may be absent from the results of the <b>Person</b> filter for Marie Curie if the system could not reliably identify which member of the Curie family was meant.</p>
+
+<p><b>How can I make my search more comprehensive?</b></p>
+<ul>
+  <li>Compare the results of an entity filter with those of a keyword search.</li>
+  <li>Try alternative spellings, abbreviations and names in different languages.</li>
+  <li>Examine examples that appear in one set of results but are missing from the other.</li>
+  <li>Check the original sources where available.</li>
+</ul>
+<p>For an explanation of how individual occurrences of names are associated with entities, see <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-is-the-difference-between-a-mention-and-a-linked-entity'>What is the difference between a mention and a linked entity?</a></p>
 
 ## Why are there errors in transcripts and named entities? {#i-have-noticed-mistakes}
 
-### Transcription and named entity processing are automated. Errors can occur when recognising text or speech, identifying names, assigning categories or linking names to particular entities. Compare the result with the original source whenever possible.
+### Transcription and named entity processing are automated. Errors can occur when recognising text or speech, identifying names, assigning categories or linking names to particular entities. Compare the results with the original sources whenever possible.
 
 <p><b>Errors in transcripts</b></p>
 <p>Newspaper scans may contain damaged characters, faded print, unusual typefaces or complicated layouts. These can lead to missing words, incorrect characters or text appearing in the wrong order.</p>
-<p>In radio recordings, background noise, overlapping speech and unfamiliar names can lead to transcription errors.</p>
+<p>For example, if optical character recognition transcribes <i>Marie Curie</i> as <i>Marie Curle</i>, the system may fail to recognise or correctly identify her name.</p>
 
-<p><b>Errors in named entities</b></p>
+<p><b>Why can a radio transcript be wrong even when the speech is clear?</b></p>
+<p>Background noise and unfamiliar names can cause errors in the automatic speech recognition (ASR) transcripts supplied by the radio archives. Even clearly audible speech can be misrecognised when speakers switch languages, when several people speak at once or when a translated voice-over overlaps with the original speech.</p>
+<p>For example, listen from <b>17:09</b> in this <a href='https://impresso-project.ch/app/audio-content-item/j_midi-1992-09-24-a-i0001'>interview with Roy Lichtenstein broadcast on 24 September 1992</a>. The interviewer speaks French and Lichtenstein replies in English. Before the French voice-over begins, the transcript renders part of his reply as unrelated French words, including the name <i>Gwenaëlle</i>, which he never says in this passage.</p>
+<p>Such errors can cause keyword searches to miss relevant passages or return misleading matches. They can also affect subsequent analyses of the transcript, including named entity recognition and topic modelling.</p>
+
+<p><b>Errors in named entity recognition</b></p>
 <p>Even when the transcript is correct, the system may make several kinds of mistakes.</p>
 <ul>
   <li>Fail to detect a name.</li>
   <li>Identify an ordinary word as a name.</li>
+  <li>Recognise only part of a name.</li>
   <li>Assign a name to the wrong category.</li>
-  <li>Link a name to the wrong person, place or organisation.</li>
 </ul>
-<p>For example, an OCR error in a surname may prevent the system from recognising a person. Alternatively, a correctly transcribed place name may be linked to another location with the same name.</p>
+<p>Historical spelling conventions, abbreviations and unfamiliar names can make recognition particularly challenging.</p>
+
+<p><b>Errors in entity linking</b></p>
+<p>A name may be correctly recognised but associated with the wrong entity.</p>
+<p>For example, a reference to <i>Cambridge</i> may be linked to the city in England although the article is discussing Cambridge, Massachusetts.</p>
+<p>Historical sources also pose particular challenges because different people, organisations and places may have shared the same name at different times.</p>
+
+<p><b>How does Impresso reduce these errors?</b></p>
+<p>Impresso uses confidence scores and additional checks to identify potentially unreliable links.</p>
+<p>For example, where the relevant dates are available, the system can discard a proposed link to a person born after the newspaper article was published.</p>
+<p>It also checks whether information in Wikidata is compatible with the identified entity and whether the proposed link leads to a Wikipedia disambiguation page.</p>
+<p>These checks reduce errors, although some incorrect links remain and some correct links may be discarded.</p>
+
+<p><b>Are all historical people, places and organisations equally well represented?</b></p>
+<p>The information available in Wikipedia and Wikidata varies considerably.</p>
+<p>Prominent historical figures and major cities are generally better documented than local individuals, small associations or short-lived businesses.</p>
+<p>The models may also perform differently across languages, historical periods, publication types and levels of transcription quality.</p>
+<p>Keep these differences in mind when comparing the visibility of people, places and organisations in historical sources. A low number of identified references may partly reflect limitations of the automated processing or the available knowledge bases.</p>
 
 <p><b>What can I do?</b></p>
 <ul>
   <li>Compare the transcript with the original scan or recording where available.</li>
   <li>Check the context in which a name appears.</li>
+  <li>Inspect the information associated with a linked entity.</li>
   <li>Try alternative spellings and compare entity filters with keyword searches.</li>
-  <li>Inspect several examples before drawing conclusions from automatically generated statistics.</li>
+  <li>Examine several examples before drawing conclusions from automatically generated statistics.</li>
 </ul>
-<p>To report a problem, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
+<p>To <a href='https://impresso-project.ch/app/faq#i-would-like-to-give-feedback'>report a problem</a>, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
 
 ## What is topic modelling? {#what-is-topic-modeling}
 
@@ -244,7 +400,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <ul>
   <li><a href='https://doi.org/10.1037/0033-295X.114.2.211'>Griffiths, Thomas L., Mark Steyvers, and Joshua B. Tenenbaum. Topics in Semantic Representation. Psychological Review, 2007.</a></li>
   <li><a href='https://doi.org/10.1145/2133806.2133826'>Blei, D. M. Probabilistic Topic Models. Communications of the ACM, 2012.</a></li>
-  <li><a href='https://www.c2dh.uni.lu/thinkering/nibbling-text-identifying-discourses-europe-large-collection-historical-newspapers-using'>Nibbling at Text: Identifying Discourses on Europe in Historical Newspapers Using Topic Modeling.</a></li>
+  <li><a href='https://www.uni.lu/c2dh-en/articles/nibbling-at-text-identifying-discourses-on-europe-in-a-large-collection-of-historical-newspapers-using-topic-modelling/'>Nibbling at Text: Identifying Discourses on Europe in a Large Collection of Historical Newspapers Using Topic Modelling.</a></li>
 </ul>
 
 ## How was topic modelling applied to the Impresso corpus? {#how-topic}
@@ -330,7 +486,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 <p><b>Learn more</b></p>
 <ul>
-  <li>See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#how-are-topic-labels-generated'>How are topic labels generated, and how reliable are they?</a> for guidance on interpreting labels and confidence ratings.</li>
+  <li>See <a href='https://impresso-project.ch/app/faq#how-are-topic-labels-generated'>How are topic labels generated, and how reliable are they?</a> for guidance on interpreting labels and confidence ratings.</li>
   <li>Use the <a href='https://huggingface.co/spaces/simon-clmtd/topics-exploration-v3'>Impresso Topic Explorer</a> on Hugging Face to compare the relative frequency of topics across decades within a language.</li>
 </ul>
 
@@ -402,7 +558,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Open <a href='https://impresso-project.ch/app/text-reuse'>Text Reuse</a> and enter search terms or apply filters. For example, <a href='https://impresso-project.ch/app/text-reuse?p=1&amp;sq=CgIYAgoOEAIYByABKgZncmlwcGUKEAgCEAIYByABKgZ2YWNjaW4=&amp;sort=date'>search for <i>grippe</i> while excluding <i>vaccin</i></a> to explore French reports on influenza.</p>
 <p><b>Overview</b> summarises characteristics of your results, including newspapers, countries, languages, topics and named entities.</p>
 <p><img src='/assets/images/faqs/reuse-overview-2x.png' alt='Overview of passages containing grippe and excluding vaccin, grouped by newspaper, country and language.'></p>
-<p><b>Clusters</b> shows one result for each matching cluster. <b>Passages</b> lists individual matching passages and lets you <a href='https://impresso-project.ch/faq/text-reuse-filters/#how-to-compare-text-reuse-passages'>compare them with other passages in the same cluster</a>.</p>
+<p><b>Clusters</b> shows one result for each matching cluster. <b>Passages</b> lists individual matching passages and lets you <a href='https://impresso-project.ch/app/faq#how-to-compare-text-reuse-passages'>compare them with other passages in the same cluster</a>.</p>
 <p><img src='/assets/images/faqs/reuse-passages-2x.png' alt='Passages from 1832 and 1833 with their cluster sizes, lexical overlap, time spans and comparison buttons.'></p>
 
 <p><b>Interpreting the results</b></p>
@@ -483,6 +639,6 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 ### An error ID is a unique identifier associated with a technical error in the Impresso Web App. It helps the Impresso team investigate the problem when you report it.
 
 <p>If an error message includes an error ID, you will find it in square brackets alongside the message.</p>
-<p>Click <b>Send feedback</b> and select <b>Report a Problem</b>. The form may already list the error and its ID under <b>Errors that will be reported</b>.</p>
+<p>Click <a href='https://impresso-project.ch/app/faq#i-would-like-to-give-feedback'>Send feedback</a> and select <b>Report a Problem</b>. The form may already list the error and its ID under <b>Errors that will be reported</b>.</p>
 <p>Describe what you were doing when the error occurred. If you report the problem by email, include the error ID or a screenshot of the error message, together with a link to the affected page.</p>
 <p>An error ID is different from the identifier of an article or broadcast. Mistakes in a transcription, such as incorrectly recognised words, can be reported as data issues without an error ID.</p>

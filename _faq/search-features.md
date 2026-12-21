@@ -4,11 +4,11 @@ lang: en
 order: 4
 ---
 
-The Impresso interface offers several ways to refine a search, from **Boolean queries** and OCR quality filters to image search and n-gram trends over time.
+Learn how to search historical newspapers and radio transcripts, combine keywords and filters, find images and compare word frequencies over time. This section also explains the different search modes and how to troubleshoot unexpected results. This section also explains the different searcodes and how to troubleshoot unexpected results.
 
 ## How do I make AND, OR and NOT queries? {#how-to-make-and-and-or-queries}
 
-### Use AND to find items containing all your keywords, OR to find items containing at least one of them, and NOT to exclude items containing a particular keyword. You can combine these conditions using the keyword filters.
+### When searching within the Impresso platform, you can refine or expand your search results by using AND, OR and NOT queries to control how multiple keywords interact within your search.
 
 <p>Suppose you are researching influenza and vaccination in French-language newspapers. Select <b>Keywords</b> in <a href='https://impresso-project.ch/app/search'>Search</a> and try the following examples.</p>
 
@@ -62,7 +62,7 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 </ul>
 <p>If you know the publication and date of a particular article, try browsing the corresponding issue directly. A scanned page may be available even if its text cannot be found through a keyword search.</p>
 
-## What do ngrams show? {#what-are-ngram}
+## What does the Ngram Viewer show? {#what-are-ngram}
 
 ### The Ngram Viewer shows how frequently individual words occur in the Impresso corpus over time. It displays their yearly frequency per million tokens, allowing you to compare periods with different amounts of digitised material.
 
@@ -107,7 +107,7 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 
 ## Which filters can I use in the Ngram Viewer? {#how-search-ngrams-work-with-search-filters}
 
-### You can use filters to select the material included in an ngram analysis. However, you cannot use an additional keyword or phrase filter to restrict the texts in which unigram occurrences are counted.
+### Use filters to select the material in which the Ngram Viewer counts words. For example, you can restrict the analysis to a particular language, newspaper or period. You cannot restrict it to texts containing an additional keyword or phrase.
 
 <p>The Ngram Viewer distinguishes between the words you want to count and the material in which you want to count them.</p>
 <ul>
@@ -133,6 +133,46 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 </ol>
 <p>If a filter is essential to your research, return to the search tool that supports it. Otherwise, you can remove it and continue working with the remaining filters.</p>
 <p>Keep this in mind when comparing result counts across different search tools. The same set of visible filters may produce different results because only the supported filters are applied.</p>
+
+## How do I restrict a search to a date range? {#how-do-i-restrict-a-search-to-a-date-range}
+
+### Use the Publication date filter to limit your search to a day, a month, a year or a longer period. The timeline shows how your results are distributed over time.
+
+<p>Click <b>Add new date filter</b> below the timeline. Select <b>Published between</b> and enter the start and end dates or choose them from the calendars. Click <b>Apply</b>.</p>
+<p>For example, to study newspaper coverage of the opening months of the First World War, enter <b>1914-07-28</b> as the start date and <b>1914-12-31</b> as the end date.</p>
+<p><img src='/assets/images/faqs/publication-date-2x.png' alt='Publication date timeline with Published between set to 28 July and 31 December 1914 and the Apply button below.'></p>
+<p>You can change the dates later or click <b>Reset</b> in the Publication date filter to remove the date restriction.</p>
+<p>Switching between <a href='https://impresso-project.ch/app/faq#relative-vs-absolute-year-graph'>SUM and %</a> or between the <a href='https://impresso-project.ch/app/faq#linear-vs-power-scale-year-graph'>LINEAR and POWER scales</a> changes how the timeline displays your results. It leaves your date range unchanged.</p>
+
+## Why are search filters limited on ngram trends? {#how-search-ngrams-work-with-search-filters}
+
+### Use the Publication date filter to limit your search to a day, a month, a year or a longer period. The timeline shows how your results are distributed over time.
+
+<p>Click <b>Add new date filter</b> below the timeline. Select <b>Published between</b> and enter the start and end dates or choose them from the calendars. Click <b>Apply</b>.</p>
+<p>For example, to study newspaper coverage of the opening months of the First World War, enter <b>1914-07-28</b> as the start date and <b>1914-12-31</b> as the end date.</p>
+<p><img src='/assets/images/faqs/publication-date-2x.png' alt='Publication date timeline with Published between set to 28 July and 31 December 1914 and the Apply button below.'></p>
+<p>You can change the dates later or click <b>Reset</b> in the Publication date filter to remove the date restriction.</p>
+<p>Switching between <a href='https://impresso-project.ch/app/faq#relative-vs-absolute-year-graph'>SUM and %</a> or between the <a href='https://impresso-project.ch/app/faq#linear-vs-power-scale-year-graph'>LINEAR and POWER scales</a> changes how the timeline displays your results. It leaves your date range unchanged.</p>
+
+## How do Media source, Provider, Media type and Source medium differ? {#how-do-media-source-provider-media-type-and-source-medium-differ}
+
+### Use Media source to select a newspaper or radio programme and Provider to select the institution that supplied it. Media type distinguishes newspapers from radio broadcasts. Source medium tells you whether the material is preserved as print, audio or typescript.
+
+<p>Each filter answers a different question.</p>
+<ul>
+  <li><b>Media source</b> — Which newspaper or radio programme published or broadcast the item? Examples include <i>Journal de Genève</i> and <i>Le téléphone sonne</i>.</li>
+  <li><b>Provider</b> — Which institution supplied the material to Impresso? One example is the Institut national de l’audiovisuel (INA).</li>
+  <li><b>Media type</b> — Was the item published in a newspaper or broadcast on the radio?</li>
+  <li><b>Source medium</b> — Is the source a printed document, an audio recording or a typescript?</li>
+</ul>
+<p><img src='/assets/images/faqs/source-filters-2x.png' alt='Search filters showing Media source and Provider, with Media type expanded to show newspaper and radio broadcast and Source medium expanded to show print, audio and typescript.'></p>
+
+<p><b>Why distinguish between Media type and Source medium?</b></p>
+<p>A radio broadcast may survive as an audio recording or a written script. Select <b>audio</b> to study a presenter’s pronunciation or delivery. Select <b>typescript</b> to study how broadcasts were prepared in writing.</p>
+
+<p><b>How can I combine these filters?</b></p>
+<p>To research French radio coverage of influenza, search for <i>grippe</i> and select <b>radio broadcast</b> under <b>Media type</b>. Choose <b>INA</b> under <b>Provider</b> and <i>Le téléphone sonne</i> under <b>Media source</b>. Use <b>Source medium</b> to narrow the results further where several formats are available.</p>
+<p>Learn more about <a href='https://impresso-project.ch/app/faq#which-newspapers'>the Impresso corpus</a> and <a href='https://impresso-project.ch/app/faq#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>how to find, listen to and cite a radio broadcast</a>.</p>
 
 ## What is the difference between SUM and %? {#relative-vs-absolute-year-graph}
 
@@ -280,10 +320,11 @@ The Impresso interface offers several ways to refine a search, from **Boolean qu
 <p>With partial access, you may see the player and read the transcript even if you cannot play the recording.</p>
 
 <p><b>How reliable are the transcripts?</b></p>
-<p>Impresso uses automatic speech recognition (ASR) to convert speech into searchable text. Names and unfamiliar words can be misrecognised, especially when speakers overlap or the recording quality is poor. Before analysing or quoting a passage, check it against the recording whenever possible.</p>
+<p>The organisations that provide the recordings use automatic speech recognition (ASR) to produce the transcripts you search in Impresso. Even clear speech can be <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#i-have-noticed-mistakes'>transcribed incorrectly</a>, especially when speakers switch languages or a voice-over overlaps with the original speech.</p>
+<p>Before analysing or quoting a passage, check it against the recording whenever your access permissions allow.</p>
 
 <p><b>Citing a radio broadcast</b></p>
-<p>Open the <b>Cite as</b> tab for citation details. Include the episode title, programme, broadcast date, archive and a link to the item. If you refer to a particular passage, add its timestamp. See the <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#how-can-i-cite-impresso'>guidance on citing Impresso material</a> for examples and conditions on quotations.</p>
+<p>Open the <b>Cite as</b> tab for citation details. Include the episode title, programme, broadcast date, archive and a link to the item. If you refer to a particular passage, add its timestamp. See the <a href='https://impresso-project.ch/app/faq#how-can-i-cite-impresso'>guidance on citing Impresso material</a> for examples and conditions on quotations.</p>
 
 ## How do search modes work? {#how-do-search-modes-work}
 
