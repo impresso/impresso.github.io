@@ -1,39 +1,100 @@
 ---
-title: 'Impresso Web App release: searching across historical media'
+title: 'Impresso Web App: radio, semantic search, new image filters and content sharing arrive'
 lang: en
 status: draft
 published: true
 category: news
+seealso:
+  - /project/objectives/
+  - /consortium/partners/
+  - /consortium/team/
+figure:
+  - src: posts/semantic.png
+    caption: Semantic search in the Impresso Web App
+  - src: posts/radio.png
+    caption: Radio broadcasts with an audio player and synchronised transcripts
+  - src: posts/sources.png
+    caption: Timeline view of the Impresso corpus
+  - src: posts/images.png
+    caption: New image search and filtering options
+  - src: posts/sharing.png
+    caption: Sharing public-domain content from the Impresso Web App
 ---
 
-After several months of development, the Impresso Web App brings radio and press into a shared search environment, with new exciting ways to explore historical media across all our partner's archives collections. An [amazing Datathon](https://bnf.hypotheses.org/55749) in Paris last October this year brought further inspiration and perspectives, and a fair share of technical challenges to the mix.
+With our winter release, the Impresso corpus has grown to 753 newspaper and radio titles from 12 partners, enriched with new semantic layers such as document and image embeddings and an image taxonomy ([corpus](INSERT_CORPUS_POST_URL) and [enrichments](INSERT_ENRICHMENTS_POST_URL)).
 
-You can now search by **keywords or semantic similarity**, **explore sources over time**, use reworked components for **image search**, **content item viewer** and for **audio content item player**.  This release also includes many, many bug fixes and smaller improvements, and an **experimental AI assistant** for building queries, our Barista (see more in this [dedicated post](/news/2026/12/25/barista-is-coming-to-town)).
-
-This release is also the result of intense co-design work : plenty of ideas and concrete hands-on implementation came from our colleagues and friends, who managed to build small prototypes through vibe coding and test visually their concepts with the help of AI-powered tools. 
+Bringing this material to users has led us to redesign several parts of the Impresso Web App, which now brings radio and newspapers together in a single search environment. You can explore our collections by keyword, by meaning, or with the help of [Barista, our new AI assistant](https://impresso-project.ch/news/2026/12/17/barista.html), explore the corpus on a timeline, filter images by what they show and what they were made for, and share public-domain content.
 
 <!-- more -->
 
-## Radio and press in the same search space: keyword + semantic side by side
-One of the most awaited features is the ability to search not only across radio and press, but also across languages and media types. We recently added semantic indexing to our Solr, which opened up a whole new world of possibilities. We can search by concept, using a fragment of text, or even using a content item to find similar content items, just one click away.
-The UI still needs some work, but it already provides nice results! Try it out directly on the [search page](https://impresso-project.ch/app/search).
+## What’s new at a glance
 
-## Meet Barista
-Presented at the [AI & Culture meeting](https://mcult.gouvernement.lu/fr/actualites/mes-actualites/2025/octobre/invitation-assises-thematiques-ia.html) organised by the Ministry of Culture in November 2025, Barista is an AI assistant that helps you build better search filters and queries.
+- **Radio and newspapers in one search space**, with keyword and semantic search, across media and languages
+- **Audio player and synchronised transcripts** for radio broadcasts
+- **A redesigned corpus overview to explore** newspaper and radio collections on a timeline
+- **Sharing public-domain content**
+- **Many bug fixes** and smaller improvements
 
-- Limits the conversation to specific use cases
-- Transforms a human prompt into structured query parameters following the expected output format
-- Provides support using the FAQ, Impresso blog posts and published papers
-- Connects with the right tool, notably Impresso Public API endpoints (for topics, named entities, embeddings, etc.) and the Impresso Python library
+## Searching by meaning, for texts and images
 
-Read more in a dedicated post: [Meet Barista: An AI Research Assistant in the Impresso Web App](/news/2026/12/17/barista).
+{% assign figure=page.figure[0] %}
+{% include figure.html %}
 
+One of the core objectives of Impresso is the joint exploration of radio and newspaper collections across languages and time. Semantic search is a major step in this direction. At the top of the search page, you can now choose between three modes: **Keywords**, **Semantic** and **Prompt**, which opens [Barista](https://impresso-project.ch/news/2026/12/17/barista.html).
 
-## Share it if it's public domain
-As more and more content is made available in the Impresso Web App, we are also working on ways to make it easier to share content items in the public domain:
+In semantic mode, you search by meaning rather than by exact wording. You can enter a phrase or a fragment of text, or start from a content item and find similar ones with a single click. Results can include related material that does not contain your exact words, and this works across languages and media: a search phrase in French can, for example, bring back radio content in German. Newspaper articles and radio broadcasts appear together in the results, ranked by similarity in semantic mode and by relevance in keyword mode, and all filters remain available in both modes.
+
+Image search follows the same direction. You could already select an image and use it as a query to find visually similar images. Image search now also lets you search image captions by keyword, and semantic search from text to image will soon follow.
+
+The interface for semantic search is still being refined, but it already returns useful results. Try it on the [search page](https://impresso-project.ch/app/search). For the models behind it, read our [post on Impresso embeddings](INSERT_EMBEDDINGS_POST_URL).
+
+## Radio broadcasts alongside newspapers
+
+{% assign figure=page.figure[1] %}
+{% include figure.html %}
+
+The Web App now handles two media types, newspapers and radio broadcasts, which come in three source media: print, audio and typescripts, the documents used to prepare radio bulletins. Radio collections also include programme schedules. Radio items have no facsimile: instead, an audio player lets you listen to the recording and follow it on its automatically generated transcript.
+
+## A redesigned corpus overview
+
+{% assign figure=page.figure[2] %}
+{% include figure.html %}
+
+The new corpus overview offers a timeline view that shows the coverage of our currently 753 newspaper and radio titles, including the newly arrived radio collections provided by the French Institut national de l’audiovisuel (INA), Radio Télévision Suisse (RTS), and Swissinfo.
+
+Each source appears as its own line on a shared timeline, and the visualisation reveals both relative densities and gaps in the coverage. A click on a source opens its bibliographic metadata for further inspection.
+
+The overview responds to the same filters as the search page, which makes it easier to understand what the Impresso corpus covers. This makes the overview a natural starting point for planning research: before running a single search, you can check which sources cover your period, region and language, and how complete they are.
+
+## New filters for images
+
+{% assign figure=page.figure[3] %}
+{% include figure.html %}
+
+Image search now comes with a set of additional filters that let you narrow down the 8.6 million images in our corpus by what they show and what they were made for:
+
+- **Technique**: photograph or not.
+- **Communication goal**: informative or illustrative, decorative, advertising, or entertainment.
+- **Content type**: twenty categories, from portraits and scenes with people to landscapes, objects, caricatures and humoristic drawings, ornaments and illustrated titles, fashion images and games.
+
+Combined with each other, with keyword search in captions and with image similarity search, these filters make it possible to ask questions such as which photographs appeared in advertising during the 1930s, or how often a particular newspaper printed caricatures. The categories were assigned automatically, so individual classifications may be wrong at times. An upcoming post will describe how they were obtained.
+
+## Sharing public-domain content
+
+{% assign figure=page.figure[4] %}
+{% include figure.html %}
+
+As more content becomes available in the Web App, we are making it easier to share it. A **Share** button on each content item provides an embeddable frame that you can customise and include in a web page, a blog post or an online publication. For copyright reasons, this feature remains reserved for public-domain content.
 
 <div><div style="max-height:50vh;height:600px;width:400px;max-width:50vw;padding:0;position:relative;border: 2px solid;border-radius: 10px;overflow: hidden;"><iframe src="https://impresso-project.ch/widget/ci/NWGZ-1899-12-23-a-i0021?pageId=NWGZ-1899-12-23-a-p0002&backgroundColor=393939&overlayBackgroundColor=B7F1F811&coordsMargin=50&coords=1560%2C1993%2C660%2C943&hideCitation=true" style="position:absolute;top:0;left:0;width:100%;height:100%;"
             frameborder="0" allow="fullscreen"
             allowfullscreen></iframe></div><div style="padding:20px;"><div class="csl-bib-body">
   <div data-csl-entry-id="NWGZ-1899-12-23-a-i0021" class="csl-entry">Letters and Essays. (1899, December 23). <i>Northern Weekly Gazette</i>, 2. British Library (BL). https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021</div>
 </div><a href="https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021" target="_blank" rel="noopener noreferrer">→ link</a></div></div>
+
+> Letters and Essays. (1899, December 23). *Northern Weekly Gazette*, 2. British Library (BL). [https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021](https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021)
+
+## Designed with our users
+
+This release is the result of intensive co-design work. Many ideas came from colleagues and partners, some of whom built small prototypes with AI-assisted coding tools to test their concepts visually before we implemented them. The [Impresso@BnF Datathon](INSERT_DATATHON_BLOGPOST_URL) in Paris on 28–30 October 2026 added further inspiration, and a fair share of technical challenges.
+
