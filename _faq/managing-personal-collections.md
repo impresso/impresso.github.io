@@ -23,7 +23,7 @@ order: 6
 </ol>
 <p><img src='/assets/images/faqs/collection-menu-2x.png' alt='Save / Export menu with separate options to create a collection and export the results as CSV.'></p>
 <p><img src='/assets/images/faqs/collection-form-2x.png' alt='Name and description fields for the example collection Election Coverage 1920.'></p>
-<p>Impresso creates the collection and adds matching items in the background. You can follow progress under <b>Tasks</b>. For large searches, <a href='https://impresso-project.ch/faq/managing-personal-collections/#why-collections-are-limited'>check the collection size</a> once processing has finished.</p>
+<p>Impresso creates the collection and adds matching items in the background. You can follow progress under <b>Tasks</b>. For large searches, <a href='https://impresso-project.ch/app/faq#why-collections-are-limited'>check the collection size</a> once processing has finished.</p>
 
 <p><b>Saving individual items</b></p>
 <p>To review items before saving them, select the results you want to keep. Open <b>Save / Export</b> and choose the option to add the selected items to a collection. You can use an existing collection or create a new one.</p>
@@ -82,7 +82,7 @@ order: 6
   <li><b>A AND B</b> includes only items belonging to both collections.</li>
 </ul>
 <p>For example, if A contains 100 items and B contains 80, with 20 in common, their union contains 100 + 80 − 20 = <b>160 distinct items</b>. Their intersection contains <b>20 items</b>.</p>
-<p>To examine the intersection, open the results in the middle column of <b>Inspect &amp; Compare</b>.</p>
+<p>To examine the items that both collections have in common, open the <a href='https://impresso-project.ch/app/faq#what-is-the-intersection-in-inspect-and-compare'>intersection</a> in the middle column of <b>Inspect &amp; Compare</b>.</p>
 
 ## How many items can I save in a collection? {#why-collections-are-limited}
 
@@ -131,4 +131,4 @@ order: 6
 
 <p><b>Why is some text missing from my export?</b></p>
 <p>You may be able to read a document in the Web App without permission to export its full transcript. Export permissions depend on your user plan and the conditions that apply to the source. Transcripts or annotations may also be missing because they have not been generated for a particular item.</p>
-<p>Check the <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> and the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Impresso corpus overview</a> for details. For bulk access, see <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>Can I download metadata, text and images?</a></p>
+<p>Check the <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> and the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Impresso corpus overview</a> for details. For bulk access, see <a href='https://impresso-project.ch/app/faq#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>Can I download metadata, text and images?</a></p>
