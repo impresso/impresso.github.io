@@ -134,6 +134,9 @@ Poor OCR results can affect the accuracy of subsequent processes like named enti
 
 ## What is an error ID? {#error-id}
 
-### The error ID is a unique identifier for each error in the impresso corpus.
+### An error ID is a unique identifier associated with a technical error in the Impresso Web App. It helps the Impresso team investigate the problem when you report it.
 
-The error ID is a unique identifier for each error in the impresso corpus. It is used to track the error and to provide feedback to the Impresso team. If you encounter an error, please report it to us quoting the error ID or taking a screenshot of the page where the error occurred.
+<p>If an error message includes an error ID, you will find it in square brackets alongside the message.</p>
+<p>Click <b>Send feedback</b> and select <b>Report a Problem</b>. The form may already list the error and its ID under <b>Errors that will be reported</b>.</p>
+<p>Describe what you were doing when the error occurred. If you report the problem by email, include the error ID or a screenshot of the error message, together with a link to the affected page.</p>
+<p>An error ID is different from the identifier of an article or broadcast. Mistakes in a transcription, such as incorrectly recognised words, can be reported as data issues without an error ID.</p>

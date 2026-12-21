@@ -121,8 +121,22 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p>Sign in to the <a href='https://impresso-project.ch/datalab/token/'>Impresso Datalab to obtain a personal API token</a>. Tokens expire. Keep yours private and leave it out of shared notebooks and code.</p>
 <p>The <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> shows how to connect, search for a term and filter the results. The <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a> also apply to API requests.</p>
 
-## I would like to give feedback {#i-would-like-to-give-feedback}
+## How can I give feedback or report a problem? {#i-would-like-to-give-feedback}
 
-### If you would like to share your feedback or suggestions, please email us at info@Impresso-project.ch.
+### Click Send feedback on the right-hand side of the Impresso Web App to ask a question, suggest an improvement or report a problem. You can also email us at info@impresso-project.ch.
 
-<p>We will respond to your inquiry as soon as possible. We are always eager to hear from users about their experiences with the Impresso platform. We’re particularly interested in hearing how you’ve used Impresso’s tools and how we can further enhance your experience. Your feedback helps us improve the interface and add new features. The Impresso interface is under active development, and your insights are valuable in shaping its future.</p>
+<p>The feedback form offers two options.</p>
+<p><b>Question, remarks</b></p>
+<p>Choose this option to ask about data availability or terms of use, share your experience with Impresso or suggest improvements.</p>
+<p><b>Report a Problem</b></p>
+<p>Choose this option if you encounter a problem with the interface or the data. If you are unsure about its origin, select <b>I don't know</b>.</p>
+<p><img src='/assets/images/faqs/feedback-report-problem-2x.png' alt='Report a Problem tab of the Impresso feedback form with the options Interface, Data and I don’t know, a details field and an optional email field.'></p>
+<p>To help us investigate, please answer three questions.</p>
+<ul>
+  <li>What were you trying to do?</li>
+  <li>What did you expect to happen?</li>
+  <li>What actually happened?</li>
+</ul>
+<p>If the problem concerns a particular article, broadcast or search, include a link to it. If an error message displays an error ID, include that ID as well.</p>
+<p>Providing your email address in the feedback form is optional. Please include it if you would like a personal reply.</p>
+<p>Alternatively, you can contact us at <a href='mailto:info@impresso-project.ch'>info@impresso-project.ch</a>.</p>
