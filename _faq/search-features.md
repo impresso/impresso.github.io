@@ -19,7 +19,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 </ol>
 <p>You now have two separate keyword filters. Impresso automatically combines them with AND. Both words must occur in the same item, but they do not need to appear next to each other.</p>
 <p><b>Result</b> — <i>grippe</i> AND <i>vaccin</i></p>
-<p><img src='/assets/images/faqs/and-search-2x.png' alt='Separate keyword filters for grippe and vaccin in Search Text.'></p>
+<p><img src='/assets/images/faqs/and-search-2x.png' alt='Separate keyword filters for grippe and vaccin in Search Text.' style='width: 400px; height: 204px;'></p>
 
 <p><b>OR — Find items containing either keyword</b></p>
 <ol>
@@ -29,7 +29,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 </ol>
 <p>Impresso returns items containing <i>grippe</i>, <i>vaccin</i> or both. The two keywords are grouped in a single filter.</p>
 <p><b>Result</b> — <i>grippe</i> OR <i>vaccin</i></p>
-<p><img src='/assets/images/faqs/or-search-2x.png' alt='The grippe filter with vaccin added as an alternative, ready to apply.'></p>
+<p><img src='/assets/images/faqs/or-search-2x.png' alt='The grippe filter with vaccin added as an alternative, ready to apply.' style='width: 400px; height: 355px;'></p>
 
 <p><b>NOT — Exclude items containing a keyword</b></p>
 <ol>
@@ -39,12 +39,12 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 </ol>
 <p>Impresso returns items containing <i>grippe</i> but excludes those that also contain <i>vaccin</i>.</p>
 <p><b>Result</b> — <i>grippe</i> AND NOT <i>vaccin</i></p>
-<p><img src='/assets/images/faqs/not-search-2x.png' alt='The vaccin filter with NOT contains selected above the Apply changes button.'></p>
+<p><img src='/assets/images/faqs/not-search-2x.png' alt='The vaccin filter with NOT contains selected above the Apply changes button.' style='width: 400px; height: 365px;'></p>
 
 <p><b>Combining conditions</b></p>
 <p>You can combine these strategies. For example, to find discussions of influenza or epidemics that also mention vaccination, group <i>grippe</i> and <i>épidémie</i> in one filter using OR, then add <i>vaccin</i> as a separate filter.</p>
 <p><b>Result</b> — (<i>grippe</i> OR <i>épidémie</i>) AND <i>vaccin</i></p>
-<p><img src='/assets/images/faqs/combined-search-2x.png' alt='One filter groups grippe OR épidémie. A second filter requires vaccin.'></p>
+<p><img src='/assets/images/faqs/combined-search-2x.png' alt='One filter groups grippe OR épidémie. A second filter requires vaccin.' style='width: 400px; height: 244px;'></p>
 
 <p>If your search returns too few results, try removing a filter or adding alternative spellings with OR. Historical spelling variations and text recognition errors can affect keyword searches.</p>
 
@@ -77,7 +77,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
   <li>Use the filters on the left to restrict your analysis to particular languages, media sources or periods.</li>
 </ol>
 <p>Each word is represented by a separate colour in the chart.</p>
-<p><img src='/assets/images/faqs/unigram-trends-2x.png' alt='Yearly mentions per million tokens for grippe, influenza and épidémie. The curve for grippe peaks in 1918.'></p>
+<p><img src='/assets/images/faqs/unigram-trends-2x.png' alt='Yearly mentions per million tokens for grippe, influenza and épidémie. The curve for grippe peaks in 1918.' style='width: 400px; height: 274px;'></p>
 
 <p><b>What is being counted?</b></p>
 <p>The Ngram Viewer counts individual occurrences of a word. If an article contains the word <i>grippe</i> five times, it contributes five occurrences to the unigram count. In a regular keyword search, the same article would count as one search result.</p>
@@ -115,7 +115,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
   <li><b>Search filters</b> determine which material is included in the analysis.</li>
 </ul>
 <p>For example, you can investigate how frequently <i>grippe</i> appeared in French-language newspapers published in Switzerland between 1910 and 1930. Enter <i>grippe</i> as your unigram and select the corresponding language, country of publication, media type and date filters.</p>
-<p><img src='/assets/images/faqs/unigram-filters-2x.png' alt='Ngrams filtered to French-language newspapers published in Switzerland from 1910 to 1930.'></p>
+<p><img src='/assets/images/faqs/unigram-filters-2x.png' alt='Ngrams filtered to French-language newspapers published in Switzerland from 1910 to 1930.' style='width: 303px; height: 400px;'></p>
 <p>You cannot directly restrict this calculation to articles that also contain the word <i>vaccin</i>.</p>
 <p>Adding <i>vaccin</i> as a second unigram displays its frequency alongside that of <i>grippe</i>. Each word is counted independently.</p>
 <p>If you want to find articles containing both words, use <b>Search Text</b> and combine the two keywords with AND.</p>
@@ -140,7 +140,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 
 <p>Click <b>Add new date filter</b> below the timeline. Select <b>Published between</b> and enter the start and end dates or choose them from the calendars. Click <b>Apply</b>.</p>
 <p>For example, to study newspaper coverage of the opening months of the First World War, enter <b>1914-07-28</b> as the start date and <b>1914-12-31</b> as the end date.</p>
-<p><img src='/assets/images/faqs/publication-date-2x.png' alt='Publication date timeline with Published between set to 28 July and 31 December 1914 and the Apply button below.'></p>
+<p><img src='/assets/images/faqs/publication-date-2x.png' alt='Publication date timeline with Published between set to 28 July and 31 December 1914 and the Apply button below.' style='width: 400px; height: 338px;'></p>
 <p>You can change the dates later or click <b>Reset</b> in the Publication date filter to remove the date restriction.</p>
 <p>Switching between <a href='https://impresso-project.ch/app/faq#relative-vs-absolute-year-graph'>SUM and %</a> or between the <a href='https://impresso-project.ch/app/faq#linear-vs-power-scale-year-graph'>LINEAR and POWER scales</a> changes how the timeline displays your results. It leaves your date range unchanged.</p>
 
@@ -155,7 +155,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
   <li><b>Media type</b> — Was the item published in a newspaper or broadcast on the radio?</li>
   <li><b>Source medium</b> — Is the source a printed document, an audio recording or a typescript?</li>
 </ul>
-<p><img src='/assets/images/faqs/source-filters-2x.png' alt='Search filters showing Media source and Provider, with Media type expanded to show newspaper and radio broadcast and Source medium expanded to show print, audio and typescript.'></p>
+<p><img src='/assets/images/faqs/source-filters-2x.png' alt='Search filters showing Media source and Provider, with Media type expanded to show newspaper and radio broadcast and Source medium expanded to show print, audio and typescript.' style='width: 297px; height: 400px;'></p>
 
 <p><b>Why distinguish between Media type and Source medium?</b></p>
 <p>A radio broadcast may survive as an audio recording or a written script. Select <b>audio</b> to study a presenter’s pronunciation or delivery. Select <b>typescript</b> to study how broadcasts were prepared in writing.</p>
@@ -183,8 +183,8 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 </table>
 <p>The SUM view shows more matching items in 1919. The % view shows that a larger proportion of the available material mentioned <i>grippe</i> in 1918.</p>
 <p>The screenshots below show the two views for an actual search for <i>grippe</i> across the corpus.</p>
-<p><img src='/assets/images/faqs/timeline-sum-2x.png' alt='SUM shows the number of items matching grippe each year, with a peak of 6,791 items.'></p>
-<p><img src='/assets/images/faqs/timeline-percent-2x.png' alt='The same search with % selected shows the share of matching items each year, peaking at 1.5%.'></p>
+<p><img src='/assets/images/faqs/timeline-sum-2x.png' alt='SUM shows the number of items matching grippe each year, with a peak of 6,791 items.' style='width: 400px; height: 191px;'></p>
+<p><img src='/assets/images/faqs/timeline-percent-2x.png' alt='The same search with % selected shows the share of matching items each year, peaking at 1.5%.' style='width: 400px; height: 191px;'></p>
 
 <p><b>What happens when I apply filters?</b></p>
 <p>Your filters determine which items count as matches. The reference total for each year remains the total number of indexed content items for that year.</p>
@@ -203,12 +203,12 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p><b>LINEAR</b></p>
 <p>Use the linear scale when you want to compare the magnitude of differences between years.</p>
 <p>For example, the increase from 100 to 200 matching items is displayed as the same vertical distance as the increase from 500 to 600 matching items.</p>
-<p><img src='/assets/images/faqs/timeline-sum-2x.png' alt='LINEAR shows the peak for grippe in 1918 alongside smaller peaks in other years.'></p>
+<p><img src='/assets/images/faqs/timeline-sum-2x.png' alt='LINEAR shows the peak for grippe in 1918 alongside smaller peaks in other years.' style='width: 400px; height: 191px;'></p>
 
 <p><b>POWER</b></p>
 <p>Use the power scale when you want to identify particularly pronounced peaks.</p>
 <p>Impresso uses a fourth-power transformation. This makes large values stand out more strongly, while differences between smaller values become harder to distinguish.</p>
-<p><img src='/assets/images/faqs/timeline-power-2x.png' alt='POWER SCALE emphasises the same 1918 peak and compresses the smaller peaks towards the baseline.'></p>
+<p><img src='/assets/images/faqs/timeline-power-2x.png' alt='POWER SCALE emphasises the same 1918 peak and compresses the smaller peaks towards the baseline.' style='width: 400px; height: 191px;'></p>
 <p>For example, if one year’s value is half the maximum value in the chart, it reaches half the chart height on a linear scale but only one-sixteenth of the chart height on the power scale.</p>
 
 <p><b>Which scale should I use?</b></p>
@@ -232,7 +232,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
   <li>The height of a bar indicates how many content items fall within that range.</li>
 </ul>
 <p>Move your pointer over a bar to see its length range and the number of corresponding content items.</p>
-<p><img src='/assets/images/faqs/transcript-interval-2x.png' alt='The highlighted bar represents 3,404 content items with transcripts between 5,629 and 5,829 tokens long.'></p>
+<p><img src='/assets/images/faqs/transcript-interval-2x.png' alt='The highlighted bar represents 3,404 content items with transcripts between 5,629 and 5,829 tokens long.' style='width: 400px; height: 174px;'></p>
 
 <p><b>How to select a length range</b></p>
 <ol>
@@ -241,7 +241,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
   <li>Move the right slider to set the maximum length.</li>
   <li>Click <b>Apply</b> to update your search results.</li>
 </ol>
-<p><img src='/assets/images/faqs/transcript-range-2x.png' alt='The right slider sets the maximum length to 52,721 tokens. The Apply button is below the slider.'></p>
+<p><img src='/assets/images/faqs/transcript-range-2x.png' alt='The right slider sets the maximum length to 52,721 tokens. The Apply button is below the slider.' style='width: 400px; height: 197px;'></p>
 <p>To change an existing restriction, adjust the sliders and click <b>Apply changes</b>. Select <b>Reset</b> to remove the restriction.</p>
 
 <p><b>When is this useful?</b></p>
@@ -255,12 +255,12 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p><b>Searching image captions</b></p>
 <p>Open <a href='https://impresso-project.ch/app/search/images'>Search Images</a>, enter one or more words and press Enter. Impresso searches the captions of images detected on newspaper pages. The results summary refers to the caption as the <b>title</b>.</p>
 <p>For example, search for <i>tour Eiffel</i>. The two illustrations below mention the Eiffel Tower in their shared caption, even though neither shows the tower itself. Conversely, a picture of the tower may be missing from your results if its caption is missing, uses different words or contains errors introduced by optical character recognition (OCR).</p>
-<p><img src='/assets/images/faqs/image-captions-2x.png' alt='Search Images results for tour Eiffel showing two illustrations from La Dépêche and the View similar images buttons.'></p>
+<p><img src='/assets/images/faqs/image-captions-2x.png' alt='Search Images results for tour Eiffel showing two illustrations from La Dépêche and the View similar images buttons.' style='width: 400px; height: 322px;'></p>
 
 <p><b>Finding visually similar images</b></p>
 <p>Select <b>View similar images</b> below a result. Impresso uses a machine learning model to compare the selected image with other images in the corpus. If a caption filter is still active, remove it to include images with different captions.</p>
 <p>This can help you trace the circulation of a photograph or find variations of an illustration. For example, the results below show versions of the same drawing in <i>La Charente</i> and <i>La Dépêche</i>. Other results may share a similar composition without depicting the same subject or coming from the same source.</p>
-<p><img src='/assets/images/faqs/image-similarity-2x.png' alt='A reference image from La Dépêche in the sidebar and a similar drawing published in La Charente six days earlier.'></p>
+<p><img src='/assets/images/faqs/image-similarity-2x.png' alt='A reference image from La Dépêche in the sidebar and a similar drawing published in La Charente six days earlier.' style='width: 400px; height: 267px;'></p>
 <p>To return to a regular image search, click the <b>×</b> next to the reference image in the sidebar.</p>
 
 <p><b>Viewing images in context</b></p>
@@ -282,7 +282,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
   <li><b>Content type</b> describes what the image shows or the form it takes. Examples include portraits, landscapes and caricatures.</li>
 </ul>
 <p>Impresso classifies images automatically. Classifications can be incorrect or missing.</p>
-<p><img src='/assets/images/faqs/image-filters-2x.png' alt='Expanded Visual content, Technique, Communication goal and Content type filters in the image search sidebar.'></p>
+<p><img src='/assets/images/faqs/image-filters-2x.png' alt='Expanded Visual content, Technique, Communication goal and Content type filters in the image search sidebar.' style='width: 205px; height: 400px;'></p>
 
 <p><b>Combining filters</b></p>
 <p>For example, to find front-page photographs from selected newspapers during a particular period, set the publication date and media source, switch on <b>Frontpage</b> and select <b>Photograph</b> under <b>Technique</b>.</p>
@@ -298,9 +298,9 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p><b>Finding radio broadcasts</b></p>
 <p>Enter a keyword in <a href='https://impresso-project.ch/app/search'>Search Text</a> and press Enter. For example, search for <i>grippe</i> to find discussions of influenza on French-language radio.</p>
 <p>Expand <b>Media type</b>, tick the box next to <b>radio broadcast</b> and select <b>Apply</b>. Clicking the label itself opens a panel with more information.</p>
-<p><img src='/assets/images/faqs/radio-filter-2x.png' alt='Media type filter with radio broadcast ticked and the Apply button below.'></p>
+<p><img src='/assets/images/faqs/radio-filter-2x.png' alt='Media type filter with radio broadcast ticked and the Apply button below.' style='width: 400px; height: 176px;'></p>
 <p>Use the date and <b>Media source</b> filters to narrow the results to a particular period or programme. To see which programmes and years are available, open <a href='https://impresso-project.ch/app/sources'>Explore → Sources</a>.</p>
-<p><img src='/assets/images/faqs/radio-results-2x.png' alt='Search results for grippe restricted to radio broadcasts, showing a result from Le téléphone sonne with its date, listening time and archive.'></p>
+<p><img src='/assets/images/faqs/radio-results-2x.png' alt='Search results for grippe restricted to radio broadcasts, showing a result from Le téléphone sonne with its date, listening time and archive.' style='width: 400px; height: 89px;'></p>
 
 <p><b>Listening and following the transcript</b></p>
 <p>Open a broadcast from the results. For example, <a href='https://impresso-project.ch/app/audio-content-item/TelSonne-1995-09-21-a-i0001'>Les ravages de la grippe et comment s’en protéger</a> is an episode of <i>Le téléphone sonne</i> broadcast on 21 September 1995 and provided by the Institut national de l’audiovisuel (INA).</p>

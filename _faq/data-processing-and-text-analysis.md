@@ -56,7 +56,7 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
   <li>Click <b>Apply</b> to update your results.</li>
 </ol>
 <p>For example, to focus on relatively readable material, move the left slider to 80 and leave the right slider at its maximum. The selected range appears as <b>OCR quality [0.8 to 1]</b> after you apply the filter.</p>
-<p><img src='/assets/images/faqs/ocr-filter-2x.png' alt='OCR quality histogram with the lower slider at 80, corresponding to a minimum score of 0.8.'></p>
+<p><img src='/assets/images/faqs/ocr-filter-2x.png' alt='OCR quality histogram with the lower slider at 80, corresponding to a minimum score of 0.8.' style='width: 400px; height: 200px;'></p>
 
 <p><b>When should I use it?</b></p>
 <p>A minimum OCR quality threshold can be useful when you want to read large numbers of transcripts, analyse vocabulary or work with automatically extracted information.</p>
@@ -77,7 +77,7 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
 
 <p><b>Example from a historical newspaper</b></p>
 <p>Compare this extract from <i>D’Wäschfra</i> (6 January 1884, p. 1) with its OCR transcript.</p>
-<p><img src='/assets/images/faqs/ocr-quality.png' alt='Scanned German poem beginning “Zum Abschied hat das alte Jahr” in D’Wäschfra.'></p>
+<p><img src='/assets/images/faqs/ocr-quality.png' alt='Scanned German poem beginning “Zum Abschied hat das alte Jahr” in D’Wäschfra.' style='width: 400px; height: 174px;'></p>
 <blockquote><p>Zum Abschied hat das alte Jahr schon wieder ]<br>
 Die Hand gereicht und Lebewohl gesagt.<br>
 Der dunkle Zritenvorhang rauschte nieder —<br>
@@ -112,9 +112,9 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p><b>Newspapers</b></p>
 <p>During digitisation, newspaper pages may be divided into individual content items. Layout and visual appearance can help identify different types of material.</p>
 <p>For example, an obituary may be recognisable by its distinctive border, typography and arrangement of names. Advertisements may also have characteristic layouts.</p>
-<p><img src='/assets/images/faqs/obituary1-screen.png' alt='German death notice with a dark border and the name Michel Mayrisch in large Fraktur type.'></p>
+<p><img src='/assets/images/faqs/obituary1-screen.png' alt='German death notice with a dark border and the name Michel Mayrisch in large Fraktur type.' style='width: 282px; height: 399px;'></p>
 <p>Obituary in <a href='https://impresso-project.ch/app/issue/lunion-1867-02-28-a/view?p=4&amp;articleId=i0034'><i>L’Union</i>, 28 February 1867, p. 4</a>. Accessed 22 April 2025.</p>
-<p><img src='/assets/images/faqs/obituary2-screen.png' alt='French death notice for Victor Prost with his name centred in large type inside a black border.'></p>
+<p><img src='/assets/images/faqs/obituary2-screen.png' alt='French death notice for Victor Prost with his name centred in large type inside a black border.' style='width: 400px; height: 275px;'></p>
 <p>Obituary in <a href='https://impresso-project.ch/app/issue/luxland-1959-06-12-a/view?p=2&amp;articleId=i0140'><i>d’Letzeburger Land</i>, 12 June 1959, p. 2</a>. Accessed 22 April 2025.</p>
 <p>Partner institutions have followed different digitisation and classification practices. Some have identified advertisements, obituaries and weather reports separately, while others have provided less detailed classifications.</p>
 <p>Impresso also uses automated classification methods to identify particular types of content, such as advertisements.</p>
@@ -249,7 +249,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 </ul>
 <p>Entity linking can associate these different forms with the same Wikidata identifier. This makes it possible to explore references to a person across newspapers, languages and spelling conventions.</p>
 <p>In <b>Search Text</b>, click a name in the <b>Person</b> filter to preview the entity. Marie Curie’s preview shows her Wikidata identifier, <b>Q7186</b>, and the number of content items mentioning her each year.</p>
-<p><img src='/assets/images/faqs/entity-preview-2x.png' alt='Marie Curie’s person preview with her Wikidata identifier Q7186, biographical details and a timeline of content items mentioning her.'></p>
+<p><img src='/assets/images/faqs/entity-preview-2x.png' alt='Marie Curie’s person preview with her Wikidata identifier Q7186, biographical details and a timeline of content items mentioning her.' style='width: 312px; height: 400px;'></p>
 
 <p><b>The same name for different entities</b></p>
 <p>Conversely, the same name can refer to several different entities.</p>
@@ -286,7 +286,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 ### These filters let you find content items in which Impresso has identified particular people, places or organisations. A matching item may mention an entity only briefly, even when its main subject is something else.
 
 <p>In <a href='https://impresso-project.ch/app/search'>Search Text</a>, expand a filter to see the names available for your current search.</p>
-<p><img src='/assets/images/faqs/entity-filters-2x.png' alt='Person, Location and Organisation in the search sidebar, each with a plus button to expand the list.'></p>
+<p><img src='/assets/images/faqs/entity-filters-2x.png' alt='Person, Location and Organisation in the search sidebar, each with a plus button to expand the list.' style='width: 400px; height: 222px;'></p>
 
 <p><b>Person</b></p>
 <p>Use <b>Person</b> to find references to individuals, such as Albert Einstein or Marie Curie. An article mentioning Einstein in a discussion of scientific developments may appear alongside articles devoted entirely to his life and work.</p>
@@ -444,7 +444,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 <p><b>How can I check a label?</b></p>
 <p>Open the topic and select <b>Metadata</b>. Under <b>Topic details</b>, you can see how the AI has interpreted the topic.</p>
-<p><img src='/assets/images/faqs/topic-details-2x.png' alt='Topic details for Education and schools. The category is family everyday life, confidence is high and the label source is OpenAI.'></p>
+<p><img src='/assets/images/faqs/topic-details-2x.png' alt='Topic details for Education and schools. The category is family everyday life, confidence is high and the label source is OpenAI.' style='width: 400px; height: 75px;'></p>
 <ul>
   <li><b>Category</b> gives a broad classification, such as political news, advertisements or OCR noise.</li>
   <li><b>Confidence</b> indicates how confident the AI is in its interpretation of the words (high, medium or low).</li>
@@ -473,7 +473,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>The French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a> has the following representative terms.</p>
 <p><i>ecole · professeur · eleve · examen · universite</i></p>
 <p>These words suggest a connection with schools, teachers, pupils, examinations and universities.</p>
-<p><img src='/assets/images/faqs/topic-education-2x.png' alt='Metadata for the French topic Education and schools. The word ecole has a weight of 6.71% and cours has a weight of 3.27%.'></p>
+<p><img src='/assets/images/faqs/topic-education-2x.png' alt='Metadata for the French topic Education and schools. The word ecole has a weight of 6.71% and cours has a weight of 3.27%.' style='width: 400px; height: 208px;'></p>
 
 <p><b>How do Representative terms and Words and relevance differ?</b></p>
 <p>Under <b>Representative terms</b>, you can see the words the AI selected to illustrate the label. Under <b>Words and relevance</b>, you can see how the statistical model ranks words by their probability within the topic.</p>
@@ -513,11 +513,11 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li>Check the word and language, then select <b>Search</b>.</li>
   <li>Select the alternatives relevant to your research and click <b>Apply changes</b>.</li>
 </ol>
-<p><img src='/assets/images/faqs/similar-or-2x.png' alt='The armistice keyword filter offers ‘OR’ similar to add alternatives to the existing filter.'></p>
+<p><img src='/assets/images/faqs/similar-or-2x.png' alt='The armistice keyword filter offers ‘OR’ similar to add alternatives to the existing filter.' style='width: 400px; height: 314px;'></p>
 <p>For example, adding <i>hostilités</i> and <i>capitulation</i> this way retrieves items containing any of the three words.</p>
 
 <p>To create a separate filter, select <b>Add similar words</b>. Enter a word, choose a language and click <b>Search</b>. Select the suggestions you want and click <b>Add to search</b>.</p>
-<p><img src='/assets/images/faqs/similar-words-2x.png' alt='French suggestions for armistice with hostilités and capitulation selected and grouped with OR.'></p>
+<p><img src='/assets/images/faqs/similar-words-2x.png' alt='French suggestions for armistice with hostilités and capitulation selected and grouped with OR.' style='width: 362px; height: 400px;'></p>
 <p>The suggestions are grouped with OR in a new filter. If you keep the original <i>armistice</i> filter, the search now requires <i>armistice</i> AND (<i>hostilités</i> OR <i>capitulation</i>).</p>
 
 <p><b>Are similar words always synonyms?</b></p>
@@ -557,9 +557,9 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p><b>Exploring text reuse in Impresso</b></p>
 <p>Open <a href='https://impresso-project.ch/app/text-reuse'>Text Reuse</a> and enter search terms or apply filters. For example, <a href='https://impresso-project.ch/app/text-reuse?p=1&amp;sq=CgIYAgoOEAIYByABKgZncmlwcGUKEAgCEAIYByABKgZ2YWNjaW4=&amp;sort=date'>search for <i>grippe</i> while excluding <i>vaccin</i></a> to explore French reports on influenza.</p>
 <p><b>Overview</b> summarises characteristics of your results, including newspapers, countries, languages, topics and named entities.</p>
-<p><img src='/assets/images/faqs/reuse-overview-2x.png' alt='Overview of passages containing grippe and excluding vaccin, grouped by newspaper, country and language.'></p>
+<p><img src='/assets/images/faqs/reuse-overview-2x.png' alt='Overview of passages containing grippe and excluding vaccin, grouped by newspaper, country and language.' style='width: 400px; height: 169px;'></p>
 <p><b>Clusters</b> shows one result for each matching cluster. <b>Passages</b> lists individual matching passages and lets you <a href='https://impresso-project.ch/app/faq#how-to-compare-text-reuse-passages'>compare them with other passages in the same cluster</a>.</p>
-<p><img src='/assets/images/faqs/reuse-passages-2x.png' alt='Passages from 1832 and 1833 with their cluster sizes, lexical overlap, time spans and comparison buttons.'></p>
+<p><img src='/assets/images/faqs/reuse-passages-2x.png' alt='Passages from 1832 and 1833 with their cluster sizes, lexical overlap, time spans and comparison buttons.' style='width: 400px; height: 316px;'></p>
 
 <p><b>Interpreting the results</b></p>
 <p>A shared passage does not establish that one newspaper copied directly from another. Both may have used a common source, such as a news agency report. The earliest occurrence in Impresso may also be later than the original publication.</p>
