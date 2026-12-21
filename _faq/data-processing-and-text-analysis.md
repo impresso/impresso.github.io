@@ -4,67 +4,380 @@ lang: en
 order: 3
 ---
 
-Impresso enriches the digitized newspapers with automated processes such as **OCR**, named entity recognition, topic modeling, and text reuse detection. This section explains how each of them works and where its limits lie.
+Impresso uses automated methods to make historical newspapers and radio broadcasts searchable and easier to explore. This section explains how transcripts are generated, how people, places, organisations and topics are identified, and how to interpret the results and limitations of these methods.
 
 ## What are OCR, OLR, METS/ALTO and ASR? {#What-OCR-AST}
 
-### OCR and OLR describe the automated recognition of text and article layouts. METS and ALTO are xml standards used to store this information together with other metadata. ASR is the process and related technology for converting spoken language into text.
+### OCR converts printed text into machine-readable text, OLR identifies the structure of a page, and ASR transcribes speech. METS and ALTO are XML standards used to organise and store information about digitised documents.
 
-<ol><li><b>OCR (Optical Character Recognition):</b> OCR is the automated process of identifying and converting printed text from scanned images into machine-readable text. In addition to recognizing letters and characters, OCR tools can detect elements like images, tables, and preserve the coordinates of each character within the scanned image. These coordinates allow features such as keyword highlighting in facsimile views of articles (highlighted in yellow in the Impresso app), making it easier to locate text within the original layout.</li><li><b>OLR (Optical Layout Recognition):</b> OLR identifies the structure of a scanned newspaper page by recognizing article boundaries. This is displayed in blue within the Impresso app and helps distinguish between different types of content, such as news articles, advertisements, or obituaries. OLR enhances the search and classification experience by allowing for more structured and accurate text searches.</li><li><b>METS/ALTO:</b> METS and ALTO are XML standards used to store the output of OCR and OLR processes. These standards, developed by the Library of Congress, ensure that the data from scanned images is well-organized and accessible.<ul><li><b>METS (Metadata Encoding and Transmission Schema):</b> Stores metadata such as article titles, publication dates, and structural information about the newspaper issue.</li><li><b>ALTO (Analyzed Layout and Text Object):</b> Stores the layout data, including the position of text, images, and article boundaries on the page.</li></ul></li><li><b>ASR (Automated Speech Recognition):</b> ASR is the technology used to convert spoken language into machine-readable text. It processes audio content by recognizing speech patterns and transcribing them into written form. ASR is commonly employed in applications such as voice assistants, transcription services, and multimedia processing. In the context of historical research, ASR can be used to transcribe digitized broadcasts, interviews, and oral histories, making audio-based sources accessible for textual analysis, similar to the way OCR enables the processing of printed materials.</li></ol><p><b>Impact on Impresso:</b> The quality of Impresso's text processing (including features like topic modeling and named entity recognition) depends heavily on the quality of OCR, OLR and ASR outputs. For printed materials, the effectiveness of OCR and OLR can vary significantly based on the resolution of the source material. For example, high-resolution paper scans generally yield better results than lower-resolution microfilm scans. Similarly, the clarity of ASR outputs for audio sources depends on the quality of the original recordings, with factors like background noise and speaker clarity affecting accuracy. However, tools for OCR, OLR, and ASR are continuously evolving. Many libraries regularly update their collections with improved OCR/OLR technologies, and the quality of ASR models continues to improve, particularly with advancements in machine learning. For lower-quality scans, the Impresso team from Zurich <a href='https://www.zora.uzh.ch/id/eprint/177164/'>demonstrated</a> that techniques used for Handwritten Text Recognition (HTR) can outperform standard OCR tools.</p><p><b>Further reading</b></p><ul><li><a href='https://en.wikipedia.org/w/index.php?title=Optical_character_recognition&oldid=920815843'>Wikipedia “Optical Character Recognition.”</a></li><li><a href='http://www.loc.gov/standards/mets'>Library of Congress. “METS Specifications.”</a></li><li><a href='https://www.sciencedirect.com/topics/engineering/automatic-speech-recognition'>ScienceDirect “Automatic Speech Recognition - an overview.</a></li><li><a href='https://ranke2.uni.lu/u/archival-digital-turn/'>Ranke.2 lesson “The digitisation of newspapers: how to turn a page”: Bunout, Estelle, and Marten Düring. “The Digitisation of Newspapers: How to Turn a Page.” In <i>From the Archival to the Digital Turn · Ranke.2.</i></a></li><li><a href='https://www.zora.uzh.ch/id/eprint/177164/'>Ströbel, Phillip Benjamin, and Simon Clematide. “Improving OCR of Black Letter in Historical Newspapers: The Unreasonable Effectiveness of HTR Models on Low-Resolution Images.”</a></li></ul>
+<p><b>OCR — Optical Character Recognition</b></p>
+<p>OCR converts the printed characters on a scanned newspaper page into machine-readable text. This makes it possible to search the text, display transcripts and perform automated linguistic analysis.</p>
+<p>Impresso aligns sections of the transcript with the corresponding regions on the scanned page (the facsimile). The viewer does not highlight individual search terms on the facsimile.</p>
+
+<p><b>OLR — Optical Layout Recognition</b></p>
+<p>OLR identifies the layout and structure of a scanned page. It helps distinguish columns, headlines, paragraphs, illustrations and other elements.</p>
+<p>This information can help determine which parts of a page belong together and in which order they should be read. For example, an article may extend across several columns or continue on another page.</p>
+
+<p><b>METS and ALTO</b></p>
+<p>Two XML standards are commonly used in newspaper digitisation.</p>
+<ul>
+  <li><a href='https://www.loc.gov/standards/mets/'>METS</a> (Metadata Encoding and Transmission Standard) describes the structure of a digitised document and links its constituent files and metadata.</li>
+  <li><a href='https://www.loc.gov/standards/alto/'>ALTO</a> (Analyzed Layout and Text Object) stores recognised text and information about its position and layout on a page.</li>
+</ul>
+<p>Impresso converts material from different institutions into a common format for further analysis.</p>
+
+<p><b>ASR — Automatic Speech Recognition</b></p>
+<p>ASR converts spoken language into written text. In Impresso, it makes radio broadcasts searchable and allows you to read a transcript alongside a recording, subject to access permissions.</p>
+<p>Background noise, overlapping speakers, regional accents and historical recording quality can affect transcription accuracy.</p>
+<p>Whenever the exact wording matters, compare the transcript with the original scan or recording where available.</p>
+
+<p><b>Learn more</b></p>
+<ul>
+  <li><a href='https://en.wikipedia.org/w/index.php?title=Optical_character_recognition&amp;oldid=920815843'>Wikipedia “Optical Character Recognition.”</a></li>
+  <li><a href='https://www.sciencedirect.com/topics/engineering/automatic-speech-recognition'>ScienceDirect “Automatic Speech Recognition - an overview.”</a></li>
+  <li><a href='https://ranke2.uni.lu/u/archival-digital-turn/'>Bunout, Estelle, and Marten Düring. “The Digitisation of Newspapers: How to Turn a Page.” In <i>From the Archival to the Digital Turn · Ranke.2.</i></a></li>
+</ul>
+<p><b>Methods and research</b></p>
+<ul>
+  <li><a href='https://www.zora.uzh.ch/id/eprint/177164/'>Ströbel, Phillip Benjamin, and Simon Clematide. “Improving OCR of Black Letter in Historical Newspapers: The Unreasonable Effectiveness of HTR Models on Low-Resolution Images.”</a></li>
+</ul>
 
 ## What is the OCR quality filter and why use it? {#What-does-OCR-filter-mean}
 
-### The OCR quality filter works by checking the quality score assigned to each content item. This score (from 0, very poor quality to 1, excellent quality) reflects how well the words in the text were recognized.
+### The OCR quality filter lets you restrict your search to texts with a particular estimated recognition quality. Higher scores generally indicate more readable transcripts, although individual words may still be incorrect.
 
-The OCR quality filter allows you to limit your search results to documents with high OCR quality scores. By doing this, you only retrieve texts where most words were accurately recognized by the OCR system, making the results more useful and reliable for reading, searching, or analysis. Read more about how we estimate OCR quality in the next FAQ item.
+<p>The OCR quality score ranges from 0 to 1. A higher score indicates that a larger proportion of the distinct word forms assessed appear in the reference vocabulary. See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#What-OCR'>How does Impresso estimate OCR quality?</a> for a worked example.</p>
 
-## How did you estimate the quality of OCR? {#What-OCR}
+<p><b>How to use the filter</b></p>
+<ol>
+  <li>Locate <b>OCR quality</b> in the search filters.</li>
+  <li>Move the sliders to select the desired range.</li>
+  <li>Click <b>Apply</b> to update your results.</li>
+</ol>
+<p>For example, to focus on relatively readable material, move the left slider to 80 and leave the right slider at its maximum. The selected range appears as <b>OCR quality [0.8 to 1]</b> after you apply the filter.</p>
+<p><img src='/assets/images/faqs/ocr-filter-2x.png' alt='OCR quality histogram with the lower slider at 80, corresponding to a minimum score of 0.8.'></p>
 
-### The OCR quality in the Impresso dataset varies widely because the data comes from multiple providers using different OCR systems, some of which are more than 20 years old. As a result, OCR outputs range from fairly good to very poor, depending on the source and processing method.
+<p><b>When should I use it?</b></p>
+<p>A minimum OCR quality threshold can be useful when you want to read large numbers of transcripts, analyse vocabulary or work with automatically extracted information.</p>
+<p>Applying a threshold can also introduce a bias into your selection. Some newspapers, periods, languages and printing styles may have systematically lower scores than others.</p>
+<p>Before excluding lower-quality material, compare your results with and without the filter. Check whether particular sources or periods disappear from your selection.</p>
 
-<p>Additional challenges stem from the use of mixed font classes (Fraktur and Antiqua), which were not always correctly handled by the OCR systems. Moreover, historical spelling conventions, ligatures, and archaic word forms further complicate automatic recognition and lexical matching.</p><p>To assess OCR quality, we use a simple but effective lexical approach (Ströbel, 2023, Chapter 5): we calculate the proportion of unique word types in the text that are recognized in a large reference corpus (primarily Wikipedia), supplemented by other lexical resources. This provides a rough but useful estimate of text cleanliness, based on how many words are known to the system.</p><p>We also compile and use lists of typical OCR error patterns (for instance, “nne” instead of “une” in French) to better understand and contextualize common recognition mistakes. This helps both in interpreting quality scores and in planning corrections.</p><p>The OCR quality score ranges from 0 (very poor quality—no or almost no words recognized) to 1 (high quality—most or all words recognized). For example, a score of 0.85 indicates that roughly 85% of the unique word types were found in the reference corpus, suggesting generally good OCR with some noise. Due to our approach, a lower number might also indicate the use of old spelling, especially in Luxembourgish.</p><p>To test OCR quality on your own data, we offer a demo pipeline integrated into the <a href='https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/ocrqa_pipeline_demo.ipynb'>Impresso Datalab notebooks</a>. This allows you to apply the same assessment method used in our project to your own newspaper texts, with minimal setup. For more advanced use cases or local processing, detailed technical documentation and the full implementation are available in our <a href='https://github.com/impresso/impresso-pipelines'>GitHub repository</a>, including guidance on installation, configuration, and running assessments via Python scripts.</p><p><b>Example</b></p><p>As an example of OCR quality computation for a relatively short text (note that OCR quality estimates are typically more reliable for longer texts), let's look at this piece from the Luxembourgish newspaper <i>D’Wäschfra</i>, published on Sunday, January 6, 1884, p. 1:</p><p><img src='/assets/images/faqs/ocr-quality.png'></p><p>OCR transcription for this poem snippet:</p><p><i><blockquote><dl><dd>Zum Abschied hat das alte Jahr schon wieder ]</dd><dd>Die Hand gereicht und Lebewohl gesagt.</dd><dd>Der dunkle Zritenvorhang rauschte nieder —</dd><dd>Em mues Stück beginnt — und Alles fragt :</dd><dd>Was bringt es uns ?— Sind's Lust-, sind's Trauerlieder?</dd><dd>Wird froh gelacht? Wird thräuenvoll geklagt?</dd><dd>Die Coreff blickt zurück iv's Jahr, das alte,</dd><dd>Damit das neue sich vor ihr entfalte.</dd></dl></blockquote></i></p><p>For OCR quality estimation, we apply the following preprocessing steps:</p><ul><li>lowercase all characters</li><li>replace all punctuation characters with whitespace</li><li>split the text at whitespace boundaries</li></ul><p>Results:</p><p><i><blockquote><dl><dd>zum abschied hat das alte jahr schon wieder</dd><dd>die hand gereicht und lebewohl gesagt</dd><dd>der dunkle zritenvorhang rauschte nieder</dd><dd>em mues stück beginnt   und alles fragt</dd><dd>was bringt es uns    sind s lust   sind s trauerlieder</dd><dd>wird froh gelacht  wird thräuenvoll geklagt</dd><dd>die coreff blickt zurück iv s jahr  das alte</dd><dd>damit das neue sich vor ihr entfalte</dd></dl></blockquote></i></p><p>Now, we apply the following computation steps:</p><ul><li>compute the set of known words: abschied, alles, alte, beginnt, blickt, bringt, damit, das, der, die, dunkle, em, entfalte, es, fragt, froh, geklagt, gelacht, gereicht, gesagt, hand, hat, ihr, iv, jahr, lebewohl, lust, mues, neue, nieder, rauschte, s, schon, sich, sind, stück, trauerlieder, und, uns, vor, was, wieder, wird, zum, zurück (45)</li><li>compute the set of unknown words: coreff, thräuenvoll, zritenvorhang (3)</li><li>compute the ratio: known/(unknown+known) = 45/48 =  0.9375</li><li>round to one decimal place to reflect the coarseness of the computation: 0.9</li></ul><p>You might have noticed that some OCR errors were counted as known words: <i>em, iv, mues</i>. These words appear frequently enough in our lexical resources that they count as known. You might wonder where mues comes from: it is a German surname that appears often enough in Wikipedia to be included in our lexical list. If we observe many OCR errors that are falsely recognized as relatively rare words, we can add them to a manually curated internal list of words that are mostly OCR errors.</p><p>This simple measure will never be a perfect score, as you might understand now; therefore, we consciously round it to one decimal place to avoid any expectation of over-accuracy.</p><p><b>Further reading</b></p><ul><li><a href='https://www.zora.uzh.ch/id/eprint/234886/1/Stroebel_Phillip_Benjamin_Dissertation.pdf#%5B%7B%22num%22%3A116%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C85.039%2C714.556%2Cnull%5D'>Ströbel, Phillip. “Evaluation Methods for ATR in the Absence of a Ground Truth.” <i>Flexible Techniques for Automatic Text Recognition of Historical Documents</i>, chap. 5, University of Zurich, 2023. PhD dissertation.</a></li></ul>
+## How does Impresso estimate OCR quality? {#What-OCR}
 
-## How did you identify content types? {#metadata-category-article-type}
+### Impresso estimates OCR quality by checking how many distinct word forms in a transcript are found in a reference vocabulary. This gives an indication of text quality without requiring a manually corrected transcription.
 
-### The identification of article types happens during the Optical Layout Recognition (OLR) phase of the newspaper digitization process.
+<p><b>Why does OCR quality vary?</b></p>
+<p>The Impresso corpus brings together material digitised by different institutions at different times and with different technologies. Recognition quality depends on the condition of the newspaper, the quality of the scan, the typeface and the complexity of the page layout.</p>
+<p>Historical typefaces such as Fraktur, mixtures of Fraktur and Antiqua, ligatures and unusual spelling conventions can make recognition particularly difficult.</p>
 
-<p>Specific object types such as articles, obituaries, and advertisements are tagged based on visual features present in the scanned newspapers. This process was supervised by the partners of Impresso and executed by external service providers for most cases. Each partner defined the categories of newspapers articles that the external service provider should tag. As a result, Impresso inherits these predefined categories, which vary from one partner and newspaper title to another.</p><p><b>For example,</b> the National Library of Luxembourg tagged obituaries, advertisements, and in some cases, weather sections in their digitized newspapers. Because article identification relies on visual features, which can change significantly over time and across different newspaper titles, this process can require intensive manual annotation. This makes the segmentation of the newspapers into different article types very costly and difficult to reuse from one newspaper title to another.</p><p><img src='/assets/images/faqs/obituary1-screen.png'>Example of an obituary. <i>L’Union</i>, February 28, 1867, p.4. Available on Impresso: <a>https://impresso-project.ch/app/issue/lunion-1867-02-28-a/view?&p=4&articleId=i0034</a>. Accessed: 22 April 2025.</p><p><img src='/assets/images/faqs/obituary2-screen.png'>Another example of an obituary.  <i>d'Letzeburger Land</i>, June 12, 1959, p.2. Available on Impresso: <a>https://impresso-project.ch/app/issue/luxland-1959-06-12-a/view?p=2&articleId=i0140</a>Accessed: 22 April 2025.</p>
+<p><b>How is the score calculated?</b></p>
+<p>Impresso splits the transcript into units called tokens and checks them against a reference vocabulary for the relevant language. Each distinct token contributes once, regardless of how often it occurs in the text.</p>
+<p><b>OCR quality score = distinct tokens found in the vocabulary ÷ all distinct tokens assessed</b></p>
+
+<p><b>Example from a historical newspaper</b></p>
+<p>Compare this extract from <i>D’Wäschfra</i> (6 January 1884, p. 1) with its OCR transcript.</p>
+<p><img src='/assets/images/faqs/ocr-quality.png' alt='Scanned German poem beginning “Zum Abschied hat das alte Jahr” in D’Wäschfra.'></p>
+<blockquote><p>Zum Abschied hat das alte Jahr schon wieder ]<br>
+Die Hand gereicht und Lebewohl gesagt.<br>
+Der dunkle Zritenvorhang rauschte nieder —<br>
+Em mues Stück beginnt — und Alles fragt :<br>
+Was bringt es uns ?— Sind's Lust-, sind's Trauerlieder?<br>
+Wird froh gelacht? Wird thräuenvoll geklagt?<br>
+Die Coreff blickt zurück iv's Jahr, das alte,<br>
+Damit das neue sich vor ihr entfalte.</p></blockquote>
+<p>In the fourth line, the scan reads <i>Ein neues Stück</i>, but the transcript reads <i>Em mues Stück</i>.</p>
+<p>With version 1.0.6 of the German OCR quality assessment vocabulary, the system recognises 45 of the 48 distinct tokens in this transcript. The score is 45 ÷ 48 = 0.9375, or approximately 0.94.</p>
+<p>The result depends on how the text is split into tokens and which vocabulary is used. With version 2.0.1, the same transcript yields 45 recognised tokens out of 55, or approximately 0.82. The scan and transcript are identical in both calculations.</p>
+
+<p><b>What are the limitations?</b></p>
+<p>Some correctly recognised words may be absent from the reference vocabulary, especially historical spellings, uncommon surnames, place names and specialised terminology.</p>
+<p>Conversely, an OCR error may produce another valid word. For example, the French word <i>mer</i> (sea) might be misread as <i>mur</i> (wall). Both words occur in French, so a vocabulary-based assessment may overlook the error.</p>
+<p>A score of 0.94 does not mean that 94% of the characters or words were transcribed correctly. For research that depends on precise wording, compare the transcript with the original document.</p>
+
+<p><b>Methods and research</b></p>
+<ul>
+  <li><a href='https://www.zora.uzh.ch/id/eprint/234886/1/Stroebel_Phillip_Benjamin_Dissertation.pdf#%5B%7B%22num%22%3A116%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C85.039%2C714.556%2Cnull%5D'>Ströbel, Phillip. “Evaluation Methods for ATR in the Absence of a Ground Truth.” <i>Flexible Techniques for Automatic Text Recognition of Historical Documents</i>, chap. 5, University of Zurich, 2023. PhD dissertation.</a></li>
+</ul>
+<p><b>Try it yourself</b></p>
+<ul>
+  <li><a href='https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/ocrqa_pipeline_demo.ipynb'>Impresso OCR quality assessment notebook</a></li>
+  <li><a href='https://github.com/impresso/impresso-pipelines'>Impresso processing pipelines</a></li>
+</ul>
+
+## How are content item types identified? {#metadata-category-article-type}
+
+### The Item type filter distinguishes different kinds of content, such as articles, advertisements, obituaries and radio documentaries. These classifications depend on the material supplied by partner institutions and the processing applied to it.
+
+<p><b>Newspapers</b></p>
+<p>During digitisation, newspaper pages may be divided into individual content items. Layout and visual appearance can help identify different types of material.</p>
+<p>For example, an obituary may be recognisable by its distinctive border, typography and arrangement of names. Advertisements may also have characteristic layouts.</p>
+<p><img src='/assets/images/faqs/obituary1-screen.png' alt='German death notice with a dark border and the name Michel Mayrisch in large Fraktur type.'></p>
+<p>Obituary in <a href='https://impresso-project.ch/app/issue/lunion-1867-02-28-a/view?p=4&amp;articleId=i0034'><i>L’Union</i>, 28 February 1867, p. 4</a>. Accessed 22 April 2025.</p>
+<p><img src='/assets/images/faqs/obituary2-screen.png' alt='French death notice for Victor Prost with his name centred in large type inside a black border.'></p>
+<p>Obituary in <a href='https://impresso-project.ch/app/issue/luxland-1959-06-12-a/view?p=2&amp;articleId=i0140'><i>d’Letzeburger Land</i>, 12 June 1959, p. 2</a>. Accessed 22 April 2025.</p>
+<p>Partner institutions have followed different digitisation and classification practices. Some have identified advertisements, obituaries and weather reports separately, while others have provided less detailed classifications.</p>
+<p>Impresso also uses automated classification methods to identify particular types of content, such as advertisements.</p>
+
+<p><b>Radio broadcasts</b></p>
+<p>For radio material, item types describe the nature of the broadcast or segment. For example, a content item may be classified as a radio documentary. The available classifications depend on the information supplied by the archive and the processing of the recording.</p>
+
+<p><b>Which filter should I use?</b></p>
+<ul>
+  <li><b>Source medium</b> describes the medium in which the material was originally distributed, such as print.</li>
+  <li><b>Media type</b> describes the kind of media source, such as a newspaper.</li>
+  <li><b>Item type</b> describes the individual content item, such as an advertisement.</li>
+</ul>
+
+<p><b>Are classifications complete?</b></p>
+<p>Classification coverage varies across sources and periods. An item without a particular label may still belong to that category.</p>
+<p>If you are studying advertisements or obituaries, inspect a sample of the underlying material before drawing conclusions from the number of classified items.</p>
 
 ## What is named entity processing? {#what-is-nep}
 
-### Named entities correspond to elements of interest that appear in texts, usually of type Person, Location or Organisation.
+### Named entity processing automatically identifies names in texts, classifies them as people, locations or organisations, and, where possible, links them to the particular people, places or organisations they refer to.
 
-<p>They are referential units which underlie the meaning of texts. Their definition is quite vague, but as a rule of thumb, they correspond more or less to proper names. The important criteria is here the name, which acts as a ‘rigid designator’: to differentiate for instance a common definite description  such as ‘the pope’ referring to any pope, from the mention of a particular named entity such as ‘Pope Francis’.</p><p>In a first step, Named Entity Recognition and Classification (NERC) automatically detects  and categorize mentions of e.g. a person in a text. For now we make use of a rule-based system, and will also apply machine learning techniques at a later stage. A rule-based system tries to recognize patterns based on morphological and lexical clues. For example, the pattern  [uppercase token + uppercase letter + punctuation + known surname] could recognize ‘George W. Bush’. A machine learning-based system requires, for its part, a large number of annotated entities in texts (examples of persons, institutions and locations), from which it will “learn” what they look like and how to identify them. In a second step we try to link entity mentions to a knowledge base containing entities (with their unique identifiers). We use AIDA Light for the linking and Wikidata as the reference knowledge base. This allows us to link one mention of a person named ‘Winston Churchill’ to the former British prime minister across the corpus (when it works). Finally, in the near future we will be looking for relations between entities, for example  a born_in relation between a person and a location entity, colleague_of between two persons, alma_mater between a person and an organisation (in this case could be of subtype ‘Educational’).</p><p>These are baselines, and the improvement of automated recognition and linking of named entities in historical texts is one of impresso’s <a href='https://impresso-project.ch/project/objectives/'>research objectives</a>.</p><p><b>Further reading </b></p><ul><li><a href='https://impresso-project.ch/news/nlp/documentation/2018/06/12/tradingzone-ner.html'>Impresso blog post: Named entity processing in a nutshell.</a></li><li><a href='https://github.com/Impresso/named-entity-tutorial-dh2019'>Impresso. Named Entity Tutorial for Digital Humanities 2019.</a></li><li><a href='https://doi.org/10.1075/li.30.1.03nad'>Nadeau, David, and Satoshi Sekine. A survey of named entity recognition and classification. Lingvisticae Investigationes, 2007.</a></li><li><a href='https://hal.science/hal-01359440'>Nouvel, Damien, Maud Ehrmann, and Sophie Rosset. Named Entities for Computational Linguistics. Wiley, 2016.</a></li><li><a href='https://tel.archives-ouvertes.fr/tel-01639190'>Ehrmann, Maud. Les Entités Nommées, de la linguistique au TAL : Statut théorique et méthodes de désambiguïsation. Informatique et langage [cs.CL], Paris Diderot University, 2008.</a></li><li><a href='https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/research/ambiverse-nlu/aida'>AIDA System Overview – Max Planck Institute for Informatics.</a></li></ul>
+<p><b>Recognising names</b></p>
+<p>Named entity recognition (NER) identifies passages in a text that contain names. Consider this example.</p>
+<blockquote><p>Marie Curie visited the University of Zurich.</p></blockquote>
+<p>The system may identify <i>Marie Curie</i> and <i>University of Zurich</i> as named entity mentions.</p>
 
-## Why are there errors in the text and entities? {#i-have-noticed-mistakes}
+<p><b>Classifying names</b></p>
+<p>The system assigns a category to each detected mention. Here are examples of three categories.</p>
+<ul>
+  <li><b>Person</b> — Marie Curie</li>
+  <li><b>Location</b> — Zurich</li>
+  <li><b>Organisation</b> — University of Zurich</li>
+</ul>
+<p>The same name can have different meanings in different contexts. For example, <i>Washington</i> may refer to a person, a city or a state.</p>
 
-### We use advanced tools to improve Optical Character Recognition (OCR) and identify named entities like persons and locations. However, errors can still occur due to various factors, including the quality of the original source material and limitations of the technology.
+<p><b>Linking names to entities</b></p>
+<p>Named entity linking attempts to determine which particular person, place or organisation a mention refers to.</p>
+<p>For example, the names <i>Zürich</i>, <i>Zurich</i> and <i>Zurigo</i> may all refer to the same Swiss city. Linking these mentions to a common identifier can help researchers find references across languages and spelling variants.</p>
+<p>Where available, links to external knowledge bases such as Wikidata provide additional information about the identified entity.</p>
 
-Poor OCR results can affect the accuracy of subsequent processes like named entity recognition (NER), leading to inconsistencies across different newspapers or time periods, especially when dealing with lower-quality scans. While OCR and NER tools are improving, some errors are inevitable due to variations in source material.
+<p><b>Why is this useful?</b></p>
+<p>You can use <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> to refine searches and investigate relationships between people, places and organisations.</p>
+<p>Recognition and linking are automated processes. Some names may be missed, incorrectly classified or linked to the wrong entity.</p>
 
-## What is topic modeling ? {#what-is-topic-modeling}
+<p><b>Learn more</b></p>
+<ul>
+  <li><a href='https://impresso-project.ch/news/nlp/documentation/2018/06/12/tradingzone-ner.html'>Impresso blog post: Named entity processing in a nutshell.</a></li>
+  <li><a href='https://github.com/Impresso/named-entity-tutorial-dh2019'>Impresso. Named Entity Tutorial for Digital Humanities 2019.</a></li>
+</ul>
+<p><b>Methods and research</b></p>
+<ul>
+  <li><a href='https://doi.org/10.1075/li.30.1.03nad'>Nadeau, David, and Satoshi Sekine. A survey of named entity recognition and classification. Lingvisticae Investigationes, 2007.</a></li>
+  <li><a href='https://hal.science/hal-01359440'>Nouvel, Damien, Maud Ehrmann, and Sophie Rosset. Named Entities for Computational Linguistics. Wiley, 2016.</a></li>
+  <li><a href='https://tel.archives-ouvertes.fr/tel-01639190'>Ehrmann, Maud. Les Entités Nommées, de la linguistique au TAL : Statut théorique et méthodes de désambiguïsation. Informatique et langage [cs.CL], Paris Diderot University, 2008.</a></li>
+</ul>
 
-### Topic modeling is a purely data-driven technique that helps identify underlying themes within a collection of texts. It operates under the assumption that each document covers multiple themes, and those themes can be detected through patterns of word usage. In other words, topic modeling uncovers the 'word distributions' that define a particular topic within a collection.
+## What do the Person, Location and Organisation filters match? {#what-do-person-location-and-organisation-filters-match}
 
-<p>Each document in the Impresso corpus may elaborate on multiple topics, and topic modeling helps in identifying and assigning proportions of these topics to individual articles. This results in a soft clustering of the collection, meaning a single article can belong to several topics with varying degrees of relevance. As a data-driven, unsupervised technique, topic modeling provides a way to navigate the vast number of Impresso articles, offering insights into the themes represented in the newspaper corpus. Each article is described by several relevant topics.</p><p>To recommend related articles, we choose articles with the most similar topic distribution.The topics are computed monolingually for German, French and Luxembourgish over the whole Impresso period. The suggested articles may come from different time periods, linked by the shared topics. This is a means to expand your readings and make you aware of related articles that may not have appeared in the results of your initial keyword search. The topic distribution may not be the identical for the suggested similar articles than from article currently displayed, nonetheless main topics must have similar relevance.</p><p><b>Further reading</b> The following resources provide more in-depth explanations of topic modeling.</p><ul><li><a href='https://tedunderwood.com/2012/04/07/topic-modeling-made-just-simple-enough/'>Underwood, Ted. Topic Modeling Made Just Simple Enough. The Stone and the Shell (blog), April 7, 2012.</a></li><li><a href='https://doi.org/10.1037/0033-295X.114.2.211'>Griffiths, Thomas L., Mark Steyvers, and Joshua B. Tenenbaum. Topics in Semantic Representation. Psychological Review, 2007.</a></li><li><a href='https://doi.org/10.1145/2133806.2133826'>Blei, D. M. Probabilistic Topic Models. Communications of the ACM, 2012.</a></li><li><a href='https://www.c2dh.uni.lu/thinkering/nibbling-text-identifying-discourses-europe-large-collection-historical-newspapers-using'>Nibbling at Text: Identifying Discourses on Europe in Historical Newspapers Using Topic Modeling.</a></li></ul> 
+### These filters let you find content items in which Impresso has automatically identified particular people, places or organisations. A matching item may mention an entity only briefly, even when its main subject is something else.
 
-## How was topic modeling applied to this collection? {#how-topic}
+<p>In <a href='https://impresso-project.ch/app/search'>Search Text</a>, expand a filter to see the names available for your current search.</p>
+<p><img src='/assets/images/faqs/entity-filters-2x.png' alt='Person, Location and Organisation in the search sidebar, each with a plus button to expand the list.'></p>
 
-### We generated topic models for French and German language newspapers with the goal of supporting content exploration. These are the topics you see on display in the interface. If you want to do topic modeling on your specific subcollection, we advise you to export your collection and use your preferred topic modeling tool of choice.
+<p><b>Person</b></p>
+<p>Use <b>Person</b> to find references to individuals, such as Albert Einstein or Marie Curie. An article mentioning Einstein in a discussion of scientific developments may appear alongside articles devoted entirely to his life and work.</p>
 
-<p>For the global topic modeling, we used MALLET and applied the following steps to prepare the data and ease the interpretation of the topics:<ul><li>Language identification</li><li>Part-of-speech tagging to be able to select only nouns and proper nouns for the topic modeling. As nouns are more meaningful in isolation than adjectives or verbs, we do this to improve interpretability of the data-driven topics.</li><li>Lemmatization of inflected word forms into their singular base form. Note that historical spellings ('Bundesraths') in German are not lemmatized unless they are very frequent.</li></ul></p><p>Topic models have been trained on articles which contain a minimum of 10 nouns. In this context, training means the following: Given a set of documents and a predefined number of topics, in our case 100 topics per language, we compute topic-word (the topics) and topic-document (the soft clustering of documents) distributions that give our existing documents a high probability of being sampled. Topic inference: Given a precomputed topic model and a new document, we determine a topic distribution for the document that assigns its observed words a high probability of being sampled by the topic-word distribution.</p><p>Large datasets like ours cannot be easily processed with MALLET, instead we subsample the articles to be able to process them. For the sample, we randomly select about 30% of the articles for French (as we did not have that much of German articles, we did not sample for this language so far).</p><p>MALLET requires us to pre-determine the number of topics it should generate. We set this number to 100. This number is arbitrary but represents our attempt to capture the complexity of the newspaper content without overburdening users by offering too many topics to inspect.</p><p>In the interface, a topic is linked to an article if its proportion is at least 2%. This is to ensure that topics remain distinctive and can indeed serve as search facets.</p><p><b>Further reading</b><ul><li><a href='https://mimno.github.io/Mallet/index'>MALLET Homepage</a></li><li><a href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html'>About Topic Modeling on historical newspapers</a></li></ul></p>
+<p><b>Location</b></p>
+<p>Use <b>Location</b> to find references to geographical places, such as Zurich or New York.</p>
+<p>A newspaper published in Luxembourg may mention Zurich. To restrict your search by where a newspaper was published, use <b>Country of publication</b>. To select a particular newspaper, use <b>Media source</b>.</p>
 
-## Why did we apply topic modeling to Impresso? How can I interpret and read the topics? {#how-to-read-the-topics}
+<p><b>Organisation</b></p>
+<p>Use <b>Organisation</b> to find references to institutions, associations, companies and other organisations, such as the International Olympic Committee.</p>
 
-### We applied topic modeling to the Impresso interface to help users navigate the vast amounts of digitized newspaper articles. Instead of offering definitive interpretations or classifications, topic models provide a way for users to explore the composition of the corpus and refine their searches.
+<p><b>How does this differ from a keyword search?</b></p>
+<p>A keyword search looks for matching text in the transcript. An entity filter uses the information produced by automated named entity processing.</p>
+<p>For example, a keyword search for <i>Washington</i> can retrieve different uses of that name. An entity filter can help you focus on a particular interpretation where the system has successfully identified it.</p>
+<p>For a more comprehensive search, compare the results of entity filtering with keyword searches for alternative names, spellings and abbreviations.</p>
 
-<p>Integrated as facets in the search interface, topics enable users to filter results by selecting relevant themes or excluding unrelated ones, making the search and exploration process more efficient. The topics generated from the entire Impresso collection offer valuable insights into the distribution of themes across the corpus. Since this process is purely data-driven, without relying on predefined categories, it helps uncover the themes present in press articles over time, enhancing the understanding of historical content.</p><p>What makes these topics particularly informative is the specific combination of nouns associated with each theme. For example, if you search for the word “école” (school) you might see in the topic list two different topics that reveal distinct uses of the word:<ol><li>One usage is linked to an educational context, where “école” appears alongside terms like “cours · enseignement · professeur · année” (lessons - teaching - teacher - year). This can reveal discussions about classroom activities, instruction, and the role of teachers within the academic year.</li><li>The second usage reflects an administrative and infrastructural context, where “école” is associated with words such as “conseil · commune · construction · crédit · ville” (council - municipality - construction - loan - city). This can reveal discussions on the development, funding, and management of school infrastructure by local governments and communities.</li></ol></p><p><img src='/assets/images/faqs/topics-example-screen.png'></p><p>This ability to account for the polysemy (multiple meanings) of words is one of the strengths of topic modeling. It helps distinguish between different contexts in which a word might be used, allowing you to better understand how themes evolve and differ within the corpus.</p><p>For more collection-specific topic modeling, you can export your search results and collections as .csv files for further analysis done by yourself.</p>
+## Why are there errors in transcripts and named entities? {#i-have-noticed-mistakes}
 
-## What are 'word embeddings,' and how do they enhance searches? {#how-are-word-embeddings-generated}
+### Transcription and named entity processing are automated. Errors can occur when recognising text or speech, identifying names, assigning categories or linking names to particular entities. Compare the result with the original source whenever possible.
 
-### Word embeddings are a data-driven technique used to represent words as dense vectors—essentially sequences of real numbers—generated by neural networks trained on large text corpora, such as the Impresso collection. The core principle behind word embeddings is distributionalism, which posits that “you shall know a word by the company it keeps” (Firth, 1957). In other words, words that frequently appear in similar contexts will have similar meanings.
+<p><b>Errors in transcripts</b></p>
+<p>Newspaper scans may contain damaged characters, faded print, unusual typefaces or complicated layouts. These can lead to missing words, incorrect characters or text appearing in the wrong order.</p>
+<p>In radio recordings, background noise, overlapping speech and unfamiliar names can lead to transcription errors.</p>
 
-<p>In practice, word embeddings connect words based on semantic, syntactic and morphological patterns. It also deals with common OCR (Optical Character Recognition) errors. For instance:</p><ul><li><b>Semantically related words:</b> armistice, hostilités, capitulation, co-belligérance.</li><li><b>Syntactic and morphological variants:</b> gedenken, gedacht and angedenken, which are variations of the same root word.</li><li><b>OCR errors:</b> “Eidgenoffenschast” might be a misrecognition of “Eidgenossenschaft”, a common issue in historical text digitization.</li></ul><p>Using word embeddings, you can improve your search queries by discovering synonyms or semantic related words, word variants, and frequent OCR errors that might affect your search results. By incorporating these into your query, you can capture a broader range of relevant documents. For example, if you notice OCR errors—such as the word “Eidgenoffenschast” appearing frequently instead of “Eidgenossenschaft”—word embeddings can help you identify these variations. You can then modify your search to include both the correct term and its common OCR variants, ensuring a more comprehensive retrieval of relevant documents.</p><p><b>Usage example</b> Let’s say you’re researching World War I and searching for documents related to “armistice”. Word embeddings can suggest related terms like “capitulation” or “hostilités”, allowing you to expand your query to include documents discussing similar concepts, even if the exact word “armistice” is not mentioned.To do this, there are two ways, as shown in the screenshots below:</p><p><img src='/assets/images/faqs/embeddings-screen.png'>  <img src='/assets/images/faqs/embeddings2-screen.png'></p><p><b>Further reading</b> For more in-depth resources on word embeddings and their application in text analysis, you can explore the following materials:<ul><li>Firth, John Rupert. 1957. A synopsis of linguistic theory 1930-1955. In Special Volume of the Philological Society. Oxford: Oxford University Press.</li><li><a href='https://fasttext.cc/index.html'>'FastText - Word Representations' </a>.</li><li><a href='http://bookworm.benschmidt.org/posts/2015-10-25-Word-Embeddings.html'>Ben Schmidt. 'Vector Space Models for the Digital Humanities.'</a></li></ul></p>
+<p><b>Errors in named entities</b></p>
+<p>Even when the transcript is correct, the system may make several kinds of mistakes.</p>
+<ul>
+  <li>Fail to detect a name.</li>
+  <li>Identify an ordinary word as a name.</li>
+  <li>Assign a name to the wrong category.</li>
+  <li>Link a name to the wrong person, place or organisation.</li>
+</ul>
+<p>For example, an OCR error in a surname may prevent the system from recognising a person. Alternatively, a correctly transcribed place name may be linked to another location with the same name.</p>
+
+<p><b>What can I do?</b></p>
+<ul>
+  <li>Compare the transcript with the original scan or recording where available.</li>
+  <li>Check the context in which a name appears.</li>
+  <li>Try alternative spellings and compare entity filters with keyword searches.</li>
+  <li>Inspect several examples before drawing conclusions from automatically generated statistics.</li>
+</ul>
+<p>To report a problem, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
+
+## What is topic modelling? {#what-is-topic-modeling}
+
+### Topic modelling is a statistical method that identifies groups of words that frequently occur together in a collection of texts. These groups, called topics, can help reveal recurring themes, subjects and types of content.
+
+<p>For example, a topic containing the words <i>school</i>, <i>teacher</i>, <i>pupil</i>, <i>examination</i> and <i>university</i> may reflect discussions about education.</p>
+<p>A topic containing <i>price</i>, <i>market</i>, <i>wheat</i>, <i>flour</i> and <i>trade</i> may reflect agricultural markets or commodity prices.</p>
+<p>Researchers do not need to define all these categories in advance. The model learns patterns of word use from the texts. The topics it identifies depend on which texts and words the researchers include and how many topics they ask the model to find.</p>
+
+<p><b>Can a document have several topics?</b></p>
+<p>Yes. An article about the construction of a new school might combine topics associated with education, municipal politics and public expenditure.</p>
+<p>The model estimates the proportion of each topic in a document. These estimates are useful for comparing trends across many documents. Interpret them with caution for individual articles.</p>
+
+<p><b>Does every topic represent a historical theme?</b></p>
+<p>Some topics reflect recurring subjects, while others capture particular writing styles, newspaper sections, advertisements or recurring text recognition errors.</p>
+<p>To interpret a topic, examine both its characteristic words and the documents associated with it.</p>
+
+<p><b>Learn more</b></p>
+<ul>
+  <li><a href='https://tedunderwood.com/2012/04/07/topic-modeling-made-just-simple-enough/'>Underwood, Ted. Topic Modeling Made Just Simple Enough. The Stone and the Shell (blog), April 7, 2012.</a></li>
+</ul>
+<p><b>Methods and research</b></p>
+<ul>
+  <li><a href='https://doi.org/10.1037/0033-295X.114.2.211'>Griffiths, Thomas L., Mark Steyvers, and Joshua B. Tenenbaum. Topics in Semantic Representation. Psychological Review, 2007.</a></li>
+  <li><a href='https://doi.org/10.1145/2133806.2133826'>Blei, D. M. Probabilistic Topic Models. Communications of the ACM, 2012.</a></li>
+  <li><a href='https://www.c2dh.uni.lu/thinkering/nibbling-text-identifying-discourses-europe-large-collection-historical-newspapers-using'>Nibbling at Text: Identifying Discourses on Europe in Historical Newspapers Using Topic Modeling.</a></li>
+</ul>
+
+## How was topic modelling applied to the Impresso corpus? {#how-topic}
+
+### Impresso uses separate topic models for English, French, German and Luxembourgish. Each model contains 100 topics learned from historical newspaper texts. Impresso applies these models to individual content items to support exploration and filtering.
+
+<p><b>How were the models trained?</b></p>
+<p>Impresso uses Latent Dirichlet Allocation (LDA), a statistical topic modelling method implemented in the <a href='https://mimno.github.io/Mallet/index'>MALLET</a> software package. The following steps describe the version 3.0 models in the <a href='https://impresso-project.ch/app/topics'>Topics explorer</a>.</p>
+<ol>
+  <li><b>Language identification.</b> The language of a text determines which language-specific processing to apply.</li>
+  <li><b>Linguistic analysis.</b> Words are analysed to identify their grammatical category and base form.</li>
+  <li><b>Vocabulary preparation.</b> Nouns and proper nouns are selected, and word forms are normalised to make recurring patterns easier to identify.</li>
+  <li><b>Sampling.</b> Impresso samples articles separately for each newspaper and decade. Limiting the number of articles from each group reduces the influence of large newspapers and periods with particularly extensive coverage.</li>
+  <li><b>Model training.</b> MALLET estimates which words tend to occur together and how strongly they are associated with each topic.</li>
+  <li><b>Topic labelling.</b> A generative AI model suggests a label for each topic based on its characteristic words.</li>
+  <li><b>Topic inference.</b> Impresso uses the trained models to estimate the mix of topics in individual texts, including articles outside the training sample.</li>
+</ol>
+
+<p><b>Why are there 100 topics per language?</b></p>
+<p>The number of topics is a modelling choice. A smaller number tends to produce broader topics, while a larger number can reveal more specific distinctions. Impresso uses 100 topics per language to provide a manageable set of topics for exploration.</p>
+
+<p><b>Can I compare topics across languages?</b></p>
+<p>Each language has its own model. Topics in different languages may describe similar subjects, but they are learned independently.</p>
+<p>For example, a French topic about education does not necessarily have an exact German or English equivalent. Compare their characteristic words and associated documents before treating them as corresponding topics.</p>
+
+<p><b>Can I generate topics for my own collection?</b></p>
+<p>Applying a search filter or selecting a personal collection changes the material you are exploring. It does not train a new topic model.</p>
+<p>To identify topics specific to your research collection, you can train a separate model using text that you are permitted to export and analyse.</p>
+
+<p><b>Methods and research</b></p>
+<p>For an overview of how Impresso selects articles, trains the models and generates topic labels, see <a href='https://github.com/impresso/impresso-mallet-topic-modeling/blob/main/documentation/topic-modeling-overview.md'>Topic Modeling Historical Newspapers in Impresso</a>.</p>
+<p>For historical background, see Impresso’s <a href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html'>2018 introduction to topic modelling on historical newspapers</a>.</p>
+
+## How are topic labels generated, and how reliable are they? {#how-are-topic-labels-generated}
+
+### Impresso uses generative AI to suggest a label for each topic based on its characteristic words. A label can help you find relevant material, but it may be misleading. Check the words and read several associated documents before drawing conclusions.
+
+<p><b>How does the AI choose a label?</b></p>
+<p>Once the statistical model has identified the topics, Impresso gives a language model from OpenAI the highest-weighted words for each topic, along with the language and the name of the topic model. The language model suggests a short English label and a longer description. It does not read the original articles.</p>
+<p>For example, the French words <i>ecole</i>, <i>professeur</i>, <i>eleve</i>, <i>examen</i> and <i>universite</i> suggest the label <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a>.</p>
+
+<p><b>How can I check a label?</b></p>
+<p>Open the topic and select <b>Metadata</b>. Under <b>Topic details</b>, you can see how the AI has interpreted the topic.</p>
+<p><img src='/assets/images/faqs/topic-details-2x.png' alt='Topic details for Education and schools. The category is family everyday life, confidence is high and the label source is OpenAI.'></p>
+<ul>
+  <li><b>Category</b> gives a broad classification, such as political news, advertisements or OCR noise.</li>
+  <li><b>Confidence</b> indicates how confident the AI is in its interpretation of the words (high, medium or low).</li>
+  <li><b>Label source</b> identifies the provider of the AI model that generated the label.</li>
+</ul>
+<p>Under <b>Terms</b>, compare the <b>Representative terms</b> selected by the AI with the full list shown under <b>Words and relevance</b>.</p>
+
+<p><b>Can a label be misleading even when confidence is high?</b></p>
+<p>Yes. Confidence refers to the AI’s interpretation of the word list. It tells you neither how strongly a particular article is associated with the topic nor whether the label is historically accurate.</p>
+<p>For example, the French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp09_fr/metadata'>OCR measurement fragments</a> has high confidence. Its label draws attention to possible text recognition errors such as the fragments <i>ment</i> and <i>tion</i>. Yet several of its highest-weighted words, including <i>gramme</i> and <i>degre</i>, refer to units of measurement.</p>
+<p>Select <b>Content items</b> and read several examples to see how the words are used in context.</p>
+
+## How can I interpret and use topics? {#how-to-read-the-topics}
+
+### A topic is a group of words that frequently occur together. Look at its characteristic words and examine several associated content items to understand what it represents. Use the Topic filter to explore or refine your search results.
+
+<p><b>How to explore a topic</b></p>
+<ol>
+  <li>Open <a href='https://impresso-project.ch/app/topics'>Topics</a> or expand the <b>Topic</b> filter in Search Text.</li>
+  <li>Examine the topic label and its characteristic words.</li>
+  <li>In Topics, open the topic and select <b>Metadata</b> to inspect its terms and weights.</li>
+  <li>Select <b>Content items</b> and read several examples to check whether the topic corresponds to your research interests.</li>
+</ol>
+
+<p><b>Example — Education and schools</b></p>
+<p>The French topic <a href='https://impresso-project.ch/app/topics/tm-fr-all-v3.0_tp87_fr/metadata'>Education and schools</a> has the following representative terms.</p>
+<p><i>ecole · professeur · eleve · examen · universite</i></p>
+<p>These words suggest a connection with schools, teachers, pupils, examinations and universities.</p>
+<p><img src='/assets/images/faqs/topic-education-2x.png' alt='Metadata for the French topic Education and schools. The word ecole has a weight of 6.71% and cours has a weight of 3.27%.'></p>
+
+<p><b>How do Representative terms and Words and relevance differ?</b></p>
+<p>Under <b>Representative terms</b>, you can see the words the AI selected to illustrate the label. Under <b>Words and relevance</b>, you can see how the statistical model ranks words by their probability within the topic.</p>
+<p>For example, <i>cours</i> has the second highest weight (3.27%) in <i>Education and schools</i>, although the AI did not select it as a representative term.</p>
+<p>Some words appear without accents or in their base form because of the linguistic preprocessing used for topic modelling.</p>
+
+<p><b>How can topics improve my search?</b></p>
+<p>Suppose you are researching the history of education. A keyword search for <i>école</i> retrieves texts containing that word. The education topic can help you discover related material that uses other vocabulary.</p>
+<p>You can also combine a topic with a keyword, date range or media source to investigate a more specific question.</p>
+
+<p><b>Learn more</b></p>
+<ul>
+  <li>See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#how-are-topic-labels-generated'>How are topic labels generated, and how reliable are they?</a> for guidance on interpreting labels and confidence ratings.</li>
+  <li>Use the <a href='https://huggingface.co/spaces/simon-clmtd/topics-exploration-v3'>Impresso Topic Explorer</a> on Hugging Face to compare the relative frequency of topics across decades within a language.</li>
+</ul>
+
+## What are word embeddings and how can they improve my search? {#how-are-word-embeddings-generated}
+
+### Word embeddings help you discover words that occur in similar contexts. Use Add similar words to find related terms, spelling variants and possible recognition errors that you may want to include in your keyword search.
+
+<p><b>How do word embeddings work?</b></p>
+<p>A word embedding represents a word as a sequence of numbers, called a vector. These representations are learned from large collections of texts.</p>
+<p>Words that frequently occur in similar contexts tend to have similar representations. Impresso uses this information to suggest other words that may be relevant to your search.</p>
+
+<p><b>What kinds of suggestions can I expect?</b></p>
+<ul>
+  <li><b>Related concepts.</b> A French search for <i>armistice</i> may suggest <i>hostilités</i> or <i>capitulation</i>.</li>
+  <li><b>Word forms and spelling variants.</b> Historical and modern forms of a word may occur in similar contexts.</li>
+  <li><b>Recognition errors.</b> Frequently misrecognised words can acquire similar representations to their correctly recognised counterparts. For example, the German word <i>Eidgenossenschaft</i> may appear as <i>Eidgenoffenschast</i> because of difficulties recognising the typeface.</li>
+</ul>
+
+<p><b>How can I use similar words in my search?</b></p>
+<p>To broaden an existing keyword filter, add alternatives to it with OR.</p>
+<ol>
+  <li>Enter a keyword such as <i>armistice</i> in <b>Search Text</b> and press Enter.</li>
+  <li>Open the keyword filter and select <b>‘OR’ similar …</b>.</li>
+  <li>Check the word and language, then select <b>Search</b>.</li>
+  <li>Select the alternatives relevant to your research and click <b>Apply changes</b>.</li>
+</ol>
+<p><img src='/assets/images/faqs/similar-or-2x.png' alt='The armistice keyword filter offers ‘OR’ similar to add alternatives to the existing filter.'></p>
+<p>For example, adding <i>hostilités</i> and <i>capitulation</i> this way retrieves items containing any of the three words.</p>
+
+<p>To create a separate filter, select <b>Add similar words</b>. Enter a word, choose a language and click <b>Search</b>. Select the suggestions you want and click <b>Add to search</b>.</p>
+<p><img src='/assets/images/faqs/similar-words-2x.png' alt='French suggestions for armistice with hostilités and capitulation selected and grouped with OR.'></p>
+<p>The suggestions are grouped with OR in a new filter. If you keep the original <i>armistice</i> filter, the search now requires <i>armistice</i> AND (<i>hostilités</i> OR <i>capitulation</i>).</p>
+
+<p><b>Are similar words always synonyms?</b></p>
+<p>No. Words can occur in similar contexts while having different or even opposite meanings. For example, <i>war</i> and <i>peace</i> often appear in discussions of the same historical events. Inspect the suggestions before adding them to your search.</p>
+
+<p><b>How does this differ from Semantic search?</b></p>
+<p>Word suggestions help you construct a keyword query. You decide which additional words to include.</p>
+<p>Semantic search compares the meaning of your query with the content of passages in the corpus and can retrieve relevant material even when the same words are absent.</p>
+
+<p><b>Learn more</b></p>
+<ul>
+  <li>Ben Schmidt. <a href='https://benschmidt.org/post/2015-10-25-Word-Embeddings/'>Word Embeddings for the Digital Humanities</a> (2015).</li>
+  <li><a href='https://fasttext.cc/index.html'>fastText — Word representations</a></li>
+</ul>
+<p><b>Methods and research</b></p>
+<p>Firth, John Rupert (1957). “A Synopsis of Linguistic Theory 1930–1955.” In <i>Studies in Linguistic Analysis</i>. Oxford, Philological Society.</p>
 
 ## What is text reuse and what can I do with it? {#text-reuse}
 
@@ -126,11 +439,44 @@ Poor OCR results can affect the accuracy of subsequent processes like named enti
   <li><a href='https://github.com/dasmiq/passim'>Passim on GitHub</a>.</li>
 </ul>
 
-## How did you detect press agencies? {#how-detect-press-agencies}
+## How does Impresso identify news agencies and radio stations? {#how-detect-press-agencies}
 
-### We offer a multilingual named entity recognition (NER) model (see also the FAQ entry “What is named entity processing?”) fine-tuned to identify news agency mentions in historical newspaper articles. The model was trained on training data from Switzerland and Luxembourg (1840-2000) and is therefore optimised to detect press agencies commonly mentioned in them but not necessarily other agencies. The model was trained on manually annotated data and is especially effective for detecting explicit agency attributions that appear in structured formats commonly found in historical newspapers.
+### Impresso uses a specialised language model to identify mentions of news agencies and radio stations in historical newspaper texts. These mentions can help you investigate how information circulated between newspapers, news agencies and broadcasters.
 
-<p>Agency mentions are typically found at the start or end of articles—e.g., <i>“ATS-REUTERS, Genève, mardi —”</i> or <i>“BERLIN, 10 mars (DPA) –”</i> —or within parenthetical or attributed clauses like <i>“La dépêche vient de (Reuter)”</i> or <i>“Selon l’A.F.P., le conflit s’aggrave…”</i>. In some cases, a stylistic break following the dateline also signals the presence of a news agency, as in <i>“LONDRES, 2. — Agence — Les Anglais…”</i>. The model performs best with these patterns, as they were most prevalent in the training data.</p><p>Mentions embedded in narrative prose or without typographic cues, such as <i>“Reuters reports from Calcutta that the earthquake threatened part of eastern India...”</i>, are harder to detect reliably. In such cases, the absence of formatting or clear attribution markers reduces accuracy.</p><p>To ensure better detection, we recommend using texts where agency names appear clearly and in structurally typical locations, particularly at the beginning of articles. Acronyms such as AFP, SDA, or DPA are especially helpful, while narrative or literary texts tend to be more ambiguous. For annotation guidelines and examples, see Marxen (2023).</p><p>The model builds on <i>`dbmdz/bert-base-historic-multilingual-cased`</i> and was fine-tuned for token classification using Hugging Face’s pipeline interface. It uses BIO tagging to classify tokens as agency-related (e.g., B-Reuters) or not, and can recognize both standard and historical variants of agency names, including forms like <i>“dépêche Belga”</i>, <i>“A.F.P.”</i>, generic terms such as <i>“ag”</i>, and personal bylines labeled as <i>“articleauthor”</i></p><p>A demo app is available via <a href='https://huggingface.co/spaces'>Hugging Face Spaces</a>, and a companion <a href='https://impresso-project.ch/datalab/notebooks/newsagency-processing-with-impresso-hf/'>Impresso Datalab notebook</a> allows you to load the model, apply it to your own data, and inspect the outputs in more detail.</p><p><b>Further reading</b></p><ul><li><a href='https://infoscience.epfl.ch/handle/20.500.14299/200669'>Marxen, Lea. Where Did the News Come From? Detection of News Agency Releases in Historical Newspapers (2023).Master Dissertation.</a></li></ul>
+<p><b>What does the model recognise?</b></p>
+<p>The model identifies explicit references to specific organisations, including historical names and abbreviations.</p>
+<ul>
+  <li><b>News agencies</b> — Reuters, Havas, AFP and DPA.</li>
+  <li><b>Radio stations and broadcasters</b> — the BBC, Radio Londres and Radio Moscou.</li>
+</ul>
+<p>A newspaper may credit an agency in a dateline, discuss its activities or list a station’s programmes. A reference to a station in a newspaper does not imply that the broadcast itself is available in Impresso.</p>
+
+<p><b>How does the detection work?</b></p>
+<p>Impresso uses a multilingual named entity recognition model trained on manually annotated historical newspaper texts. It learns to recognise names from their spelling and surrounding context and to associate different forms of a name with the same organisation.</p>
+
+<p><b>What is the difference between mentions and distinct organisations?</b></p>
+<p>Each occurrence of a recognised name counts as a mention. In the newspaper extract used in the Impresso Datalab notebook, <i>Havas</i> appears three times and <i>Reuter</i> twice. That gives <b>five mentions</b> of <b>two distinct organisations</b>, Havas and Reuters.</p>
+<p>In the notebook, <code>entities</code> lists every detected mention. The <code>summary</code> list groups mentions by their standardised label and lists each organisation once.</p>
+
+<p><b>How should I interpret these mentions?</b></p>
+<p>Read the surrounding passage to see whether the newspaper credits an organisation as its source or discusses the organisation itself. A mention alone does not establish who wrote or distributed the article.</p>
+<p>Newspapers may also reproduce agency reports or broadcast material without acknowledging the source. To investigate how news circulated, compare mentions with repeated passages using Impresso’s <a href='https://impresso-project.ch/app/text-reuse'>Text Reuse</a> tools.</p>
+
+<p><b>Try it yourself</b></p>
+<p>The <a href='https://github.com/impresso/impresso-datalab-notebooks/blob/main/annotate/mediaagencies_pipeline_demo.ipynb'>Impresso Datalab notebook on news agency and radio station recognition</a> shows how to apply the model to your own texts using the <a href='https://github.com/impresso/impresso-pipelines/blob/main/README_mediaagencies.md'><code>impresso-pipelines</code> Python package</a>. You can also <a href='https://colab.research.google.com/github/impresso/impresso-datalab-notebooks/blob/main/annotate/mediaagencies_pipeline_demo.ipynb'>run the notebook in Google Colab</a>.</p>
+<p>The examples show you how to do the following.</p>
+<ul>
+  <li>Locate mentions in a text and compare them with the list of distinct organisations.</li>
+  <li>Inspect confidence scores and Wikidata identifiers.</li>
+  <li>Use publication dates to filter out historically implausible identifications.</li>
+  <li>Process multiple documents together.</li>
+</ul>
+
+<p><b>Methods and research</b></p>
+<ul>
+  <li>Impresso’s <a href='https://huggingface.co/impresso-project/mmbert-impresso-mediaagencies-ner'>news agency and radio station recognition model</a> and <a href='https://huggingface.co/datasets/impresso-project/impresso-mediaagencies-ner-dataset'>annotated dataset</a>.</li>
+  <li>Marxen, Lea (2023). <a href='https://infoscience.epfl.ch/handle/20.500.14299/200669'>Where Did the News Come From? Detection of News Agency Releases in Historical Newspapers.</a> Master’s dissertation.</li>
+</ul>
 
 ## What is an error ID? {#error-id}
 
