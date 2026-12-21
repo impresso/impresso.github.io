@@ -110,6 +110,11 @@
       "alternate": {
         "href": "https://www.zotero.org/groups/1486708/items/MHKNZKRM",
         "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/2IMMQFLL",
+        "type": "application/json",
+        "attachmentType": "text/html"
       }
     },
     "meta": {
@@ -176,7 +181,7 @@
   },
   {
     "key": "VV4UYKUG",
-    "version": 12475,
+    "version": 13534,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -465,7 +470,7 @@
   },
   {
     "key": "B9FDTKJD",
-    "version": 12471,
+    "version": 13530,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -561,7 +566,7 @@
   },
   {
     "key": "BXKL55DV",
-    "version": 12470,
+    "version": 13529,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -653,7 +658,7 @@
   },
   {
     "key": "5IRH5LMY",
-    "version": 12476,
+    "version": 13535,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -746,7 +751,7 @@
   },
   {
     "key": "HF4NW6RF",
-    "version": 12469,
+    "version": 13528,
     "library": {
       "type": "group",
       "id": 1486708,

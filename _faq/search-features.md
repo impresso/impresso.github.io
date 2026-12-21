@@ -4,11 +4,11 @@ lang: en
 order: 4
 ---
 
-Learn how to search historical newspapers and radio transcripts, combine keywords and filters, find images and compare word frequencies over time. This section also explains the different search modes and how to troubleshoot unexpected results.
+Learn how to search historical newspapers and radio transcripts, combine keywords and filters, find images and compare word frequencies over time. This section also explains the different search modes and how to troubleshoot unexpected results. This section also explains the different searcodes and how to troubleshoot unexpected results.
 
 ## How do I make AND, OR and NOT queries? {#how-to-make-and-and-or-queries}
 
-### Use AND to find items containing all your keywords, OR to find items containing at least one of them, and NOT to exclude items containing a particular keyword. You can combine these conditions using the keyword filters.
+### When searching within the Impresso platform, you can refine or expand your search results by using AND, OR and NOT queries to control how multiple keywords interact within your search.
 
 <p>Suppose you are researching influenza and vaccination in French-language newspapers. Select <b>Keywords</b> in <a href='https://impresso-project.ch/app/search'>Search</a> and try the following examples.</p>
 
@@ -135,6 +135,16 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p>Keep this in mind when comparing result counts across different search tools. The same set of visible filters may produce different results because only the supported filters are applied.</p>
 
 ## How do I restrict a search to a date range? {#how-do-i-restrict-a-search-to-a-date-range}
+
+### Use the Publication date filter to limit your search to a day, a month, a year or a longer period. The timeline shows how your results are distributed over time.
+
+<p>Click <b>Add new date filter</b> below the timeline. Select <b>Published between</b> and enter the start and end dates or choose them from the calendars. Click <b>Apply</b>.</p>
+<p>For example, to study newspaper coverage of the opening months of the First World War, enter <b>1914-07-28</b> as the start date and <b>1914-12-31</b> as the end date.</p>
+<p><img src='/assets/images/faqs/publication-date-2x.png' alt='Publication date timeline with Published between set to 28 July and 31 December 1914 and the Apply button below.'></p>
+<p>You can change the dates later or click <b>Reset</b> in the Publication date filter to remove the date restriction.</p>
+<p>Switching between <a href='https://impresso-project.ch/app/faq#relative-vs-absolute-year-graph'>SUM and %</a> or between the <a href='https://impresso-project.ch/app/faq#linear-vs-power-scale-year-graph'>LINEAR and POWER scales</a> changes how the timeline displays your results. It leaves your date range unchanged.</p>
+
+## Why are search filters limited on ngram trends? {#how-search-ngrams-work-with-search-filters}
 
 ### Use the Publication date filter to limit your search to a day, a month, a year or a longer period. The timeline shows how your results are distributed over time.
 

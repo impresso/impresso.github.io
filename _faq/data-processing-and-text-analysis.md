@@ -28,7 +28,7 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
 
 <p><b>ASR — Automatic Speech Recognition</b></p>
 <p>ASR converts spoken language into written text. The data providers use ASR to transcribe radio broadcasts and supply Impresso with both the recordings and the transcripts. Transcription methods and quality may vary between providers and collections.</p>
-<p>Impresso makes these transcripts searchable. Depending on your access permissions, you can <a href='https://impresso-project.ch/faq/search-features/#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>follow the transcript while listening to the recording</a>.</p>
+<p>Impresso makes these transcripts searchable. Depending on your access permissions, you can <a href='https://impresso-project.ch/faq#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>follow the transcript while listening to the recording</a>.</p>
 <p>Background noise, overlapping speakers, regional accents and historical recording quality can affect transcription accuracy.</p>
 <p>Whenever the exact wording matters, compare the transcript with the original scan or recording where available.</p>
 

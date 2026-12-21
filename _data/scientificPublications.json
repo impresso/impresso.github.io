@@ -1,7 +1,1777 @@
 [
   {
+    "key": "X6G52CBL",
+    "version": 18488,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/X6G52CBL",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/X6G52CBL",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/RC7JHCQB",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 661605
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 12134461,
+        "username": "ferdaff",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/ferdaff",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Affan",
+      "parsedDate": "2026-11-17",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/X6G52CBL",
+      "type": "paper-conference",
+      "abstract": "This paper, presented at DH2026, introduces a hierarchical framework and a large language model (LLM) workflow for detecting colonial propaganda in historical newspapers, using the 1904 Perdicaris Affair in Morocco as a case study. Drawing on propaganda theory, postcolonial studies, and computational approaches to historical press analysis, the framework distinguishes three analytical levels: ideological frames (Legitimization, Demonization, and Naturalization), rhetorical mechanisms, and historical tropes. A four-stage workflow using GPT-4o is applied to 360 French- and German-language newspaper items from France, Switzerland, and Luxembourg, retrieved through the Impresso Web App. The workflow combines relevance classification, propaganda detection, intensity assessment, rhetorical analysis, and the extraction of textual evidence.",
+      "citation-key": "Affan2026",
+      "DOI": "10.5281/zenodo.24309470",
+      "event-title": "ADHO Digital Humanities Conference 2026 (DH2026)",
+      "note": "Conference Name: ADHO Digital Humanities Conference 2026 (DH2026)",
+      "publisher": "Zenodo",
+      "publisher-place": "Daejeon",
+      "shortTitle": "A hierarchical LLM workflow for detecting colonial propaganda in historical newspapers",
+      "source": "Zenodo",
+      "title": "A hierarchical LLM workflow for detecting colonial propaganda in historical newspapers: the case of the Perdicaris Affair (1904)",
+      "title-short": "A hierarchical LLM workflow for detecting colonial propaganda in historical newspapers",
+      "URL": "https://zenodo.org/records/24309470",
+      "author": [
+        {
+          "family": "Affan",
+          "given": "Ferdaous"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            18
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "RXFM22HY",
+    "version": 18489,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/RXFM22HY",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/RXFM22HY",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 12134461,
+        "username": "ferdaff",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/ferdaff",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Affan",
+      "parsedDate": "2027",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/RXFM22HY",
+      "type": "paper-conference",
+      "citation-key": "Affan2027",
+      "DOI": "https://doi.org/10.63744/tLZGdi4wNdXR",
+      "event-place": "Manchester, UK",
+      "event-title": "Computational Humanities Research 2027",
+      "page": "1683-1697",
+      "publisher": "Anthology of Computers and the Humanities",
+      "title": "Can Silence be Annotated? Auditing an Absence-Based Category in LLM Annotation of Le Gaulois (1905–1906)",
+      "volume": "7",
+      "author": [
+        {
+          "family": "Affan",
+          "given": "Ferdaous"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2027
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "AUYPICBR",
+    "version": 17419,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/AUYPICBR",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/AUYPICBR",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/4XB9TU93",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1599231
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 5874663,
+        "username": "caiocastromello",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/caiocastromello",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Finn et al.",
+      "parsedDate": "2026-06-25",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/AUYPICBR",
+      "type": "paper-conference",
+      "citation-key": "finn_shaping_2026",
+      "container-title": "Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency",
+      "DOI": "10.1145/3805689.3812238",
+      "event-title": "FAccT '26: The 2026 ACM Conference on Fairness, Accountability, and Transparency",
+      "ISBN": "979-8-4007-2596-8",
+      "language": "en",
+      "page": "8300-8321",
+      "publisher": "ACM",
+      "publisher-place": "Montreal QC Canada",
+      "shortTitle": "Shaping History, Responsibly",
+      "source": "DOI.org (Crossref)",
+      "title": "Shaping History, Responsibly: Seven Principles to Guide the Design of Archival AI Assistants for Cultural Heritage Collections",
+      "title-short": "Shaping History, Responsibly",
+      "URL": "https://dl.acm.org/doi/10.1145/3805689.3812238",
+      "author": [
+        {
+          "family": "Finn",
+          "given": "Finola"
+        },
+        {
+          "family": "Khosrowi",
+          "given": "Donal"
+        },
+        {
+          "family": "Mello",
+          "given": "Caio"
+        },
+        {
+          "family": "Düring",
+          "given": "Marten"
+        },
+        {
+          "family": "Guido",
+          "given": "Daniele"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            28
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            25
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "B462DGMN",
+    "version": 17468,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/B462DGMN",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/B462DGMN",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/BJCRRPZP",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 607773
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Ehrmann et al.",
+      "parsedDate": "2027",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/B462DGMN",
+      "type": "paper-conference",
+      "abstract": "We present the results of HIPE-OCRepair-2026, an ICDAR competition on LLM-assisted OCR post-correction of historical documents. OCR post-correction remains a long-standing challenge in digital heritage: large-scale collections of digitized documents are affected by legacy OCR errors, while re-digitization at scale remains impractical. Large language models (LLMs) offer a major opportunity to revisit this challenge, yet their effectiveness across languages, document types, and noise conditions—and their tendency to hallucinate—remains insufficiently understood.",
+      "citation-key": "Ehrmann2027",
+      "collection-title": "Lecture Notes in Computer Science",
+      "container-title": "Document Analysis and Recognition – ICDAR 2026",
+      "DOI": "10.1007/978-3-032-36042-7_24",
+      "event-title": "ICDAR",
+      "ISBN": "978-3-032-36042-7",
+      "language": "en",
+      "note": "Preprint: http://arxiv.org/abs/2607.08143",
+      "page": "405-422",
+      "publisher": "Springer Nature Switzerland",
+      "publisher-place": "Cham",
+      "source": "Springer Link",
+      "title": "ICDAR 2026 HIPE-OCRepair Competition on LLM-Assisted OCR Post-correction for Historical Documents",
+      "author": [
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Boros",
+          "given": "Emanuela"
+        },
+        {
+          "family": "Opitz",
+          "given": "Juri"
+        },
+        {
+          "family": "Michail",
+          "given": "Andrianos"
+        },
+        {
+          "family": "Wagner",
+          "given": "Florian"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Fink",
+          "given": "Gernot A."
+        },
+        {
+          "family": "Fornés",
+          "given": "Alicia"
+        },
+        {
+          "family": "Kise",
+          "given": "Koichi"
+        },
+        {
+          "family": "Lopresti",
+          "given": "Daniel"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2027
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "R2ITHJTY",
+    "version": 17440,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/R2ITHJTY",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/R2ITHJTY",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Cao",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/R2ITHJTY",
+      "type": "paper-conference",
+      "citation-key": "cao_broadcasting_2026",
+      "container-title": "Radio and Newspapers: What Intersections for Media History?",
+      "page": "20-21",
+      "publisher-place": "Lausanne",
+      "title": "Broadcasting Modernity: Radio, Print and the Making of a Colonial Soundscape in French Cochinchina",
+      "author": [
+        {
+          "family": "Cao",
+          "given": "Vy"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Ruppen Coutaz",
+          "given": "Raphaëlle"
+        },
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        },
+        {
+          "family": "Michelet",
+          "given": "Arthur"
+        },
+        {
+          "family": "Düring",
+          "given": "Marten"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "N27K2JD8",
+    "version": 17441,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/N27K2JD8",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/N27K2JD8",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Michelet",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/N27K2JD8",
+      "type": "paper-conference",
+      "citation-key": "michelet_structures_2026",
+      "container-title": "Radio and Newspapers: What Intersections for Media History?",
+      "page": "24-25",
+      "publisher-place": "Lausanne",
+      "title": "The Structures of Banking News on the Radio and in Newspapers in French-Speaking Switzerland",
+      "author": [
+        {
+          "family": "Michelet",
+          "given": "Arthur"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Ruppen Coutaz",
+          "given": "Raphaëlle"
+        },
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        },
+        {
+          "family": "Michelet",
+          "given": "Arthur"
+        },
+        {
+          "family": "Düring",
+          "given": "Marten"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "A3U92RYD",
+    "version": 17442,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/A3U92RYD",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/A3U92RYD",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/A78GPH7V",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1683547
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Ruppen Coutaz et al.",
+      "parsedDate": "2026",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/A3U92RYD",
+      "type": "book",
+      "abstract": "Building on our ongoing reflections on a historical “transmedia” approach, this international conference—organized by the Impresso project and the History Department of the University of Lausanne—aims to move beyond the traditional understanding of press-radio relations. As the two main information media in the 20th century, their relationship has often been reduced in literature to one of simple institutional competition. This conference seeks to investigate the complexity of their relations. It aims to throw light on mutual influences over content and format, staff and practices circulation between the two media, as well as cross-representations and cross-uses. A central objective is to explore the novel research perspectives offered by the development of digital tools in the context of the digitization of press and radio archives.",
+      "citation-key": "ruppencoutaz_radio_2026",
+      "DOI": "10.5281/zenodo.20813962",
+      "publisher-place": "Lausanne",
+      "shortTitle": "Radio and Newspapers",
+      "source": "Zenodo",
+      "title": "Radio and Newspapers: What Intersections for Media History?",
+      "title-short": "Radio and Newspapers",
+      "URL": "https://zenodo.org/records/20813962",
+      "editor": [
+        {
+          "family": "Ruppen Coutaz",
+          "given": "Raphaëlle"
+        },
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        },
+        {
+          "family": "Michelet",
+          "given": "Arthur"
+        },
+        {
+          "family": "Düring",
+          "given": "Marten"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            24
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "4E9PRJF6",
+    "version": 17445,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/4E9PRJF6",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/4E9PRJF6",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/Z3CHLTNS",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 1479420
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Grandjean",
+      "parsedDate": "2026-01-02",
+      "numChildren": 2
+    },
+    "csljson": {
+      "id": "4709830/4E9PRJF6",
+      "type": "chapter",
+      "abstract": "How is the profession of historian evolving in a digital world? Echoing the title of Marc Bloch's important 1940s work The Historian's Craft, this chapter is a reflection on digital history as a concrete practice of individuals adopting new methods while retaining the fundamental specificities of the historical sciences. It shows that the use of computers is not new in this discipline, but that this does not always imply that their use is universal beyond office tasks. Today, digital methods are above all new features in the toolbox of historians, who remain the artisans of situated empirical experimentation. Using these programs or languages and being able to translate their results into the historical research context is a highly personal form of craftsmanship which lies at the crossroads between mastery of the tools and information criticism, interpretation and synthesis.\n\nThis questioning of the \"digital historian's craft\" is articulated in this essay with the commentary of another classic reference, some twenty years after Bloch in a time that saw the first computers being made available for historical studies: the famous \"the historian of tomorrow would be a programmer or he would cease to exist\" , with which Emmanuel Le Roy Ladurie concludes his short, almost euphoric column in Le Nouvel Observateur on May 8 1968. As we shall see, the hopes and limits of digital tools are already very precisely perceptible in a text that is more than half a century old, challenging the narrative of the digital age and the apparent novelty of the questions that occupy us today. This will lead me to consider the question of the toolbox of this new historical data craftsman that Le Roy Ladurie predicts. And we'll see that the definition(s) of what we call \"digital history\" can be derived from the uses to which this toolbox is put in different contexts. However, most of these tools were not designed for the historical sciences, which means that a complex translation process is required to make the computer outputs intelligible in the language of historical narration. This is what I will illustrate in my case study, which shows an example of the application of graph theory concepts to historical archives modeled as a network.",
+      "citation-key": "grandjean_digital_2026",
+      "container-title": "Handbook of Digital and Computational Research Methods",
+      "DOI": "10.4337/9781802208993.00009",
+      "ISBN": "978-1-80220-899-3",
+      "language": "eng",
+      "license": "All rights reserved",
+      "note": "Section: Handbook of Digital and Computational Research Methods",
+      "page": "32-47",
+      "publisher": "Edward Elgar Publishing",
+      "source": "www.elgaronline.com",
+      "title": "The digital historian's craft",
+      "URL": "https://iris.unil.ch/entities/publication/492f6dca-6fee-4b37-906c-07563ed1f2d7",
+      "author": [
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Koed Madsen",
+          "given": "Anders"
+        },
+        {
+          "family": "Munk",
+          "given": "Anders Kristian"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            3
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "UN78CHEG",
+    "version": 17444,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/UN78CHEG",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/UN78CHEG",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/S65Q29FR",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 2748242
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Michelet and Grandjean",
+      "parsedDate": "2026",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/UN78CHEG",
+      "type": "paper-conference",
+      "abstract": "This research focuses on the development of a procedure for analyzing very large corpora of news articles. It discusses the cross-analysis of archival sources and news articles using text embeddings within a notebook designed for historians and students.",
+      "citation-key": "michelet_embeddings_2026",
+      "container-title": "Actes de la Conférence Humanistica",
+      "DOI": "10.63744/R2LLVRsBeNuI",
+      "ISSN": "3070-8931",
+      "language": "en",
+      "license": "All rights reserved",
+      "note": "DOI: 10.63744/R2LLVRsBeNuI",
+      "page": "175-181",
+      "publisher": "Anthology of Computers and the Humanities",
+      "source": "anthology.ach.org",
+      "title": "Les embeddings, nouvel outil d’une histoire numérique des grands corpus de presse?",
+      "URL": "https://anthology.ach.org/volumes/vol0004/les-embeddings-nouvel-outil-d-une-histoire-num-rique-des/",
+      "volume": "4",
+      "author": [
+        {
+          "family": "Michelet",
+          "given": "Arthur"
+        },
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Crespi",
+          "given": "Serena"
+        },
+        {
+          "family": "Gabay",
+          "given": "Simon"
+        },
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        },
+        {
+          "family": "Pinche",
+          "given": "Ariane"
+        },
+        {
+          "family": "Puren",
+          "given": "Marie"
+        },
+        {
+          "family": "Saint-Raymond",
+          "given": "Léa"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            25
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "93HSKDN7",
+    "version": 17454,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/93HSKDN7",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/93HSKDN7",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/NLWTDK8F",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 6267328
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Grandjean",
+      "parsedDate": "2026",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/93HSKDN7",
+      "type": "paper-conference",
+      "citation-key": "Grandjean2026c",
+      "DOI": "10.5281/zenodo.21513723",
+      "event-title": "Historical Network Researh",
+      "license": "All rights reserved",
+      "publisher": "Zenodo",
+      "publisher-place": "Turin",
+      "shortTitle": "Studying News Coverage through Embeddings Networks",
+      "title": "Studying News Coverage through Embeddings Networks: Opportunities and Challenges for Historical Research",
+      "title-short": "Studying News Coverage through Embeddings Networks",
+      "URL": "https://zenodo.org/records/21513723",
+      "author": [
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "T2E2B5BR",
+    "version": 17460,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/T2E2B5BR",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/T2E2B5BR",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Opitz et al.",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/T2E2B5BR",
+      "type": "paper-conference",
+      "citation-key": "Opitz2026i",
+      "container-title": "CLEF 2026 working notes, CEUR workshop proceedings",
+      "DOI": "10.5281/zenodo.20344461",
+      "publisher": "CEUR-WS",
+      "title": "Extended Overview of HIPE-2026: Evaluating Accurate and Efficient Person–Place Relation Extraction from Multilingual Historical Texts",
+      "author": [
+        {
+          "family": "Opitz",
+          "given": "Juri"
+        },
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Raclé",
+          "given": "Corina"
+        },
+        {
+          "family": "Michail",
+          "given": "Andrianos"
+        },
+        {
+          "family": "Romanello",
+          "given": "Matteo"
+        },
+        {
+          "family": "Boros",
+          "given": "Emanuela"
+        },
+        {
+          "family": "Gabay",
+          "given": "Simon"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Sánchez Salido",
+          "given": "Eva"
+        },
+        {
+          "family": "Barrón-Cedeño",
+          "given": "Alberto"
+        },
+        {
+          "family": "García Seco de Herrera",
+          "given": "Alba"
+        },
+        {
+          "family": "MacAvaney",
+          "given": "Sean"
+        },
+        {
+          "family": "Struß",
+          "given": "Julia Maria"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "N59X9WQB",
+    "version": 17461,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/N59X9WQB",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/N59X9WQB",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Opitz et al.",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/N59X9WQB",
+      "type": "paper-conference",
+      "citation-key": "Opitz2026j",
+      "collection-title": "Lecture notes in computer science (LNCS)",
+      "container-title": "Experimental IR meets multilinguality, multimodality, and interaction. Proceedings of the seventeenth international conference of the CLEF association (CLEF 2026)",
+      "note": "https://arxiv.org/abs/2606.25935",
+      "publisher": "Springer",
+      "title": "Overview of HIPE-2026: Person–Place Relation Extraction from Multilingual Historical Texts",
+      "author": [
+        {
+          "family": "Opitz",
+          "given": "Juri"
+        },
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Raclé",
+          "given": "Corina"
+        },
+        {
+          "family": "Michail",
+          "given": "Andrianos"
+        },
+        {
+          "family": "Romanello",
+          "given": "Matteo"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Hagen",
+          "given": "Matthias"
+        },
+        {
+          "family": "Potthast",
+          "given": "Martin"
+        },
+        {
+          "family": "Stein",
+          "given": "Benno"
+        },
+        {
+          "family": "Schaer",
+          "given": "Philipp"
+        },
+        {
+          "family": "Zangerle",
+          "given": "Eva"
+        },
+        {
+          "family": "MacAvaney",
+          "given": "Sean"
+        },
+        {
+          "family": "Struß",
+          "given": "Julia Maria"
+        },
+        {
+          "family": "Sánchez Salido",
+          "given": "Eva"
+        },
+        {
+          "family": "Barrón-Cedeño",
+          "given": "Alberto"
+        },
+        {
+          "family": "García Seco de Herrera",
+          "given": "Alba"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "H6EL3NXX",
+    "version": 17462,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/H6EL3NXX",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/H6EL3NXX",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Clematide et al.",
+      "parsedDate": "2026-05",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/H6EL3NXX",
+      "type": "paper-conference",
+      "abstract": "We investigate large language models (LLMs) for cross-lingual abstractive keyphrase generation from historical newspapers. The task consists of producing a small set of English keyphrases for articles written in German, French, and Luxembourgish, combining translation, abstraction, and normalization. We conduct a human-centered pilot study comparing model outputs using human selections, LLM-as-judge assessments, and inter-annotator agreement analysis, followed by a medium-scale application to multilingual data from the Impresso corpus. Results show that LLM-generated keyphrases can support semantic enrichment and exploratory analysis of historical collections, while highlighting the subjective and methodologically challenging nature of keyphrase evaluation.",
+      "citation-key": "Clematide2026",
+      "container-title": "Proceedings of shaping multilingual, multimodal AI for the social sciences and humanities (LLMs4SSH) @ LREC 2026",
+      "DOI": "10.63317/2qijz2a9nwpd",
+      "page": "218–223",
+      "publisher": "ELRA Language Resources Association (ELRA)",
+      "publisher-place": "Palma de Mallorca (Spain)",
+      "title": "Cross-Lingual Abstractive Keyphrase Generation for Historical Newspapers",
+      "URL": "https://aclanthology.org/2026.llms4ssh-1.23/",
+      "author": [
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        },
+        {
+          "family": "Meyer",
+          "given": "Jenifer L."
+        },
+        {
+          "family": "Opitz",
+          "given": "Juri"
+        },
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Beelen",
+          "given": "Kaspar"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Montejo-Raez",
+          "given": "Arturo"
+        },
+        {
+          "family": "Grisot",
+          "given": "Cristina"
+        },
+        {
+          "family": "Blochowiak",
+          "given": "Joanna"
+        },
+        {
+          "family": "Ljubešić",
+          "given": "Nikola"
+        },
+        {
+          "family": "Battaner",
+          "given": "Elena"
+        },
+        {
+          "family": "Rigau",
+          "given": "German"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            5
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "SLKV4FQ6",
+    "version": 17514,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/SLKV4FQ6",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/SLKV4FQ6",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Düring et al.",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/SLKV4FQ6",
+      "type": "paper-conference",
+      "citation-key": "Düring2026",
+      "event-title": "Digital Humanities 2026",
+      "publisher-place": "Daejeon",
+      "title": "Meaning, Similarity, and Relevance. Reflections on the Integration of Multilingual and Multimodal Embeddings in Historical Media Research",
+      "URL": "https://dh-daejeon.vercel.app/abs/296",
+      "author": [
+        {
+          "family": "Düring",
+          "given": "Marten"
+        },
+        {
+          "family": "Vy",
+          "given": "Cao"
+        },
+        {
+          "family": "Beelen",
+          "given": "Kaspar"
+        },
+        {
+          "family": "Mello",
+          "given": "Caio"
+        },
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        },
+        {
+          "family": "Boros",
+          "given": "Emanuela"
+        },
+        {
+          "family": "Conti",
+          "given": "Pauline"
+        },
+        {
+          "family": "Andrianos",
+          "given": "Michail"
+        },
+        {
+          "family": "Opitz",
+          "given": "Juri"
+        },
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        },
+        {
+          "family": "Michelet",
+          "given": "Arthur"
+        },
+        {
+          "family": "Affan",
+          "given": "Ferdaous"
+        },
+        {
+          "family": "Ruppen Coutaz",
+          "given": "Raphaëlle"
+        },
+        {
+          "family": "Guido",
+          "given": "Daniele"
+        },
+        {
+          "family": "Mitsurov",
+          "given": "Kirill"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "UZ6UR5RQ",
+    "version": 17093,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/UZ6UR5RQ",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/UZ6UR5RQ",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/KUCSQINT",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 9497610
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Grandjean",
+      "parsedDate": "2026",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/UZ6UR5RQ",
+      "type": "paper-conference",
+      "citation-key": "grandjean_comparing_2026",
+      "container-title": "Radio and Newspapers: What Intersections for Media History?",
+      "DOI": "10.5281/zenodo.21133370",
+      "publisher-place": "Lausanne",
+      "title": "Comparing news in print and broadcast media: an exploratory digital analysis of Swiss press and radio",
+      "author": [
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Ruppen Coutaz",
+          "given": "Raphaëlle"
+        },
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        },
+        {
+          "family": "Michelet",
+          "given": "Arthur"
+        },
+        {
+          "family": "Düring",
+          "given": "Marten"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "JYW77RAX",
+    "version": 17092,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/JYW77RAX",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/JYW77RAX",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/4UIVMU4P",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 428780
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Blinière et al.",
+      "parsedDate": "2026-06",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/JYW77RAX",
+      "type": "paper-conference",
+      "citation-key": "blinière_data_2026",
+      "container-title": "Proceedings of the 11th Edition of the Swiss Text Analytics Conference",
+      "event-title": "SwissText 2026",
+      "page": "154–170",
+      "publisher": "Association for Computational Linguistics",
+      "publisher-place": "Zurich, Switzerland",
+      "shortTitle": "Data Augmentation for Historical NER",
+      "source": "ACLWeb",
+      "title": "Data Augmentation for Historical NER: A Systematic Comparison of Lexical and LLM-based Approaches",
+      "title-short": "Data Augmentation for Historical NER",
+      "URL": "https://aclanthology.org/2026.swisstext-1.14/",
+      "author": [
+        {
+          "family": "Blinière",
+          "given": "Léa"
+        },
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Boros",
+          "given": "Emanuela"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        },
+        {
+          "family": "Kaplan",
+          "given": "Frederic"
+        }
+      ],
+      "editor": [
+        {
+          "family": "Sennrich",
+          "given": "Rico"
+        },
+        {
+          "family": "Schneider",
+          "given": "Gerold"
+        },
+        {
+          "family": "Ellendorff",
+          "given": "Tilia"
+        },
+        {
+          "family": "Gao",
+          "given": "Yingqiang"
+        },
+        {
+          "family": "Vamvas",
+          "given": "Jannis"
+        },
+        {
+          "family": "Cieliebak",
+          "given": "Mark"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            15
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            6
+          ]
+        ]
+      }
+    }
+  },
+  {
     "key": "VLJUG8NS",
-    "version": 12620,
+    "version": 16855,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -41,17 +1811,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Conti et al.",
       "parsedDate": "2026-05-16",
       "numChildren": 1
@@ -60,7 +1819,7 @@
       "id": "4709830/VLJUG8NS",
       "type": "paper-conference",
       "abstract": "The value of digitized historical media archives for computational historical research is now well established, yet an underexplored challenge concerns data management itself: how to represent and process, at scale, complex primary sources that vary widely in digitization granularity, refinement quality, and archival organization and curation practices. This paper presents the data representation framework designed for large-scale processing and indexing of historical newspapers and radio broadcasts developed within the Impresso project. Grounded in a structured characterization of the heterogeneity found in digitized historical media collections, it identifies the distinct dimensions along which collections diverge and the challenges they pose for a unified representation and processing framework. The framework navigates the competing demands of machine learning pipelines requiring uniform and lightweight document representations, information retrieval systems requiring well-defined indexable content units, user-facing interfaces requiring fidelity to original sources, and the need to return semantically enriched data to archival holders in interoperable formats. We describe the design principles guiding the framework and discuss how it reconciles these constraints across highly heterogeneous collections into a unified and research-ready corpus.",
-      "citation-key": "Conti2026",
+      "citation-key": "conti_interoperable_2026",
       "container-title": "Proceedings of the First Workshop on Creating Interoperable Corpora of Historical Newspapers",
       "event-place": "Palma de Mallorca",
       "event-title": "PressMint, co-located with LREC 2026",
@@ -123,7 +1882,7 @@
   },
   {
     "key": "XHUVKI2Y",
-    "version": 12619,
+    "version": 17091,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -163,17 +1922,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Opitz et al.",
       "parsedDate": "2026",
       "numChildren": 1
@@ -182,7 +1930,7 @@
       "id": "4709830/XHUVKI2Y",
       "type": "paper-conference",
       "abstract": "HIPE-2026 is a CLEF evaluation lab dedicated to person-place relation extraction from noisy, multilingual historical texts. Building on the HIPE-2020 and HIPE-2022 campaigns, it extends the series toward semantic relation extraction by targeting the task of identifying person–place associations in multiple languages and time periods. Systems are asked to classify relations of two types—at (“Has the person ever been at this place?”) and isAt (“Is the person located at this place around publication time?”)—requiring reasoning over temporal and geographical cues. The lab introduces a three-fold evaluation profile that jointly assesses accuracy, computational efficiency, and domain generalization. By linking relation extraction to large-scale historical data processing, HIPE-2026 aims to support downstream applications in knowledge-graph construction, historical biography reconstruction, and spatial analysis in digital humanities.",
-      "citation-key": "Opitz2026a",
+      "citation-key": "opitz_clef_2026",
       "container-title": "Advances in Information Retrieval",
       "DOI": "10.1007/978-3-032-21321-1_46",
       "ISBN": "978-3-032-21321-1",
@@ -281,7 +2029,7 @@
   },
   {
     "key": "3EBN9UZ6",
-    "version": 11128,
+    "version": 17069,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -322,12 +2070,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -339,7 +2087,7 @@
     "csljson": {
       "id": "4709830/3EBN9UZ6",
       "type": "paper-conference",
-      "citation-key": "RuppenCoutaz2025",
+      "citation-key": "ruppencoutaz_transmedia_2025a",
       "container-title": "Transmedia History: Circulations, Reconfigurations and New Methodologies",
       "DOI": "10.5281/zenodo.15045815",
       "note": "Conference Name: Transmedia History: Circulations, Reconfigurations and New Methodologies\nDOI: 10.5281/zenodo.15045816\nPages: 4-9\nPublication Title: Transmedia History: Circulations, Reconfigurations and New Methodologies",
@@ -388,7 +2136,7 @@
   },
   {
     "key": "B5RMID62",
-    "version": 11129,
+    "version": 17071,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -429,12 +2177,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -446,7 +2194,7 @@
     "csljson": {
       "id": "4709830/B5RMID62",
       "type": "paper-conference",
-      "citation-key": "Affan2025",
+      "citation-key": "affan_transmediality_2025",
       "container-title": "Transmedia History: Circulations, Reconfigurations and New Methodologies",
       "DOI": "10.5281/zenodo.15046928",
       "note": "Conference Name: Transmedia History: Circulations, Reconfigurations and New Methodologies\nDOI: 10.5281/zenodo.15046929\nPages: 58-61\nPublication Title: Transmedia History: Circulations, Reconfigurations and New Methodologies",
@@ -484,7 +2232,7 @@
   },
   {
     "key": "HLNK2WKD",
-    "version": 11129,
+    "version": 17070,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -525,12 +2273,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -542,7 +2290,7 @@
     "csljson": {
       "id": "4709830/HLNK2WKD",
       "type": "paper-conference",
-      "citation-key": "During2025c",
+      "citation-key": "düring_just_2025a",
       "container-title": "Transmedia History: Circulations, Reconfigurations and New Methodologies",
       "DOI": "10.5281/zenodo.15046979",
       "note": "Conference Name: Transmedia History: Circulations, Reconfigurations and New Methodologies\nDOI: 10.5281/zenodo.15046980\nPages: 80-89\nPublication Title: Transmedia History: Circulations, Reconfigurations and New Methodologies",
@@ -581,7 +2329,7 @@
   },
   {
     "key": "3N355YTX",
-    "version": 11129,
+    "version": 17072,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -622,12 +2370,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -639,7 +2387,7 @@
     "csljson": {
       "id": "4709830/3N355YTX",
       "type": "paper-conference",
-      "citation-key": "Birdsall2025",
+      "citation-key": "birdsall_oral_2025a",
       "container-title": "Transmedia History: Circulations, Reconfigurations and New Methodologies",
       "DOI": "10.5281/zenodo.15046998",
       "note": "Conference Name: Transmedia History: Circulations, Reconfigurations and New Methodologies\nDOI: 10.5281/zenodo.15046999\nPages: 94-101\nPublication Title: Transmedia History: Circulations, Reconfigurations and New Methodologies",
@@ -680,7 +2428,7 @@
   },
   {
     "key": "NDGEVJJU",
-    "version": 11127,
+    "version": 17074,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -721,12 +2469,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -739,7 +2487,7 @@
       "id": "4709830/NDGEVJJU",
       "type": "paper-conference",
       "abstract": "We extend BeamAttack, an adversarial attack algorithm designed to evaluate the robustness of text classification systems through word-level modifications guided by beam search. Our extensions include support for word deletions and the option to skip substitutions, enabling the discovery of minimal modifications that alter model predictions. We also integrate LIME to better prioritize word replacements. Evaluated across multiple datasets and victim models (BiLSTM, BERT, and adversarially trained RoBERTa) within the BODEGA framework, our approach achieves over a 99% attack success rate while preserving the semantic and lexical similarity of the original texts. Through both quantitative and qualitative analysis, we highlight BeamAttack’s effectiveness and its limitations. Our implementation is available at https://github.com/LucK1Y/BeamAttack.",
-      "citation-key": "Fazla2025",
+      "citation-key": "fazla_robustness_2025",
       "container-title": "Experimental IR Meets Multilinguality, Multimodality, and Interaction",
       "DOI": "10.1007/978-3-032-04354-2_7",
       "event-title": "CLEF 2025",
@@ -822,7 +2570,7 @@
   },
   {
     "key": "BZCXGVZC",
-    "version": 11127,
+    "version": 17073,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -863,12 +2611,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -880,7 +2628,7 @@
     "csljson": {
       "id": "4709830/BZCXGVZC",
       "type": "paper-conference",
-      "citation-key": "Michail2025b",
+      "citation-key": "michail_examining_2025a",
       "container-title": "Findings of the Association for Computational Linguistics: EMNLP 2025",
       "event-title": "EMNLP 2025",
       "publisher": "Association of Computational Linguistics",
@@ -912,7 +2660,7 @@
   },
   {
     "key": "8CHXDB54",
-    "version": 11127,
+    "version": 16835,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -953,12 +2701,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -970,7 +2718,7 @@
     "csljson": {
       "id": "4709830/8CHXDB54",
       "type": "paper-conference",
-      "citation-key": "Opitz2025b",
+      "citation-key": "opitz_interpretable_2025",
       "container-title": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
       "event-title": "EMNLP 2025",
       "publisher": "Association of Computational Linguistics",
@@ -1010,7 +2758,7 @@
   },
   {
     "key": "C63BRTTB",
-    "version": 11127,
+    "version": 16836,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1051,12 +2799,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1068,7 +2816,7 @@
     "csljson": {
       "id": "4709830/C63BRTTB",
       "type": "paper-conference",
-      "citation-key": "Li2025a",
+      "citation-key": "li_sentence_2025",
       "container-title": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
       "event-title": "EMNLP 2025",
       "publisher": "Association of Computational Linguistics",
@@ -1108,7 +2856,7 @@
   },
   {
     "key": "49UPFLKB",
-    "version": 11127,
+    "version": 17075,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1143,12 +2891,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1161,7 +2909,7 @@
       "id": "4709830/49UPFLKB",
       "type": "paper-conference",
       "abstract": "The large amount of text collections digitized by imperfect OCR systems requires semantic search models that perform robustly on noisy input. Such collections are highly heterogeneous, with varying degrees of OCR quality, spelling conventions and other inconsistencies —all phenomena that are underrepresented in the training data of standard embedding models, with ramifications for their generalization. In our paper, we show that this problem can be alleviated with a simple and inexpensive method that does not require supervision or in-domain training. Specifically, we fine-tune existing multilingual models using noisy texts and a contrastive loss. We show that these models show considerable improvements across different noise conditions. Control experiments indicate minimal, and occasionally positive, impact on standard similarity tasks. These findings suggest that embedding models can be inexpensively adapted for cross-lingual semantic search in heterogeneous, digitized corpora. We publicly release our code, datasets, and models at https://github.com/impresso/ocr-robust-multilingual-embeddings.",
-      "citation-key": "Michail2025c",
+      "citation-key": "michail_cheap_2025",
       "container-title": "Findings of the Association for Computational Linguistics: ACL 2025",
       "DOI": "10.18653/v1/2025.findings-acl.609",
       "event-title": "ACL 2025",
@@ -1237,7 +2985,7 @@
   },
   {
     "key": "5GA2LCS4",
-    "version": 11127,
+    "version": 17076,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1272,12 +3020,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1288,7 +3036,7 @@
     "csljson": {
       "id": "4709830/5GA2LCS4",
       "type": "article-journal",
-      "citation-key": "Xu",
+      "citation-key": "xu_match_",
       "container-title": "Digital Scholarship in the Humanities",
       "issue": "[under review]",
       "title": "Match Me if You Can: Aligning Historical Posters and Newspaper Articles using Multimodal Deep Learning",
@@ -1310,7 +3058,7 @@
   },
   {
     "key": "8NFEYBY6",
-    "version": 11127,
+    "version": 16837,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1351,12 +3099,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1369,7 +3117,7 @@
       "id": "4709830/8NFEYBY6",
       "type": "paper-conference",
       "abstract": "Analyzing historical discourse in large-scale newspaper archives requires scalable and interpretable methods to uncover hidden themes. This study systematically evaluates topic modeling approaches for newspaper articles from 1955 to 2018, comparing probabilistic LDA, matrix factorization NMF, and neural-based models such as Top2Vec and BERTopic across various preprocessing strategies. We benchmark these methods on topic coherence, diversity, scalability, and interpretability. While LDA is commonly used in historical text analysis, our findings demonstrate that BERTopic, leveraging contextual embeddings, consistently outperforms classical models in all tested aspects, making it a more robust choice for large-scale textual corpora. Additionally, we highlight the trade-offs between preprocessing strategies and model performance, emphasizing the importance of tailored pipeline design. These insights advance the field of historical NLP, offering concrete guidance for historians and computational social scientists in selecting the most effective topic-modeling approach for analyzing digitized archives. Our code will be publicly available on GitHub.",
-      "citation-key": "Murugaraj2025",
+      "citation-key": "murugaraj_mining_2025",
       "container-title": "Proceedings of the 5th International Conference on Natural Language Processing for Digital Humanities",
       "DOI": "10.18653/v1/2025.nlp4dh-1.39",
       "ISBN": "979-8-89176-234-3",
@@ -1442,7 +3190,7 @@
   },
   {
     "key": "ZSGMNJAX",
-    "version": 11127,
+    "version": 17077,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1476,6 +3224,17 @@
           }
         }
       },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
       "creatorSummary": "Michelet",
       "parsedDate": "2025",
       "numChildren": 0
@@ -1483,7 +3242,7 @@
     "csljson": {
       "id": "4709830/ZSGMNJAX",
       "type": "paper-conference",
-      "citation-key": "Michelet2025d",
+      "citation-key": "michelet_transmedia_2025",
       "container-title": "Transmedia History: Circulations, Reconfigurations and New Methodologies",
       "page": "67-71",
       "publisher-place": "Lausanne",
@@ -1506,7 +3265,7 @@
   },
   {
     "key": "YQ4FZ3DJ",
-    "version": 11121,
+    "version": 17065,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1547,12 +3306,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1564,7 +3323,7 @@
     "csljson": {
       "id": "4709830/YQ4FZ3DJ",
       "type": "book",
-      "citation-key": "RuppenCoutaz2025a",
+      "citation-key": "ruppencoutaz_transmedia_2025",
       "license": "Licence Creative Commons Attribution - Partage dans les mêmes conditions 4.0 International",
       "number-of-pages": "109",
       "publisher": "University of Lausanne",
@@ -1600,7 +3359,7 @@
   },
   {
     "key": "AP4SLJDV",
-    "version": 12673,
+    "version": 17067,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1640,6 +3399,17 @@
           }
         }
       },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
       "creatorSummary": "Grandjean",
       "parsedDate": "2025",
       "numChildren": 1
@@ -1647,7 +3417,7 @@
     "csljson": {
       "id": "4709830/AP4SLJDV",
       "type": "paper-conference",
-      "citation-key": "Grandjean2025d",
+      "citation-key": "grandjean_networks_2025",
       "container-title": "Historical Network Research Conference",
       "DOI": "10.5281/zenodo.18769171",
       "publisher-place": "Rio de Janeiro",
@@ -1670,7 +3440,7 @@
   },
   {
     "key": "LX9CAJET",
-    "version": 11120,
+    "version": 17062,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1705,12 +3475,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1723,7 +3493,7 @@
       "id": "4709830/LX9CAJET",
       "type": "paper-conference",
       "abstract": "The growing volume of digitized historical texts requires effective semantic search using text embeddings. However, pre-trained multilingual models face challenges with historical content due to OCR noise and outdated spellings. This study examines multilingual embeddings for cross-lingual semantic search in historical Luxembourgish (LB), a low-resource language. We collect historical Luxembourgish news articles from various periods and use GPT-4o for sentence segmentation and translation, generating 20,000 parallel training sentences per language pair. Additionally, we create a semantic search (Historical LB Bitext Mining) evaluation set and find that existing models perform poorly on cross-lingual search for historical Luxembourgish. Using our historical and additional modern parallel training data, we adapt several multilingual embedding models through contrastive learning or knowledge distillation and increase accuracy significantly for all models. We release our adapted models and historical Luxembourgish-German/French/English bitexts to support further research.",
-      "citation-key": "Michail2025",
+      "citation-key": "michail_adapting_2025",
       "container-title": "Proceedings of the 9th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature (LaTeCH-CLfL 2025)",
       "DOI": "10.18653/v1/2025.latechclfl-1.26",
       "event-title": "Proceedings of the 9th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature (LaTeCH-CLfL 2025)",
@@ -1774,7 +3544,7 @@
   },
   {
     "key": "RSRFDN8B",
-    "version": 11118,
+    "version": 17055,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1815,12 +3585,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1832,7 +3602,7 @@
     "csljson": {
       "id": "4709830/RSRFDN8B",
       "type": "paper-conference",
-      "citation-key": "Grandjean2025",
+      "citation-key": "grandjean_genevas_2025",
       "container-title": "Transmedia History: Circulations, Reconfigurations and New Methodologies",
       "DOI": "10.5281/zenodo.15045946",
       "page": "15-24",
@@ -1865,7 +3635,7 @@
   },
   {
     "key": "K9T94R7F",
-    "version": 11118,
+    "version": 17050,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1905,17 +3675,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Michail et al.",
       "parsedDate": "2025-01",
       "numChildren": 1
@@ -1924,10 +3683,9 @@
       "id": "4709830/K9T94R7F",
       "type": "paper-conference",
       "abstract": "The task of determining whether two texts are paraphrases has long been a challenge in NLP. However, the prevailing notion of paraphrase is often quite simplistic, offering only a limited view of the vast spectrum of paraphrase phenomena. Indeed, we find that evaluating models in a paraphrase dataset can leave uncertainty about their true semantic understanding. To alleviate this, we create PARAPHRASUS, a benchmark designed for multi-dimensional assessment, benchmarking and selection of paraphrase detection models. We find that paraphrase detection models under our fine-grained evaluation lens exhibit trade-offs that cannot be captured through a single classification dataset. Furthermore, PARAPHRASUS allows prompt calibration for different use cases, tailoring LLM models to specific strictness levels. PARAPHRASUS includes 3 challenges spanning over 10 datasets, including 8 repurposed and 2 newly annotated; we release it along with a benchmarking library at https://github.com/impresso/paraphrasus",
-      "citation-key": "Michail2025a",
+      "citation-key": "michail_paraphrasus_2025",
       "container-title": "Proceedings of the 31st International Conference on Computational Linguistics",
       "event-title": "COLING 2025",
-      "note": "tex.ids= michail_paraphrasus_2025",
       "page": "8749–8762",
       "publisher": "Association for Computational Linguistics",
       "publisher-place": "Abu Dhabi, UAE",
@@ -1997,7 +3755,7 @@
   },
   {
     "key": "SUFJJVIG",
-    "version": 12581,
+    "version": 17046,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2032,12 +3790,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -2049,7 +3807,7 @@
     "csljson": {
       "id": "4709830/SUFJJVIG",
       "type": "paper-conference",
-      "citation-key": "Bunout2024a",
+      "citation-key": "bunout_quo_2024a",
       "container-title": "Book of Abstracts - DHd2024 Creators",
       "DOI": "10.5281/zenodo.10686564",
       "event-title": "Digital Humanities im deutschsprachigen Raum",
@@ -2099,7 +3857,7 @@
   },
   {
     "key": "7IRH7FAD",
-    "version": 12594,
+    "version": 17049,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2139,17 +3897,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Boros and Ehrmann",
       "parsedDate": "2024",
       "numChildren": 2
@@ -2158,7 +3905,7 @@
       "id": "4709830/7IRH7FAD",
       "type": "paper-conference",
       "abstract": "This paper investigates the presence of OCR-sensitive neurons within the Transformer architecture and their influence on named entity recognition (NER) performance on historical documents. By analysing neuron activation patterns in response to clean and noisy text inputs, we identify and then neutralise OCR-sensitive neurons to improve model performance. Based on two open access large language models (Llama2 and Mistral), experiments demonstrate the existence of OCR-sensitive regions and show improvements in NER performance on historical newspapers and classical commentaries, highlighting the potential of targeted neuron modulation to improve models’ performance on noisy text.",
-      "citation-key": "Boros2024c",
+      "citation-key": "boros_investigating_2024",
       "container-title": "Sustainability and Empowerment in the Context of Digital Libraries, ICADL 2024",
       "DOI": "10.1007/978-981-96-0865-2_5",
       "ISBN": "978-981-96-0865-2",
@@ -2211,7 +3958,7 @@
   },
   {
     "key": "8NG3D5V3",
-    "version": 11103,
+    "version": 17038,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2246,12 +3993,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -2264,7 +4011,7 @@
       "id": "4709830/8NG3D5V3",
       "type": "paper-conference",
       "abstract": "We investigate the use of large language models (LLMs) for scientific text simplification in the context of SimpleText in CLEF-2023 Shared Task 3. Our methodology integrates fine-tuning of the Alpaca LoRA 7B model, collecting candidate simplifications from different prompt designs and multistep prompts using data from Task 2, which includes complex terms and their definitions. In this way, we generate a variety of simplification candidates, including candidates that provide definitions of complex terms in the text. The multi-prompt candidates are then re-ranked using Minimum Bayes Risk Decoding with LENS as the utility function, resulting in a number of interesting source-prompt distributions and better SARI. An additional perturbation ablation study is performed, which shows that the efficient reference-less metric Simplicity Level Estimate (SLE) doesn’t rate ungrammatical simplifications lower, revealing its inadequacy as a selection criterion. Finally, we observe an ablation between the simplifications of the domain-adapted Alpaca LoRA and the newer LLama3 Instruct, indicating the adequacy of older models to compete with newer stronger models through in-domain instruction tuning and Minimum Bayes Risk Decoding.",
-      "citation-key": "Michail2024",
+      "citation-key": "michail_simpletext_2024",
       "container-title": "Experimental IR Meets Multilinguality, Multimodality, and Interaction",
       "DOI": "10.1007/978-3-031-71736-9_17",
       "ISBN": "978-3-031-71736-9",
@@ -2346,7 +4093,7 @@
   },
   {
     "key": "ACV4SR4F",
-    "version": 11198,
+    "version": 17036,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2387,12 +4134,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -2404,7 +4151,7 @@
     "csljson": {
       "id": "4709830/ACV4SR4F",
       "type": "article-journal",
-      "citation-key": "During2024a",
+      "citation-key": "düring_transparent_2024",
       "container-title": "Historical Methods: A Journal of Quantitative and Interdisciplinary History",
       "DOI": "10.1080/01615440.2024.2344004",
       "ISSN": "0161-5440",
@@ -2449,7 +4196,7 @@
   },
   {
     "key": "BKGD2LIX",
-    "version": 12557,
+    "version": 16913,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2489,17 +4236,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Boros et al.",
       "parsedDate": "2024-03",
       "numChildren": 1
@@ -2508,7 +4244,7 @@
       "id": "4709830/BKGD2LIX",
       "type": "paper-conference",
       "abstract": "The quality of automatic transcription of heritage documents, whether from printed, manuscripts or audio sources, has a decisive impact on the ability to search and process historical texts. Although significant progress has been made in text recognition (OCR, HTR, ASR), textual materials derived from library and archive collections remain largely erroneous and noisy. Effective post-transcription correction methods are therefore necessary and have been intensively researched for many years. As large language models (LLMs) have recently shown exceptional performances in a variety of text-related tasks, we investigate their ability to amend poor historical transcriptions. We evaluate fourteen foundation language models against various post-correction benchmarks comprising different languages, time periods and document types, as well as different transcription quality and origins. We compare the performance of different model sizes and different prompts of increasing complexity in zero and few-shot settings. Our evaluation shows that LLMs are anything but efficient at this task. Quantitative and qualitative analyses of results allow us to share valuable insights for future work on post-correcting historical texts with LLMs.",
-      "citation-key": "Boros2024",
+      "citation-key": "boros_postcorrection_2024",
       "container-title": "Proceedings of the 8th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature (LaTeCH-CLfL 2024)",
       "page": "133–159",
       "publisher": "Association for Computational Linguistics",
@@ -2579,7 +4315,7 @@
   },
   {
     "key": "VDQWW8IH",
-    "version": 12553,
+    "version": 17022,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2620,12 +4356,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -2638,7 +4374,7 @@
       "id": "4709830/VDQWW8IH",
       "type": "document",
       "abstract": "Evaluation form designed to inform reviewers of theoretical underpinings of prototype sofware, to provide task-based instructions and usage examples and to collect feedback on individual tasks and an overall assessment. Originally presented as an interactive Google form.",
-      "citation-key": "Düring2023a",
+      "citation-key": "düring_impresso_2023i",
       "publisher": "Zenodo",
       "source": "Zenodo",
       "title": "impresso Text Reuse at Scale Evaluation Form",
@@ -2679,7 +4415,7 @@
   },
   {
     "key": "C8IVELGG",
-    "version": 12536,
+    "version": 17021,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2713,17 +4449,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann",
       "parsedDate": "2021",
       "numChildren": 0
@@ -2732,7 +4457,7 @@
       "id": "4709830/C8IVELGG",
       "type": "article-journal",
       "abstract": "« Impresso – Media Monitoring of the Past » est un projet de recherche interdisciplinaire dans lequel une équipe d’historiens, de linguistes informaticiens et de designers collabore à la mise en données d’un corpus d’archives de presse numérisées. Les principaux objectifs du projet sont d’améliorer les outils d’extraction d’information pour les textes historiques, d’indexer sémantiquement des journaux historiques, et d’intégrer les enrichissements obtenus dans les pratiques de recherche des historiens au moyen d’une interface nouvellement développée",
-      "citation-key": "Ehrmann2021",
+      "citation-key": "ehrmann_explorer_2021",
       "container-title": "Revue Historique Vaudoise",
       "journalAbbreviation": "RHV",
       "page": "159-173",
@@ -2758,7 +4483,7 @@
   },
   {
     "key": "BWQ7VR8R",
-    "version": 11045,
+    "version": 17020,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2798,17 +4523,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Makarov and Clematide",
       "parsedDate": "2020-07",
       "numChildren": 1
@@ -2817,7 +4531,7 @@
       "id": "4709830/BWQ7VR8R",
       "type": "paper-conference",
       "abstract": "Historical text normalization, the task of mapping historical word forms to their modern counterparts, has recently attracted a lot of interest (Bollmann, 2019; Tang et al., 2018; Lusetti et al., 2018; Bollmann et al., 2018;Robertson and Goldwater, 2018; Bollmannet al., 2017; Korchagina, 2017). Yet, virtually all approaches suffer from the two limitations: 1) They consider a fully supervised setup, often with impractically large manually normalized datasets; 2) Normalization happens on words in isolation. By utilizing a simple generative normalization model and obtaining powerful contextualization from the target-side language model, we train accurate models with unlabeled historical data. In realistic training scenarios, our approach often leads to reduction in manually normalized data at the same accuracy levels.",
-      "citation-key": "Makarov2020",
+      "citation-key": "makarov_semisupervised_2020",
       "container-title": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
       "DOI": "10.18653/v1/2020.acl-main.650",
       "event-title": "ACL 2020",
@@ -2876,7 +4590,7 @@
   },
   {
     "key": "5F2H5CCW",
-    "version": 11045,
+    "version": 17019,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -2916,17 +4630,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Bunout",
       "parsedDate": "2019",
       "numChildren": 2
@@ -2935,7 +4638,7 @@
       "id": "4709830/5F2H5CCW",
       "type": "article-journal",
       "abstract": "En Allemagne et en Pologne, l’Est fait l’objet d’une lutte idéologique pour asseoir la possession polonaise ou réviser la dépossession allemande avant 1939. La guerre réactualise cet enjeu. Dans le contexte d’une hégémonie allemande en Europe, l’Est tient une fonction d’exploitation, tandis que du point de vue polonais, le rétablissement des frontières orientales est un élément existentiel de la politique du gouvernement en exil. Le discours expert nous informe, par les éléments mis en avant pour servir leurs régimes respectifs, des conceptions sociales sous-jacentes de l’Est qui expliquent le regard asymétrique sur cette région. Les parcours d’Olgierd Górka et de Gotthold Rhode, éclairent l’évolution des regards allemands et polonais sur l’Est durant la guerre.",
-      "citation-key": "Bunout2019",
+      "citation-key": "bunout_stratégies_2019",
       "container-title": "Guerres mondiales et conflits contemporains",
       "DOI": "10.3917/gmcc.275.0031",
       "ISSN": "0984-2292",
@@ -2975,7 +4678,7 @@
   },
   {
     "key": "E26U4IQX",
-    "version": 11045,
+    "version": 17018,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3015,17 +4718,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Bunout",
       "parsedDate": "2021-09-17",
       "numChildren": 1
@@ -3034,7 +4726,7 @@
       "id": "4709830/E26U4IQX",
       "type": "article-journal",
       "abstract": "In this paper, we discuss how different types of automatic annotation of digitised newspaper articles can be integrated into the iterative questioning of the source material and the creation of research corpora out of a collection of unstructured texts (kept in a structured collection). We annotate a sizeable collection of Swiss press articles (183,270), extracted via the impresso interface1 using topic modelling (MALLET)2 as well as a naïve Bayes classifier (script by Milan van Lange).The methodological discussion we propose is to explore how text mining can help identify historical discourses that are difficult to query with keywords because of their inherent ambiguity and how to grasp them in a large corpus. We argue that the automated annotations can provide a body of corroborating evidence of the searched discourse, to be used as an intermediary and heuristic analysis step.",
-      "citation-key": "Bunout2021",
+      "citation-key": "bunout_grasping_2021",
       "DOI": "10.5334/johd.37",
       "ISSN": "2059-481X",
       "issue": "0",
@@ -3074,7 +4766,7 @@
   },
   {
     "key": "2YHGHRK4",
-    "version": 12543,
+    "version": 17016,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3108,17 +4800,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2020",
       "numChildren": 0
@@ -3127,7 +4808,7 @@
       "id": "4709830/2YHGHRK4",
       "type": "report",
       "abstract": "This document summarizes instructions for participants to the CLEF-HIPE-2020 shared task. HIPE (Identifying Historical People, Places and other Entities) is a named entity processing evaluation campaign on historical newspapers in French, German and English, organized in the context of the impresso project and run as a CLEF 2020 Evaluation Lab. More information on the website: https://impresso.github.io/CLEF-HIPE-2020",
-      "citation-key": "Ehrmann2020b",
+      "citation-key": "ehrmann_clefhipe2020_2020",
       "source": "Infoscience",
       "title": "CLEF-HIPE-2020 - Shared Task Participation Guidelines",
       "contributor": [
@@ -3159,7 +4840,7 @@
   },
   {
     "key": "CPVEC597",
-    "version": 12542,
+    "version": 17015,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3193,17 +4874,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2020",
       "numChildren": 1
@@ -3212,7 +4882,7 @@
       "id": "4709830/CPVEC597",
       "type": "report",
       "abstract": "Impresso annotation guidelines used in the context of corpus annotation for the HIPE shared task (CLEF 2020 Evaluation Lab). CLEF-HIPE-2020 shared task: https://impresso.github.io/CLEF-HIPE-2020/ Impresso project: https://impresso-project.ch",
-      "citation-key": "Ehrmann2020a",
+      "citation-key": "ehrmann_impresso_2020",
       "source": "Infoscience",
       "title": "Impresso Named Entity Annotation Guidelines (CLEF-HIPE-2020)",
       "URL": "https://zenodo.org/records/3604227",
@@ -3249,7 +4919,7 @@
   },
   {
     "key": "DNG9P58I",
-    "version": 11045,
+    "version": 16831,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3289,17 +4959,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Makarov and Clematide",
       "parsedDate": "2018-10",
       "numChildren": 1
@@ -3308,7 +4967,7 @@
       "id": "4709830/DNG9P58I",
       "type": "paper-conference",
       "abstract": "We employ imitation learning to train a neural transition-based string transducer for morphological tasks such as inflection generation and lemmatization. Previous approaches to training this type of model either rely on an external character aligner for the production of gold action sequences, which results in a suboptimal model due to the unwarranted dependence on a single gold action sequence despite spurious ambiguity, or require warm starting with an MLE model. Our approach only requires a simple expert policy, eliminating the need for a character aligner or warm start. It also addresses familiar MLE training biases and leads to strong and state-of-the-art performance on several benchmarks.",
-      "citation-key": "Makarov2018a",
+      "citation-key": "makarov_imitation_2018",
       "container-title": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing",
       "DOI": "10.18653/v1/D18-1314",
       "event-title": "EMNLP 2018",
@@ -3367,7 +5026,7 @@
   },
   {
     "key": "3R2K3V7A",
-    "version": 12544,
+    "version": 17014,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3407,17 +5066,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2023",
       "numChildren": 1
@@ -3426,7 +5074,7 @@
       "id": "4709830/3R2K3V7A",
       "type": "article-journal",
       "abstract": "After decades of massive digitisation, an unprecedented number of historical documents are available in digital format, along with their machine-readable texts. While this represents a major step forward with respect to preservation and accessibility, it also opens up new opportunities in terms of content mining and the next fundamental challenge is to develop appropriate technologies to efficiently search, retrieve, and explore information from this ‘big data of the past’. Among semantic indexing opportunities, the recognition and classification of named entities are in great demand among humanities scholars. Yet, named entity recognition (NER) systems are heavily challenged with diverse, historical, and noisy inputs. In this survey, we present the array of challenges posed by historical documents to NER, inventory existing resources, describe the main approaches deployed so far, and identify key priorities for future developments.",
-      "citation-key": "Ehrmann2023a",
+      "citation-key": "ehrmann_named_2023a",
       "container-title": "ACM Computing Surveys",
       "DOI": "10.1145/3604931",
       "ISSN": "0360-0300",
@@ -3481,7 +5129,7 @@
   },
   {
     "key": "X3FN3JZV",
-    "version": 12546,
+    "version": 17012,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3521,17 +5169,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2022",
       "numChildren": 1
@@ -3540,7 +5177,7 @@
       "id": "4709830/X3FN3JZV",
       "type": "paper-conference",
       "abstract": "This paper presents an overview of the second edition of HIPE (Identifying Historical People, Places and other Entities), a shared task on named entity recognition and linking in multilingual historical documents. Following the success of the first CLEF-HIPE-2020 evaluation lab, HIPE-2022 confronts systems with the challenges of dealing with more languages, learning domain-specific entities, and adapting to diverse annotation tag sets. This shared task is part of the ongoing efforts of the natural language processing and digital humanities communities to adapt and develop appropriate technologies to efficiently retrieve and explore information from historical texts. On such material, however, named entity processing techniques face the challenges of domain heterogeneity, input noisiness, dynamics of language, and lack of resources. In this context, the main objective of HIPE-2022, run as an evaluation lab of the CLEF 2022 conference, is to gain new insights into the transferability of named entity processing approaches across languages, time periods, document types, and annotation tag sets. Tasks, corpora, and results of participating teams are presented.",
-      "citation-key": "Ehrmann2022a",
+      "citation-key": "ehrmann_overview_2022b",
       "collection-title": "Lecture Notes in Computer Science",
       "container-title": "Experimental IR Meets Multilinguality, Multimodality, and Interaction",
       "DOI": "10.1007/978-3-031-13643-6_26",
@@ -3628,7 +5265,7 @@
   },
   {
     "key": "96MDGC4G",
-    "version": 11906,
+    "version": 18380,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3668,6 +5305,17 @@
           }
         }
       },
+      "lastModifiedByUser": {
+        "id": 17136,
+        "username": "matteo.romanello",
+        "name": "Matteo Romanello",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/matteo.romanello",
+            "type": "text/html"
+          }
+        }
+      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2022",
       "numChildren": 1
@@ -3676,13 +5324,12 @@
       "id": "4709830/96MDGC4G",
       "type": "paper-conference",
       "abstract": "We present the HIPE-2022 shared task on named entity processing in multilingual historical documents. Following the success of the first CLEF-HIPE-2020 evaluation lab, this edition confronts systems with the challenges of dealing with more languages, learning domain-specific entities, and adapting to diverse annotation tag sets. HIPE-2022 is part of the ongoing efforts of the natural language processing and digital humanities communities to adapt and develop appropriate technologies to efficiently retrieve and explore information from historical texts. On such material, however, named entity processing techniques face the challenges of domain heterogeneity, input noisiness, dynamics of language, and lack of resources. In this context, the main objective of the evaluation lab is to gain new insights into the transferability of named entity processing approaches across languages, time periods, document types, and annotation tag sets.",
-      "citation-key": "ehrmann2022hipe_intro_clef",
+      "citation-key": "ehrmannIntroducingHIPE20222022",
       "collection-title": "Lecture Notes in Computer Science",
       "container-title": "Advances in Information Retrieval",
       "DOI": "10.1007/978-3-030-99739-7_44",
       "ISBN": "978-3-030-99739-7",
       "language": "en",
-      "note": "citationKey: ehrmann2022hipe_intro_clef",
       "page": "347-354",
       "publisher": "Springer International Publishing",
       "publisher-place": "Cham",
@@ -3749,7 +5396,7 @@
   },
   {
     "key": "4YEN9AK5",
-    "version": 12549,
+    "version": 17008,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3789,17 +5436,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Barman et al.",
       "parsedDate": "2021-01-19",
       "numChildren": 1
@@ -3808,7 +5444,7 @@
       "id": "4709830/4YEN9AK5",
       "type": "article-journal",
       "abstract": "The massive amounts of digitized historical documents acquired over the last decades naturally lend themselves to automatic processing and exploration. Research work seeking to automatically process facsimiles and extract information thereby are multiplying with, as a first essential step, document layout analysis. If the identification and categorization of segments of interest in document images have seen significant progress over the last years thanks to deep learning techniques, many challenges remain with, among others, the use of finer-grained segmentation typologies and the consideration of complex, heterogeneous documents such as historical newspapers. Besides, most approaches consider visual features only, ignoring textual signal. In this context, we introduce a multimodal approach for the semantic segmentation of historical newspapers that combines visual and textual features. Based on a series of experiments on diachronic Swiss and Luxembourgish newspapers, we investigate, among others, the predictive power of visual and textual features and their capacity to generalize across time and sources. Results show consistent improvement of multimodal models in comparison to a strong visual baseline, as well as better robustness to high material variance.",
-      "citation-key": "Barman2021",
+      "citation-key": "barman_combining_2021",
       "container-title": "ArXiv.org",
       "DOI": "10.5281/zenodo.3706863",
       "ISSN": "2331-8422",
@@ -3864,7 +5500,7 @@
   },
   {
     "key": "N25S5SFC",
-    "version": 12550,
+    "version": 17007,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -3904,17 +5540,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2022-12-31",
       "numChildren": 1
@@ -3923,7 +5548,7 @@
       "id": "4709830/N25S5SFC",
       "type": "chapter",
       "abstract": "Digitised Historical Newspapers: A Changing Research Landscape was published in Digitised Newspapers – A New Eldorado for Historians? on page 1.",
-      "citation-key": "Ehrmann2022b",
+      "citation-key": "ehrmann_digitised_2022",
       "container-title": "Digitised Historical Newspapers: A Changing Research Landscape",
       "DOI": "10.1515/9783110729214-001",
       "ISBN": "978-3-11-072921-4",
@@ -3972,7 +5597,7 @@
   },
   {
     "key": "G9MHFGC7",
-    "version": 11046,
+    "version": 17006,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -4012,17 +5637,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Makarov and Clematide",
       "parsedDate": "2018-08",
       "numChildren": 1
@@ -4031,7 +5645,7 @@
       "id": "4709830/G9MHFGC7",
       "type": "paper-conference",
       "abstract": "We present a neural transition-based model that uses a simple set of edit actions (copy, delete, insert) for morphological transduction tasks such as inflection generation, lemmatization, and reinflection. In a large-scale evaluation on four datasets and dozens of languages, our approach consistently outperforms state-of-the-art systems on low and medium training-set sizes and is competitive in the high-resource setting. Learning to apply a generic copy action enables our approach to generalize quickly from a few data points. We successfully leverage minimum risk training to compensate for the weaknesses of MLE parameter learning and neutralize the negative effects of training a pipeline with a separate character aligner.",
-      "citation-key": "Makarov2018b",
+      "citation-key": "makarov_neural_2018",
       "container-title": "Proceedings of the 27th International Conference on Computational Linguistics",
       "event-title": "COLING 2018",
       "page": "83–93",
@@ -4085,7 +5699,7 @@
   },
   {
     "key": "BWL4R376",
-    "version": 12552,
+    "version": 17005,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -4125,17 +5739,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2022",
       "numChildren": 1
@@ -4144,7 +5747,7 @@
       "id": "4709830/BWL4R376",
       "type": "paper-conference",
       "abstract": "This paper presents an overview of the second edition of HIPE (Identifying Historical People, Places and other Entities), a shared task on named entity recognition and linking in multilingual historical documents. Following the success of the first CLEF-HIPE-2020 evaluation lab, HIPE-2022 confronts systems with the challenges of dealing with more languages, learning domain-specific entities, and adapting to diverse annotation tag sets. This shared task is part of the ongoing efforts of the natural language processing and digital humanities communities to adapt and develop appropriate technologies to efficiently retrieve and explore information from historical texts. On such material, however, named entity processing techniques face the challenges of domain heterogeneity, input noisiness, dynamics of language, and lack of resources. In this context, the main objective of HIPE-2022, run as an evaluation lab of the CLEF 2022 conference, is to gain new insights into the <em>transferability</em> of named entity processing approaches across languages, time periods, document types, and annotation tag sets. Tasks, corpora, and results of participating teams are presented. Compared to the condensed overview, this paper contains more refined statistics on the datasets, a break down of the results per type of entity, and a discussion of the 'challenges' proposed in the shared task",
-      "citation-key": "Ehrmann2022c",
+      "citation-key": "ehrmann_extended_2022",
       "container-title": "Proceedings of the Working Notes of CLEF 2022 - Conference and Labs of the Evaluation Forum",
       "DOI": "10.5281/zenodo.6979577",
       "ISBN": "978-3-031-13642-9",
@@ -4187,7 +5790,7 @@
   },
   {
     "key": "WSGELTN2",
-    "version": 12556,
+    "version": 17035,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -4227,6 +5830,17 @@
           }
         }
       },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
       "creatorSummary": "Düring et al.",
       "parsedDate": "2023",
       "numChildren": 2
@@ -4235,7 +5849,7 @@
       "id": "4709830/WSGELTN2",
       "type": "article-journal",
       "abstract": "Text Reuse reveals meaningful reiterations of text in large corpora. Humanities researchers use text reuse to study e.g. the posterior reception of influential texts, and to reveal evolving publication practices of historical media. This research is often supported by interactive visualisations which highlight relations and differences between text segments. In this paper, we build on earlier work in this domain. We present impresso Text Reuse at Scale, the to our knowledge first interface which integrates text reuse data with other forms of semantic enrichment to enable a versatile and scalable exploration of intertextual relations in historical newspaper corpora. The Text Reuse at Scale interface was developed as part of the impresso project and combines powerful search and filter operations with close and distant reading perspectives. We integrate text reuse data with enrichments derived from topic modeling, named entity recognition and classification, language and document type detection as well as a rich set of newspaper metadata. We report on historical research objectives and common user tasks for the analysis of historical text reuse data and present the prototype interface together with the results of a user evaluation.",
-      "citation-key": "Düring2023",
+      "citation-key": "düring_impresso_2023h",
       "container-title": "Frontiers in Big Data",
       "DOI": "10.3389/fdata.2023.1249469",
       "ISSN": "2624-909X",
@@ -4304,7 +5918,7 @@
   },
   {
     "key": "AGG8AQIJ",
-    "version": 12545,
+    "version": 16830,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -4344,17 +5958,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Romanello et al.",
       "parsedDate": "2020",
       "numChildren": 3
@@ -4363,7 +5966,7 @@
       "id": "4709830/AGG8AQIJ",
       "type": "paper-conference",
       "abstract": "The decades-long efforts of libraries and transnational bodies to digitize historical newspapers holdings has yielded large-scale, machine readable collections of digitized newspapers at regional, national and international levels [1,2]. If the value of historical newspapers as sources for research in both academic and non-academic contexts was recognized long before, this “digital turn” has contributed to a new momentum on several fronts, from automatic content processing to exploration interfaces and critical framework for digital newspaper scholarship [3]. Beside the multiplication of individual works, hackathons and evaluation campaigns, several large consortia projects proposing to apply computational methods to digitized newspapers at scale have recently emerged (e.g. Oceanic Exchanges, NewsEye, Living with Machines).",
-      "citation-key": "Romanello2020",
+      "citation-key": "romanello_impresso_2020",
       "container-title": "EuropeanaTech insights",
       "note": "https://www.semanticscholar.org/paper/The-impresso-system-architecture-in-a-nutshell-Romanello-Ehrmann/28bfc855527a1cb6dcaade90f7aac50772f00667",
       "title": "The impresso system architecture in a nutshell",
@@ -4568,8 +6171,174 @@
     }
   },
   {
+    "key": "473HYAPF",
+    "version": 17009,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/473HYAPF",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/473HYAPF",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/XDFESVWM",
+        "type": "application/json",
+        "attachmentType": "application/pdf",
+        "attachmentSize": 55214
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Bunout et al.",
+      "parsedDate": "2023",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/473HYAPF",
+      "type": "book",
+      "abstract": "The application of digital technologies to historical newspapers has changed the research landscape historians were used to. An Eldorado? Despite undeniable advantages, the new digital affordance of historical newspapers also transforms research practices and confronts historians with new challenges. Drawing on a growing community of practices, the impresso project invited scholars experienced with digitised newspaper collections with the aim of encouraging a discussion on heuristics, source criticism and interpretation of digitized newspapers.\n\nThis volume provides a snapshot of current research on the subject and offers three perspectives: how digitisation is transforming access to and exploration of historical newspaper collections; how automatic content processing allows for the creation of new layers of information; and, finally, what analyses this enhanced material opens up.\n\n‘impresso - Media Monitoring of the Past’ is an interdisciplinary research project that applies text mining tools to digitised historical newspapers and integrates the resulting data into historical research workflows by means of a newly developed user interface. The question of how best to adapt text mining tools and their use by humanities researchers is at the heart of the impresso enterprise.",
+      "citation-key": "bunout_digitized_2023",
+      "collection-title": "Studies in Digital History and Hermeneutics",
+      "ISBN": "978-3-11-072921-4",
+      "license": "Open Access (free)",
+      "note": "tex.ids= _digitised_2022, bunout_digitized_2022\nDOI: doi:10.1515/9783110729214",
+      "number-of-pages": "439",
+      "publisher": "De Gruyter Oldenbourg",
+      "publisher-place": "Berlin, Germany",
+      "title": "Digitized Newspapers - A New Eldorado for Historians? Reflections on tools, methods and epistemology",
+      "URL": "https://doi.org/10.1515/9783110729214",
+      "editor": [
+        {
+          "family": "Bunout",
+          "given": "Estelle"
+        },
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Clavert",
+          "given": "Frédéric"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            5
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "AVEPXMPI",
+    "version": 17004,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/AVEPXMPI",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/AVEPXMPI",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Ehrmann et al.",
+      "parsedDate": "2020",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/AVEPXMPI",
+      "type": "book",
+      "citation-key": "ehrmann_clef_2020",
+      "note": "tex.referencetype: proceedings",
+      "title": "CLEF 2020 Working Notes -  HIPE 2020 Workshop - Identifying Historical People, Places and other Entities",
+      "URL": "https://ceur-ws.org/Vol-2696/",
+      "editor": [
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Romanello",
+          "given": "Matteo"
+        },
+        {
+          "family": "Flückiger",
+          "given": "Alex"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2020
+          ]
+        ]
+      }
+    }
+  },
+  {
     "key": "VUHKIN82",
-    "version": 12551,
+    "version": 17003,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -4603,17 +6372,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Andréys et al.",
       "parsedDate": "2022",
       "numChildren": 0
@@ -4621,7 +6379,7 @@
     "csljson": {
       "id": "4709830/VUHKIN82",
       "type": "chapter",
-      "citation-key": "Andréys2022",
+      "citation-key": "andréys_introduction_2022",
       "container-title": "La presse et ses images - die presse un ihre bilder. Sources, réseaux, imaginaires, méthodes",
       "publisher": "Peter Lang Verlag",
       "publisher-place": "Berlin, Germany",
@@ -4664,194 +6422,6 @@
         "date-parts": [
           [
             2022
-          ]
-        ]
-      }
-    }
-  },
-  {
-    "key": "AVEPXMPI",
-    "version": 12548,
-    "library": {
-      "type": "group",
-      "id": 1486708,
-      "name": "Impresso",
-      "links": {
-        "alternate": {
-          "href": "https://www.zotero.org/groups/1486708",
-          "type": "text/html"
-        }
-      }
-    },
-    "links": {
-      "self": {
-        "href": "https://api.zotero.org/groups/1486708/items/AVEPXMPI",
-        "type": "application/json"
-      },
-      "alternate": {
-        "href": "https://www.zotero.org/groups/1486708/items/AVEPXMPI",
-        "type": "text/html"
-      }
-    },
-    "meta": {
-      "createdByUser": {
-        "id": 4214855,
-        "username": "maudehrmann",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/maudehrmann",
-            "type": "text/html"
-          }
-        }
-      },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
-      "creatorSummary": "Ehrmann et al.",
-      "parsedDate": "2020",
-      "numChildren": 0
-    },
-    "csljson": {
-      "id": "4709830/AVEPXMPI",
-      "type": "book",
-      "citation-key": "Ehrmann2020g",
-      "note": "tex.referencetype: proceedings",
-      "title": "CLEF 2020 Working Notes -  HIPE 2020 Workshop - Identifying Historical People, Places and other Entities",
-      "URL": "https://ceur-ws.org/Vol-2696/",
-      "editor": [
-        {
-          "family": "Ehrmann",
-          "given": "Maud"
-        },
-        {
-          "family": "Romanello",
-          "given": "Matteo"
-        },
-        {
-          "family": "Flückiger",
-          "given": "Alex"
-        },
-        {
-          "family": "Clematide",
-          "given": "Simon"
-        }
-      ],
-      "issued": {
-        "date-parts": [
-          [
-            2020
-          ]
-        ]
-      }
-    }
-  },
-  {
-    "key": "473HYAPF",
-    "version": 12537,
-    "library": {
-      "type": "group",
-      "id": 1486708,
-      "name": "Impresso",
-      "links": {
-        "alternate": {
-          "href": "https://www.zotero.org/groups/1486708",
-          "type": "text/html"
-        }
-      }
-    },
-    "links": {
-      "self": {
-        "href": "https://api.zotero.org/groups/1486708/items/473HYAPF",
-        "type": "application/json"
-      },
-      "alternate": {
-        "href": "https://www.zotero.org/groups/1486708/items/473HYAPF",
-        "type": "text/html"
-      },
-      "attachment": {
-        "href": "https://api.zotero.org/groups/1486708/items/XDFESVWM",
-        "type": "application/json",
-        "attachmentType": "application/pdf",
-        "attachmentSize": 55214
-      }
-    },
-    "meta": {
-      "createdByUser": {
-        "id": 4214855,
-        "username": "maudehrmann",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/maudehrmann",
-            "type": "text/html"
-          }
-        }
-      },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
-      "creatorSummary": "Bunout et al.",
-      "parsedDate": "2023",
-      "numChildren": 1
-    },
-    "csljson": {
-      "id": "4709830/473HYAPF",
-      "type": "book",
-      "abstract": "The application of digital technologies to historical newspapers has changed the research landscape historians were used to. An Eldorado? Despite undeniable advantages, the new digital affordance of historical newspapers also transforms research practices and confronts historians with new challenges. Drawing on a growing community of practices, the impresso project invited scholars experienced with digitised newspaper collections with the aim of encouraging a discussion on heuristics, source criticism and interpretation of digitized newspapers.\n\nThis volume provides a snapshot of current research on the subject and offers three perspectives: how digitisation is transforming access to and exploration of historical newspaper collections; how automatic content processing allows for the creation of new layers of information; and, finally, what analyses this enhanced material opens up.\n\n‘impresso - Media Monitoring of the Past’ is an interdisciplinary research project that applies text mining tools to digitised historical newspapers and integrates the resulting data into historical research workflows by means of a newly developed user interface. The question of how best to adapt text mining tools and their use by humanities researchers is at the heart of the impresso enterprise.",
-      "citation-key": "Bunout2023",
-      "collection-title": "Studies in Digital History and Hermeneutics",
-      "ISBN": "978-3-11-072921-4",
-      "license": "Open Access (free)",
-      "note": "tex.ids= _digitised_2022, bunout_digitized_2022\nDOI: doi:10.1515/9783110729214",
-      "number-of-pages": "439",
-      "publisher": "De Gruyter Oldenbourg",
-      "publisher-place": "Berlin, Germany",
-      "title": "Digitized Newspapers - A New Eldorado for Historians? Reflections on tools, methods and epistemology",
-      "URL": "https://doi.org/10.1515/9783110729214",
-      "editor": [
-        {
-          "family": "Bunout",
-          "given": "Estelle"
-        },
-        {
-          "family": "Ehrmann",
-          "given": "Maud"
-        },
-        {
-          "family": "Clavert",
-          "given": "Frédéric"
-        }
-      ],
-      "accessed": {
-        "date-parts": [
-          [
-            2023,
-            12,
-            5
-          ]
-        ]
-      },
-      "issued": {
-        "date-parts": [
-          [
-            2023
           ]
         ]
       }
@@ -4945,7 +6515,7 @@
   },
   {
     "key": "DQ7K4B2I",
-    "version": 11040,
+    "version": 16998,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -4980,12 +6550,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -4998,7 +6568,7 @@
       "id": "4709830/DQ7K4B2I",
       "type": "thesis",
       "abstract": "Since their beginnings in the 1830s and 1840s, news agencies have played an important role in the national and international news market, aiming to deliver news as fast and as reliable as possible. While we know that newspapers have been using agency content for a long time to produce their stories, the amount to which the agencies shape our news often remains unclear. Although researchers have already addressed this question, recently by using computational methods to assess the influence of news agencies at present, large-scale studies on the role of news agencies in the past continue to be rare. This thesis aims to bridge this gap by detecting news agencies in a large corpus of Swiss and Luxembourgish newspaper articles (the impresso corpus) for the years 1840-2000 using deep learning methods. For this, we first build and annotate a multilingual dataset with news agency mentions, which we then use to train and evaluate several BERT-based agency detection and classification models. Based on these experiments, we choose two models (for French and German) for the inference on the impresso corpus. Results show that ca. 10% of the articles explicitly reference news agencies, with the greatest share of agency content after 1940, although systematic citation of agencies already started slowly in the 1910s. Differences in the usage of agency content across time, countries and languages as well as between newspapers reveal a complex network of news flows, whose exploration provides many opportunities for future work",
-      "citation-key": "Marxen2023a",
+      "citation-key": "marxen_where_2023",
       "genre": "MA thesis",
       "number-of-pages": "114",
       "publisher": "École Polytechnique Fédérale de Lausanne",
@@ -5027,7 +6597,7 @@
   },
   {
     "key": "JUFAJUJE",
-    "version": 11045,
+    "version": 17017,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -5067,17 +6637,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Düring et al.",
       "parsedDate": "2021-09",
       "numChildren": 2
@@ -5086,7 +6645,7 @@
       "id": "4709830/JUFAJUJE",
       "type": "article-journal",
       "abstract": "The automated enrichment of mass-digitised document collections using techniques such as text mining is becoming increasingly popular. Enriched collections offer new opportunities for interface design to allow data-driven and visualisation-based search, exploration and interpretation. Most such interfaces integrate close and distant reading and represent semantic, spatial, social or temporal relations, but often lack contrastive views. Inspect and Compare (I&C) contributes to the current state of the art in interface design for historical newspapers with highly versatile side-by-side comparisons of query results and curated article sets based on metadata and semantic enrichments. I&C takes search queries and pre-curated article sets as inputs and allows comparisons based on the distributions of newspaper titles, publication dates and automatically generated enrichments, such as language, article types, topics and named entities. Contrastive views of such data reveal patterns, help humanities scholars to improve search strategies and to facilitate a critical assessment of the overall data quality. I&C is part of the impresso interface for the exploration of digitised and semantically enriched historical newspapers.",
-      "citation-key": "During2021",
+      "citation-key": "düring_impresso_2021",
       "container-title": "Information",
       "DOI": "10.3390/info12090348",
       "ISSN": "2078-2489",
@@ -5139,7 +6698,7 @@
   },
   {
     "key": "XVF3KVPP",
-    "version": 12593,
+    "version": 17051,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -5179,17 +6738,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2023",
       "numChildren": 3
@@ -5197,7 +6745,7 @@
     "csljson": {
       "id": "4709830/XVF3KVPP",
       "type": "article-journal",
-      "citation-key": "Ehrmann2023",
+      "citation-key": "ehrmann_computational_2023",
       "container-title": "Dagstuhl Reports",
       "DOI": "10.4230/DagRep.12.7.112",
       "ISSN": "2192-5283",
@@ -5265,7 +6813,7 @@
   },
   {
     "key": "BAWRK9PX",
-    "version": 10853,
+    "version": 16997,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -5306,12 +6854,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -5324,7 +6872,7 @@
       "id": "4709830/BAWRK9PX",
       "type": "manuscript",
       "abstract": "Transparent Generosity. Introducing the impresso interface for the exploration of semantically enriched historical newspapers Semantically enriched historical newspapers offer a multitude of opportunities for data-driven analysis. In this paper we introduce the impresso interface which integrates several types of semantic enrichments and data visualisation and thereby supports new exploratory workflows and the critical assessment of largescale digitised source collections. The interface targets historians and integrates search, filtering, comparison, and recommendation based on automatically detected topics, linked named entities, text reuse, n-grams, image similarity, language, and OCR quality. We introduce the theoretical principles which guided interface development and reflect on the user requirements gathering process together with a case-study driven exemplification of novel workflows facilitated by the interface. We conclude with an overview of accompanying educational materials and discuss a user evaluation and usage statistics.",
-      "citation-key": "During2022",
+      "citation-key": "düring_transparent_2022",
       "source": "HAL Archives Ouvertes",
       "title": "Transparent Generosity. Introducing the impresso interface for the exploration of semantically enriched historical newspapers",
       "URL": "https://hal.science/hal-04154431",
@@ -5363,7 +6911,7 @@
   },
   {
     "key": "XMS6HQST",
-    "version": 12547,
+    "version": 17011,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -5403,17 +6951,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2020",
       "numChildren": 2
@@ -5422,7 +6959,7 @@
       "id": "4709830/XMS6HQST",
       "type": "paper-conference",
       "abstract": "This paper presents an overview of the first edition of HIPE (Identifying Historical People, Places and other Entities), a pioneering shared task dedicated to the evaluation of named entity processing on historical newspapers in French, German and English. Since its introduction some twenty years ago, named entity (NE) processing has become an essential component of virtually any text mining application and has undergone major changes. Recently, two main trends characterise its developments: the adoption of deep learning architectures and the consideration of textual material originating from historical and cultural heritage collections. While the former opens up new opportunities, the latter introduces new challenges with heterogeneous, historical and noisy inputs. In this context, the objective of HIPE, run as part of the CLEF 2020 conference, is threefold: strengthening the robustness of existing approaches on non-standard inputs, enabling performance comparison of NE processing on historical texts, and, in the long run, fostering efficient semantic indexing of historical documents. Tasks, corpora, and results of 13 participating teams are presented.",
-      "citation-key": "Ehrmann2020i",
+      "citation-key": "ehrmann_overview_2020b",
       "collection-number": "12260",
       "collection-title": "Lecture Notes in Computer Science",
       "container-title": "Experimental IR Meets Multilinguality, Multimodality, and Interaction",
@@ -5508,7 +7045,7 @@
   },
   {
     "key": "KABGVSJJ",
-    "version": 12450,
+    "version": 16996,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -5543,12 +7080,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -5561,7 +7098,7 @@
       "id": "4709830/KABGVSJJ",
       "type": "paper-conference",
       "abstract": "Historical newspapers are of interest to many humanities scholars as sources of information and language closely tied to a particular time, social context and place. Digitised newspapers are also of interest to many data-driven researchers who seek large bodies of text on which they can try new methods and tools. Recently, large consortia projects applying data science and computational methods to historical newspapers at scale have emerged, including NewsEye, <i>impresso</i>, Oceanic Exchanges and Living with Machines. This multi-paper panel draws on the work of a range of interdisciplinary newspaper-based digital humanities and/or data science projects, alongside 'provocations' from two senior scholars who will provide context for current ambitions. As a unique opportunity for stakeholders to engage in dialogue, for the DH2019 community to ask their own questions of newspaper-based projects, and for researchers to map methodological similarities between projects, it aims to have a significant impact on the field.",
-      "citation-key": "Ridge2019a",
+      "citation-key": "ridge_present_2019",
       "container-title": "DH 2019 Book of Abstracts",
       "DOI": "https://infoscience.epfl.ch/handle/20.500.14299/162024",
       "event-title": "Digital Humanities Conference",
@@ -5608,7 +7145,7 @@
   },
   {
     "key": "IM4M6KYN",
-    "version": 12478,
+    "version": 16994,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -5648,17 +7185,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2020",
       "numChildren": 4
@@ -5666,11 +7192,11 @@
     "csljson": {
       "id": "4709830/IM4M6KYN",
       "type": "paper-conference",
-      "citation-key": "Ehrmann2020c",
+      "citation-key": "ehrmann_extended_2020a",
       "container-title": "Working Notes of CLEF 2020 - Conference and Labs of the Evaluation Forum",
       "DOI": "10.5281/zenodo.4117566",
       "event-title": "CLEF-HIPE-2020 Workshop",
-      "note": "number: 2696\ntex.ids= ehrmann2020extended, ehrmann_extended_2020a",
+      "note": "number: 2696\ntex.ids= ehrmann2020extended",
       "page": "38",
       "publisher": "CEUR-WS",
       "publisher-place": "Thessaloniki, Greece",
@@ -5724,7 +7250,7 @@
   },
   {
     "key": "H8GJ2IVK",
-    "version": 12568,
+    "version": 16834,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -5764,17 +7290,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2020-05",
       "numChildren": 4
@@ -5783,7 +7298,7 @@
       "id": "4709830/H8GJ2IVK",
       "type": "paper-conference",
       "abstract": "Following decades of massive digitization, an unprecedented amount of historical document facsimiles can now be retrieved and accessed via cultural heritage online portals. If this represents a huge step forward in terms of preservation and accessibility, the next fundamental challenge– and real promise of digitization– is to exploit the contents of these digital assets, and therefore to adapt and develop appropriate language technologies to search and retrieve information from this `Big Data of the Past'. Yet, the application of text processing tools on historical documents in general, and historical newspapers in particular, poses new challenges, and crucially requires appropriate language resources. In this context, this paper presents a collection of historical newspaper data sets composed of text and image resources, curated and published within the context of the `impresso - Media Monitoring of the Past' project. With corpora, benchmarks, semantic annotations and language models in French, German and Luxembourgish covering ca. 200 years, the objective of the impresso resource collection is to contribute to historical language resources, and thereby strengthen the robustness of approaches to non-standard inputs and foster efficient processing of historical documents.",
-      "citation-key": "Ehrmann2020f",
+      "citation-key": "ehrmann_language_2020",
       "container-title": "Proceedings of the Twelfth Language Resources and Evaluation Conference",
       "event-title": "LREC 2020",
       "ISBN": "979-10-95546-34-4",
@@ -5898,7 +7413,7 @@
   },
   {
     "key": "R8ZSQ7XU",
-    "version": 11045,
+    "version": 16832,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -5938,17 +7453,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ströbel et al.",
       "parsedDate": "2020-05",
       "numChildren": 3
@@ -5957,7 +7461,7 @@
       "id": "4709830/R8ZSQ7XU",
       "type": "paper-conference",
       "abstract": "Recent advances in Optical Character Recognition (OCR) and Handwritten Text Recognition (HTR) have led to more accurate textrecognition of historical documents. The Digital Humanities heavily profit from these developments, but they still struggle whenchoosing from the plethora of OCR systems available on the one hand and when defining workflows for their projects on the other hand. In this work, we present our approach to build a ground truth for a historical German-language newspaper published in black letter. Wealso report how we used it to systematically evaluate the performance of different OCR engines. Additionally, we used this ground truthto make an informed estimate as to how much data is necessary to achieve high-quality OCR results. The outcomes of our experimentsshow that HTR architectures can successfully recognise black letter text and that a ground truth size of 50 newspaper pages suffices toachieve good OCR accuracy. Moreover, our models perform equally well on data they have not seen during training, which means thatadditional manual correction for diverging data is superfluous.",
-      "citation-key": "Strobel2020",
+      "citation-key": "ströbel_how_2020",
       "container-title": "Proceedings of the Twelfth Language Resources and Evaluation Conference",
       "event-title": "LREC 2020",
       "ISBN": "979-10-95546-34-4",
@@ -6064,7 +7568,7 @@
   },
   {
     "key": "HN9H64G2",
-    "version": 11024,
+    "version": 16991,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6104,12 +7608,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -6121,7 +7625,7 @@
     "csljson": {
       "id": "4709830/HN9H64G2",
       "type": "article-journal",
-      "citation-key": "Romanello2020a",
+      "citation-key": "romanello_detecting_2020",
       "container-title": "The Programming Historian",
       "DOI": "10.46430/phen0092",
       "title": "Detecting Text Reuse with Passim",
@@ -6147,7 +7651,7 @@
   },
   {
     "key": "PAD5RVDA",
-    "version": 11029,
+    "version": 16992,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6187,17 +7691,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Makarov and Clematide",
       "parsedDate": "2020-07",
       "numChildren": 1
@@ -6206,7 +7699,7 @@
       "id": "4709830/PAD5RVDA",
       "type": "paper-conference",
       "abstract": "Historical text normalization, the task of mapping historical word forms to their modern counterparts, has recently attracted a lot of interest (Bollmann, 2019; Tang et al., 2018; Lusetti et al., 2018; Bollmann et al., 2018;Robertson and Goldwater, 2018; Bollmannet al., 2017; Korchagina, 2017). Yet, virtually all approaches suffer from the two limitations: 1) They consider a fully supervised setup, often with impractically large manually normalized datasets; 2) Normalization happens on words in isolation. By utilizing a simple generative normalization model and obtaining powerful contextualization from the target-side language model, we train accurate models with unlabeled historical data. In realistic training scenarios, our approach often leads to reduction in manually normalized data at the same accuracy levels.",
-      "citation-key": "Makarov2020a",
+      "citation-key": "makarov_semisupervised_2020a",
       "container-title": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
       "DOI": "10.18653/v1/2020.acl-main.650",
       "event-title": "ACL 2020",
@@ -6248,7 +7741,7 @@
   },
   {
     "key": "9K6RPD2K",
-    "version": 12488,
+    "version": 16990,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6289,12 +7782,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -6307,13 +7800,13 @@
       "id": "4709830/9K6RPD2K",
       "type": "paper-conference",
       "abstract": "Since its introduction some twenty years ago, named entity (NE) processing has become an essential component of virtually any text mining application and has undergone major changes. Recently, two main trends characterise its developments: the adoption of deep learning architectures and the consideration of textual material originating from historical and cultural heritage collections. While the former opens up new opportunities, the latter introduces new challenges with heterogeneous, historical and noisy inputs. If NE processing tools are increasingly being used in the context of historical documents, performance values are below the ones on contemporary data and are hardly comparable. In this context, this paper introduces the CLEF 2020 Evaluation Lab HIPE (Identifying Historical People, Places and other Entities) on named entity recognition and linking on diachronic historical newspaper material in French, German and English. Our objective is threefold: strengthening the robustness of existing approaches on non-standard inputs, enabling performance comparison of NE processing on historical texts, and, in the long run, fostering efficient semantic indexing of historical documents in order to support scholarship on digital cultural heritage collections.",
-      "citation-key": "Ehrmann2020h",
+      "citation-key": "ehrmann_introducing_2020a",
       "collection-title": "Lecture Notes in Computer Science",
       "container-title": "Advances in Information Retrieval",
       "DOI": "10.1007/978-3-030-45442-5_68",
       "ISBN": "978-3-030-45442-5",
       "language": "en",
-      "note": "tex.ids= 10.1007/978-3-030-45442-5_68, ehrmann2020introducing, ehrmann_introducing_2020a\ntex.bibsource: dblp computer science bibliography, https://dblp.org\ntex.biburl: https://dblp.org/rec/conf/ecir/EhrmannRBC20.bib\ntex.timestamp: Thu, 14 May 2020 10:17:16 +0200",
+      "note": "tex.bibsource: dblp computer science bibliography, https://dblp.org\ntex.biburl: https://dblp.org/rec/conf/ecir/EhrmannRBC20.bib\ntex.timestamp: Thu, 14 May 2020 10:17:16 +0200\ntex.ids= 10.1007/978-3-030-45442-5_68, ehrmann2020introducing",
       "page": "524-532",
       "publisher": "Springer International Publishing",
       "publisher-place": "Cham",
@@ -6380,7 +7873,7 @@
   },
   {
     "key": "2AZ5KLJV",
-    "version": 12452,
+    "version": 16993,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6420,17 +7913,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ridge et al.",
       "parsedDate": "2019",
       "numChildren": 2
@@ -6438,7 +7920,7 @@
     "csljson": {
       "id": "4709830/2AZ5KLJV",
       "type": "paper-conference",
-      "citation-key": "Ridge2019",
+      "citation-key": "ridge_present_2019a",
       "container-title": "DH 2019 book of abstracts",
       "event-title": "Digital Humanities Conference",
       "language": "English",
@@ -6483,7 +7965,7 @@
   },
   {
     "key": "BDZBZD2L",
-    "version": 11044,
+    "version": 17013,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6523,17 +8005,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Makarov and Clematide",
       "parsedDate": "2018-10",
       "numChildren": 1
@@ -6541,7 +8012,7 @@
     "csljson": {
       "id": "4709830/BDZBZD2L",
       "type": "paper-conference",
-      "citation-key": "Makarov2018",
+      "citation-key": "makarov_uzh_2018",
       "container-title": "Proceedings of the CoNLL–SIGMORPHON 2018 Shared Task: Universal Morphological Reinflection",
       "DOI": "10.18653/v1/K18-3008",
       "event-title": "CoNLL 2018",
@@ -6592,7 +8063,7 @@
   },
   {
     "key": "NGB38SGY",
-    "version": 10888,
+    "version": 16829,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6633,12 +8104,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -6651,7 +8122,7 @@
       "id": "4709830/NGB38SGY",
       "type": "article-journal",
       "abstract": "Crowdsourcing approaches for post-correction of OCR output (Optical Character Recognition) have been successfully applied to several historical text collections. We report on our crowd-correction platform Kokos, which we built to improve the OCR quality of the digitized yearbooks of the Swiss Alpine Club (SAC) from the 19th century. This multilingual heritage corpus consists of Alpine texts mainly written in German and French, all typeset in Antiqua font. Finding and engaging volunteers for correcting large amounts of pages into high quality text requires a carefully designed user interface, an easy-to-use workﬂow, and continuous eﬀorts for keeping the participants motivated. More than 180,000 characters on about 21,000 pages were corrected by volunteers in about 7 months, achieving an OCR ground truth with a systematically evaluated accuracy of 99.7 % on the word level. The crowdsourced OCR ground truth and the corresponding original OCR recognition results from Abbyy FineReader for each page are available as a resource for machine learning and evaluation. Additionally, the scanned images (300 dpi) of all pages are included to enable tests with other OCR software.",
-      "citation-key": "clematideCrowdsourcingOCRGround2018",
+      "citation-key": "clematide_crowdsourcing_2018",
       "container-title": "Journal for Language Technology and Computational Linguistics (JLCL)",
       "ISSN": "0175-1336",
       "issue": "1",
@@ -6686,7 +8157,7 @@
   },
   {
     "key": "35IDQ6TW",
-    "version": 11751,
+    "version": 16995,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6789,7 +8260,7 @@
   },
   {
     "key": "2CU386W4",
-    "version": 12456,
+    "version": 16986,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6830,12 +8301,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -6848,7 +8319,7 @@
       "id": "4709830/2CU386W4",
       "type": "paper-conference",
       "abstract": "After decades of large-scale digitization, many historical newspaper collections are just one click away via online portals developed and supported by various public or private stakeholders. Initially offering access to full text search and facsimiles visualization only, historic newspaper user interfaces are increasingly integrating advanced exploration features based on the application of text mining tools to digitized sources. As gateways to enriched material, such interfaces are however not neutral and play a fundamental role in how users perceive historical sources, understand potential biases of upstream processes and benefit from the opportunities of datafication. What features can be found in current interfaces, and to what degree do interfaces adopt novel technologies? This paper presents a survey of interfaces for digitized historical newspapers with the aim of mapping the current state of the art and identifying recent trends with regard to content presentation, enrichment and user interaction. We devised 6 interface assessment criteria and reviewed twenty-four interfaces based on ca. 140 predefined features.",
-      "citation-key": "Ehrmann2019",
+      "citation-key": "ehrmann_historical_2019",
       "event-title": "IFLA WLIC 2019  - Libraries: dialogue for change",
       "language": "en",
       "note": "tex.ids= Ehrmann:270246, ehrmann_historical_2017, ehrmann_historical_2019a",
@@ -6884,7 +8355,7 @@
   },
   {
     "key": "G4TK26AY",
-    "version": 10899,
+    "version": 16975,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -6924,12 +8395,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -6940,7 +8411,7 @@
     "csljson": {
       "id": "4709830/G4TK26AY",
       "type": "chapter",
-      "citation-key": "Bunout",
+      "citation-key": "bunout_digitisation_",
       "container-title": "From the archival to the digital turn · Ranke.2",
       "title": "The digitisation of newspapers: how to turn a page",
       "URL": "https://ranke2.uni.lu/u/archival-digital-turn/",

@@ -1,7 +1,7 @@
 [
   {
     "key": "J4U8P6MT",
-    "version": 11126,
+    "version": 16959,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -36,12 +36,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -53,7 +53,7 @@
     "csljson": {
       "id": "4709830/J4U8P6MT",
       "type": "post-weblog",
-      "citation-key": "Parker2025",
+      "citation-key": "parker_cours_2025",
       "container-title": "Actualités Collège des humanités | CDH",
       "title": "Un cours EPFL-UNIL qui retrace l'histoire de la presse",
       "URL": "https://actu.epfl.ch/news/un-cours-epfl-unil-qui-retrace-l-histoire-de-la-pr/",
@@ -76,7 +76,7 @@
   },
   {
     "key": "8WAZF3BP",
-    "version": 11121,
+    "version": 16953,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -111,12 +111,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -128,7 +128,7 @@
     "csljson": {
       "id": "4709830/8WAZF3BP",
       "type": "post-weblog",
-      "citation-key": "Natale2024",
+      "citation-key": "natale_vous_2024",
       "container-title": "Infoclio",
       "title": "Vous prendrez bien un Impresso Doppio ?",
       "URL": "https://www.infoclio.ch/en/vous-prendrez-bien-un-impresso-doppio",
@@ -151,7 +151,7 @@
   },
   {
     "key": "Y8AA8KLK",
-    "version": 11069,
+    "version": 16942,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -191,12 +191,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -206,7 +206,7 @@
     "csljson": {
       "id": "4709830/Y8AA8KLK",
       "type": "webpage",
-      "citation-key": "zotero-10117",
+      "citation-key": "_magazine_",
       "container-title": "EPFL",
       "language": "fr-FR",
       "title": "Magazine H",
@@ -224,7 +224,7 @@
   },
   {
     "key": "9NJURG23",
-    "version": 11066,
+    "version": 16941,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -264,12 +264,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -281,7 +281,7 @@
       "id": "4709830/9NJURG23",
       "type": "webpage",
       "abstract": "Impresso Media Monitoring of the Past - Beyond Borders: Connecting Historical Newspapers and Radio - Impresso Doppio pour les intimes - est le second volet d’un projet interdisciplinaire financé par le FNS visant constituer, enrichir, et donner accès à un important corpus de journaux et d’archives radiophoniques numérisés.",
-      "citation-key": "Natale",
+      "citation-key": "natale_vous_",
       "container-title": "infoclio.ch",
       "language": "en",
       "shortTitle": "Vous prendrez bien un Impresso Doppio ?",
@@ -307,7 +307,7 @@
   },
   {
     "key": "CTG4FBAX",
-    "version": 10893,
+    "version": 16931,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -347,12 +347,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -364,7 +364,7 @@
       "id": "4709830/CTG4FBAX",
       "type": "webpage",
       "abstract": "The Luxembourg Centre for Contemporary and Digital History (C2DH) has announced a collaborative project with other institutions “Impresso: Media monit...",
-      "citation-key": "chronicle.luC2DHCollaborativeProject",
+      "citation-key": "chronicle.lu_c2dh_",
       "container-title": "Chronicle.lu",
       "title": "C2DH Collaborative Project Looks at 200 Years of International Newspapers",
       "URL": "http://5.35.247.232/categorieslivingeducationresearch1/item/22535-c2dh-collaborative-project-looks-at-200-years-of-international-newspapers",
@@ -387,7 +387,7 @@
   },
   {
     "key": "FDWK8BQR",
-    "version": 10893,
+    "version": 16932,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -427,12 +427,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -443,14 +443,14 @@
       "id": "4709830/FDWK8BQR",
       "type": "webpage",
       "abstract": "The project will develop \"deep learning\" method, a subfield of machine learning, in order to correct errors in text recognition, improving the identification of people, institutions and places, and enhancing this entity recognition using external data repositories.",
-      "citation-key": "TextMining200",
+      "citation-key": "_text_",
       "title": "Text mining in 200 years old historic newspapers from Luxembourg, Germany, France and Switzerland",
       "URL": "http://www.innovation.public.lu/en/actualites/2017/07/text-mining/index.html"
     }
   },
   {
     "key": "TA4YUAM2",
-    "version": 10894,
+    "version": 16933,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -490,12 +490,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -506,14 +506,14 @@
       "id": "4709830/TA4YUAM2",
       "type": "webpage",
       "abstract": "Le projet permettra de développer de nouvelles méthodes de \"deep learning\" (apprentissage machine) pour la correction d’erreurs dans la reconnaissance de texte, de travailler à une meilleure identification des noms de personnes, des institutions et des lieux ainsi qu’à l’enrichissement de ces noms propres à l’aide de référentiels de données externes.",
-      "citation-key": "AnalyseCritique200",
+      "citation-key": "_analyse_",
       "title": "Analyse critique de 200 ans de journaux historiques luxembourgeois, suisses, français et allemands",
       "URL": "http://www.innovation.public.lu/fr/actualites/2017/07/text-mining/index.html"
     }
   },
   {
     "key": "2WZIWWHS",
-    "version": 10893,
+    "version": 16934,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -553,12 +553,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -570,7 +570,7 @@
       "id": "4709830/2WZIWWHS",
       "type": "broadcast",
       "abstract": "Am C2DH geet et ëm d'Lëtzebuerger Zäitgeschicht an nei innovativ Weeër an der Fuerschung.",
-      "citation-key": "CafeScientifique2017",
+      "citation-key": "_café_2017",
       "container-title": "radio 100,7",
       "title": "Café Scientifique",
       "URL": "https://www.100komma7.lu/program/episode/157786/201707070915-201707070925",
@@ -596,7 +596,7 @@
   },
   {
     "key": "RM2T56BN",
-    "version": 10893,
+    "version": 16937,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -631,12 +631,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -647,7 +647,7 @@
     "csljson": {
       "id": "4709830/RM2T56BN",
       "type": "article-newspaper",
-      "citation-key": "NeueAuswertungsmethodenEntwickeln2017",
+      "citation-key": "_neue_2017",
       "container-title": "Lëtzebuerger Journal",
       "title": "Neue Auswertungsmethoden entwickeln. Forschungsprojekt: \"Textmining\" von historischen Zeitungen aus vier Ländern",
       "issued": {
@@ -663,7 +663,7 @@
   },
   {
     "key": "4IT78BZF",
-    "version": 10893,
+    "version": 16936,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -703,12 +703,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -721,7 +721,7 @@
       "id": "4709830/4IT78BZF",
       "type": "article-newspaper",
       "abstract": "Zeitungen werden seit ihrem Entstehen von den Meinungen und Geschehnissen geprägt, denen ihre Leser in ihrer jeweiligen Zeit ausgesetzt sind. Artikel aus alten Zeitungen können so zu Zeitfenstern für Forscher und Interessierte werden. Doch die",
-      "citation-key": "oeMitKlickDurch2017",
+      "citation-key": "oé_mit_2017",
       "container-title": "Tageblatt.lu",
       "title": "Mit einem Klick durch 200 Jahre Zeitung",
       "URL": "http://www.tageblatt.lu/headlines/mit-einem-klick-durch-200-jahre-zeitung/",
@@ -753,7 +753,7 @@
   },
   {
     "key": "FKNGJJJC",
-    "version": 10893,
+    "version": 16935,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -793,12 +793,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -809,7 +809,7 @@
       "id": "4709830/FKNGJJJC",
       "type": "article-newspaper",
       "abstract": "The aim of the project 'Impresso: Media monitoring of the past. Mining 200 years of historical newspapers' is to link digitized corpora of newspapers from Switzerland, Luxembourg, France and Germany and to develop new methods to analyse them. The project will develop 'deep learning' method, a subfield of machine learning.",
-      "citation-key": "CriticalTextMining",
+      "citation-key": "_critical_",
       "container-title": "EurekAlert!",
       "title": "Critical text mining in historical newspapers from Luxembourg, Germany, France and Sw",
       "URL": "https://eurekalert.org/pub_releases/2017-07/uol-ctm070617.php",
