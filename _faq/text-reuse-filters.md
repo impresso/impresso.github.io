@@ -17,7 +17,7 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 <p><b>Filtering your results</b></p>
 <p>Use the sliders below a histogram to restrict the range. Alternatively, click a bar to preview the corresponding passages.</p>
 <p>Adjust the minimum and maximum values and select <b>Preview filter</b> to inspect the results. For example, enter 2 in both fields under <b>Cluster size</b> to find pairs of passages.</p>
-<p><img src='/assets/images/faqs/reuse-preview-2x.png' alt='Cluster size preview with both limits set to 2 and the Preview filter button.'></p>
+<p><img src='/assets/images/faqs/reuse-preview-2x.png' alt='Cluster size preview with both limits set to 2 and the Preview filter button.' style='width: 400px; height: 171px;'></p>
 <p>Select <b>Add to search</b> to combine the range with your current search or <b>Replace current search</b> to start a new search using the selected range.</p>
 
 ## What does the number of passages per year show? {#text-reuse-filter-year}
@@ -44,7 +44,7 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 
 <p><b>How can I use this filter?</b></p>
 <p>Set both limits to <b>2</b> to investigate pairs of related passages. Your other filters may match just one passage in a pair.</p>
-<p><img src='/assets/images/faqs/reuse-size-2x.png' alt='Cluster size restricted to 2 for passages containing grippe and excluding vaccin.'></p>
+<p><img src='/assets/images/faqs/reuse-size-2x.png' alt='Cluster size restricted to 2 for passages containing grippe and excluding vaccin.' style='width: 400px; height: 327px;'></p>
 <p>Select larger clusters to investigate material that circulated more widely. Large clusters may contain recurring advertisements, standardised notices or loosely related passages. Combine cluster size with lexical overlap and inspect individual examples to assess their relevance.</p>
 
 ## What is lexical overlap? {#text-reuse-filter-textReuseClusterLexicalOverlap}
@@ -71,8 +71,8 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 <p>Lexical overlap ignores word order. A score of 80% does not mean that 80% of a passage was copied verbatim.</p>
 
 <p><b>How can I use this filter?</b></p>
-<p>Start with a high minimum overlap to find closely matching passages. Lower the threshold to explore more substantial variations. <a href='https://impresso-project.ch/faq/text-reuse-filters/#how-to-compare-text-reuse-passages'>Compare individual passages</a> to see what accounts for the differences.</p>
-<p><img src='/assets/images/faqs/reuse-overlap-span-2x.png' alt='Lexical overlap and Time span in days histograms with sliders for selecting a percentage range and an interval in days.'></p>
+<p>Start with a high minimum overlap to find closely matching passages. Lower the threshold to explore more substantial variations. <a href='https://impresso-project.ch/app/faq#how-to-compare-text-reuse-passages'>Compare individual passages</a> to see what accounts for the differences.</p>
+<p><img src='/assets/images/faqs/reuse-overlap-span-2x.png' alt='Lexical overlap and Time span in days histograms with sliders for selecting a percentage range and an interval in days.' style='width: 400px; height: 282px;'></p>
 
 ## What is the time span of a text reuse cluster? {#text-reuse-filter-textReuseClusterDayDelta}
 
@@ -98,7 +98,7 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 
 <p><b>Exploring the results</b></p>
 <p>Enter a keyword or apply filters in <a href='https://impresso-project.ch/app/text-reuse'>Text Reuse</a>. The <b>Clusters</b> tab displays one representative result per matching cluster. The <b>Passages</b> tab displays individual matching passages. The same search can therefore return many more passages than clusters.</p>
-<p><img src='/assets/images/faqs/reuse-clusters-2x.png' alt='Clusters ordered by oldest date first, with sample passages, cluster measures and Compare passages in cluster buttons.'></p>
+<p><img src='/assets/images/faqs/reuse-clusters-2x.png' alt='Clusters ordered by oldest date first, with sample passages, cluster measures and Compare passages in cluster buttons.' style='width: 400px; height: 316px;'></p>
 
 <p><b>Sorting and filtering</b></p>
 <p>Use <b>Order by</b> to change the sequence of results. For example, start with the oldest publications or the largest clusters. To restrict which results appear, use the cluster size, lexical overlap and time span filters.</p>
@@ -121,7 +121,7 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 
 <p><b>Example — Reporting on an influenza epidemic in 1833</b></p>
 <p>On 31 May 1833, two newspapers published closely related reports on an influenza epidemic. Both refer to the <i>Gazette médicale</i> and discuss how long the illness lasts. Open the <a href='https://impresso-project.ch/app/text-reuse/clusters?p=1&amp;sq=CgIYAgoOEAIYByABKgZncmlwcGUKEAgCEAIYByABKgZ2YWNjaW4=&amp;sort=date'>cluster results sorted by oldest date first</a> and look for the report beginning <i>Suivant la Gazette médicale</i>. Select <b>Compare passages in cluster</b>.</p>
-<p><img src='/assets/images/faqs/reuse-comparison-2x.png' alt='Two reports from 31 May 1833 compared side by side. Yellow highlights include 6 and 8 on the left, and blue highlights include six and huit on the right.'></p>
+<p><img src='/assets/images/faqs/reuse-comparison-2x.png' alt='Two reports from 31 May 1833 compared side by side. Yellow highlights include 6 and 8 on the left, and blue highlights include six and huit on the right.' style='width: 400px; height: 142px;'></p>
 <p>Yellow marks differences in the left passage and blue marks differences in the right passage. One version gives the duration as <i>6 à 8 jours</i>, while the other spells it out as <i>six à huit jours</i> and includes additional wording.</p>
 <p>The cluster contains <b>2 passages</b> with <b>56.82% lexical overlap</b> and a <b>time span of 0 days</b>. Despite the moderate overlap, the two passages share substantial wording and information.</p>
 
@@ -135,10 +135,10 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 
 <p>Each cluster has an identifier and several descriptive measures.</p>
 <ul>
-  <li><a href='https://impresso-project.ch/faq/text-reuse-filters/#text-reuse-filter-textReuseClusterSize'>Cluster size</a> counts all passages in the cluster.</li>
+  <li><a href='https://impresso-project.ch/app/faq#text-reuse-filter-textReuseClusterSize'>Cluster size</a> counts all passages in the cluster.</li>
   <li><b>Earliest and latest publication dates</b> mark the first and last detected occurrences in the processed corpus.</li>
-  <li><a href='https://impresso-project.ch/faq/text-reuse-filters/#text-reuse-filter-textReuseClusterDayDelta'>Time span</a> measures the interval between those dates.</li>
-  <li><a href='https://impresso-project.ch/faq/text-reuse-filters/#text-reuse-filter-textReuseClusterLexicalOverlap'>Lexical overlap</a> measures how much vocabulary the passages share.</li>
+  <li><a href='https://impresso-project.ch/app/faq#text-reuse-filter-textReuseClusterDayDelta'>Time span</a> measures the interval between those dates.</li>
+  <li><a href='https://impresso-project.ch/app/faq#text-reuse-filter-textReuseClusterLexicalOverlap'>Lexical overlap</a> measures how much vocabulary the passages share.</li>
 </ul>
 <p>For example, a cluster of five passages with 43.64% lexical overlap over 979 days brings together five occurrences published over nearly three years.</p>
 <p>Inspect the individual passages and their publication contexts to see how regularly the text appeared and whether some versions are more similar than others. The metadata alone cannot establish which publication first produced the text.</p>

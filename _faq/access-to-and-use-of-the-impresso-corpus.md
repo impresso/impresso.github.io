@@ -98,6 +98,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 ### You can export search results as a CSV file. Your permissions determine which fields contain data. The Impresso Terms of Use prohibit mass downloading through the Web App and API, including for public-domain material.
 
 <p>In text search, open <b>Save / Export → Export result list as CSV</b>. The file can include metadata, semantic enrichments and transcript text where permitted. A CSV export does not include the page scans or image files themselves.</p>
+<p>For step-by-step instructions and an overview of the available fields, see <a href='https://impresso-project.ch/app/faq#how-do-i-export-search-results-or-collections'>How do I export search results or collections as CSV?</a></p>
 <p>For scans and images, check the individual item’s access conditions. If you need a complete dataset or a large research collection, <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> to ask what is available. See <a href='https://impresso-project.ch/app/terms-of-use'>section 8 of the Terms of Use</a>.</p>
 
 ## Why are some pages or issues not searchable? {#why-are-some-pages-or-issues-not-searchable}
@@ -130,13 +131,13 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p>Choose this option to ask about data availability or terms of use, share your experience with Impresso or suggest improvements.</p>
 <p><b>Report a Problem</b></p>
 <p>Choose this option if you encounter a problem with the interface or the data. If you are unsure about its origin, select <b>I don't know</b>.</p>
-<p><img src='/assets/images/faqs/feedback-report-problem-2x.png' alt='Report a Problem tab of the Impresso feedback form with the options Interface, Data and I don’t know, a details field and an optional email field.'></p>
+<p><img src='/assets/images/faqs/feedback-report-problem-2x.png' alt='Report a Problem tab of the Impresso feedback form with the options Interface, Data and I don’t know, a details field and an optional email field.' style='width: 291px; height: 400px;'></p>
 <p>To help us investigate, please answer three questions.</p>
 <ul>
   <li>What were you trying to do?</li>
   <li>What did you expect to happen?</li>
   <li>What actually happened?</li>
 </ul>
-<p>If the problem concerns a particular article, broadcast or search, include a link to it. If an error message displays an error ID, include that ID as well.</p>
+<p>If the problem concerns a particular article, broadcast or search, include a link to it. If an error message displays an <a href='https://impresso-project.ch/app/faq#error-id'>error ID</a>, include that ID as well.</p>
 <p>Providing your email address in the feedback form is optional. Please include it if you would like a personal reply.</p>
 <p>Alternatively, you can contact us at <a href='mailto:info@impresso-project.ch'>info@impresso-project.ch</a>.</p>

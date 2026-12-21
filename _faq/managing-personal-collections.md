@@ -21,9 +21,9 @@ order: 6
   <li>Review the automatically generated search description and add your own notes if desired.</li>
   <li>Select <b>Create Collection</b>.</li>
 </ol>
-<p><img src='/assets/images/faqs/collection-menu-2x.png' alt='Save / Export menu with separate options to create a collection and export the results as CSV.'></p>
-<p><img src='/assets/images/faqs/collection-form-2x.png' alt='Name and description fields for the example collection Election Coverage 1920.'></p>
-<p>Impresso creates the collection and adds matching items in the background. You can follow progress under <b>Tasks</b>. For large searches, <a href='https://impresso-project.ch/faq/managing-personal-collections/#why-collections-are-limited'>check the collection size</a> once processing has finished.</p>
+<p><img src='/assets/images/faqs/collection-menu-2x.png' alt='Save / Export menu with separate options to create a collection and export the results as CSV.' style='width: 400px; height: 161px;'></p>
+<p><img src='/assets/images/faqs/collection-form-2x.png' alt='Name and description fields for the example collection Election Coverage 1920.' style='width: 400px; height: 250px;'></p>
+<p>Impresso creates the collection and adds matching items in the background. You can follow progress under <b>Tasks</b>. For large searches, <a href='https://impresso-project.ch/app/faq#why-collections-are-limited'>check the collection size</a> once processing has finished.</p>
 
 <p><b>Saving individual items</b></p>
 <p>To review items before saving them, select the results you want to keep. Open <b>Save / Export</b> and choose the option to add the selected items to a collection. You can use an existing collection or create a new one.</p>
@@ -37,7 +37,7 @@ order: 6
   <li>Export the collection as a CSV file.</li>
   <li>Edit the name and description or delete the collection.</li>
 </ul>
-<p><img src='/assets/images/faqs/collection-overview-2x.png' alt='Election Coverage 1920 overview with 82 saved items and controls for searching, exporting, comparing and editing the collection.'></p>
+<p><img src='/assets/images/faqs/collection-overview-2x.png' alt='Election Coverage 1920 overview with 82 saved items and controls for searching, exporting, comparing and editing the collection.' style='width: 400px; height: 100px;'></p>
 
 <p><b>Does a collection update automatically?</b></p>
 <p>A collection keeps the items you saved until you change its contents. New matches are not added automatically. Repeating the original search may produce different results as the corpus and its annotations evolve.</p>
@@ -54,7 +54,7 @@ order: 6
   <li>Expand the <b>Collection</b> filter.</li>
   <li>Tick the box next to your collection and select <b>Apply</b>.</li>
 </ol>
-<p><img src='/assets/images/faqs/collection-filter-2x.png' alt='Enable Collections switched on with Election Coverage 1920 selected in the Collection filter.'></p>
+<p><img src='/assets/images/faqs/collection-filter-2x.png' alt='Enable Collections switched on with Election Coverage 1920 selected in the Collection filter.' style='width: 400px; height: 381px;'></p>
 <p>For example, if your <i>Election Coverage 1920</i> collection includes newspapers from several countries, you could search for a candidate, restrict the results to Switzerland, or focus on the weeks before an election. These filters leave the saved collection unchanged.</p>
 
 <p><b>Using collections in Inspect &amp; Compare</b></p>
@@ -74,7 +74,7 @@ order: 6
   <li>Open <b>Save / Export</b> and select <b>Create Collection from Search Results</b>.</li>
   <li>Give the new collection a name, such as <i>The Moroccan Crises</i>, and select <b>Create Collection</b>.</li>
 </ol>
-<p><img src='/assets/images/faqs/collection-merge-2x.png' alt='The two Moroccan Crisis collections selected together. The filter accepts items belonging to either collection.'></p>
+<p><img src='/assets/images/faqs/collection-merge-2x.png' alt='The two Moroccan Crisis collections selected together. The filter accepts items belonging to either collection.' style='width: 400px; height: 381px;'></p>
 
 <p><b>What is the difference between OR and AND?</b></p>
 <ul>
@@ -82,7 +82,7 @@ order: 6
   <li><b>A AND B</b> includes only items belonging to both collections.</li>
 </ul>
 <p>For example, if A contains 100 items and B contains 80, with 20 in common, their union contains 100 + 80 − 20 = <b>160 distinct items</b>. Their intersection contains <b>20 items</b>.</p>
-<p>To examine the intersection, open the results in the middle column of <b>Inspect &amp; Compare</b>.</p>
+<p>To examine the items that both collections have in common, open the <a href='https://impresso-project.ch/app/faq#what-is-the-intersection-in-inspect-and-compare'>intersection</a> in the middle column of <b>Inspect &amp; Compare</b>.</p>
 
 ## How many items can I save in a collection? {#why-collections-are-limited}
 
@@ -104,14 +104,14 @@ order: 6
   <li>Select <b>Export result list as CSV</b>.</li>
 </ol>
 <p>To export only particular items, select them in the results list first. Then open <b>Save / Export</b> and choose <b>Export selected items as CSV</b>.</p>
-<p><img src='/assets/images/faqs/export-options-2x.png' alt='Save / Export menu showing separate CSV options for the selected items and the entire result list.'></p>
+<p><img src='/assets/images/faqs/export-options-2x.png' alt='Save / Export menu showing separate CSV options for the selected items and the entire result list.' style='width: 400px; height: 234px;'></p>
 
 <p><b>Exporting a collection</b></p>
 <p>Open <b>Collections</b>, select the collection you want to download and click <b>Export collection</b>.</p>
 
 <p><b>Downloading the file</b></p>
 <p>Impresso prepares the export in the background. Open <b>Tasks</b> to follow its progress. When the task is complete, select <b>Download CSV</b>. Extract the CSV file from the ZIP archive before opening it in a spreadsheet or processing it with Python or R.</p>
-<p><img src='/assets/images/faqs/export-task-2x.png' alt='Example of a completed export in Tasks with the Download CSV button.'></p>
+<p><img src='/assets/images/faqs/export-task-2x.png' alt='Example of a completed export in Tasks with the Download CSV button.' style='width: 400px; height: 109px;'></p>
 
 <p><b>What does the CSV contain?</b></p>
 <p>The available fields depend on the material and your permissions.</p>
@@ -131,4 +131,4 @@ order: 6
 
 <p><b>Why is some text missing from my export?</b></p>
 <p>You may be able to read a document in the Web App without permission to export its full transcript. Export permissions depend on your user plan and the conditions that apply to the source. Transcripts or annotations may also be missing because they have not been generated for a particular item.</p>
-<p>Check the <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> and the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Impresso corpus overview</a> for details. For bulk access, see <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>Can I download metadata, text and images?</a></p>
+<p>Check the <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> and the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Impresso corpus overview</a> for details. For bulk access, see <a href='https://impresso-project.ch/app/faq#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>Can I download metadata, text and images?</a></p>

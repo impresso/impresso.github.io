@@ -46,21 +46,21 @@ order: 7
 <p>You can start with a single query. Once you have entered both queries, read the three columns from left to right.</p>
 <ul>
   <li><b>A</b> shows all items matching the first query.</li>
-  <li><b>The middle column</b> shows items matching both queries, also called the <a href='https://impresso-project.ch/faq/inspect-and-compare/#what-is-the-intersection-in-inspect-and-compare'>intersection</a>.</li>
+  <li><b>The middle column</b> shows items matching both queries, also called the <a href='https://impresso-project.ch/app/faq#what-is-the-intersection-in-inspect-and-compare'>intersection</a>.</li>
   <li><b>B</b> shows all items matching the second query.</li>
 </ul>
-<p><img src='/assets/images/faqs/inspect-years-2x.png' alt='Inspect showing the Martin Luther query on the left, results in common in the middle and the Huldrych Zwingli query on the right, with publication year charts.'></p>
+<p><img src='/assets/images/faqs/inspect-years-2x.png' alt='Inspect showing the Martin Luther query on the left, results in common in the middle and the Huldrych Zwingli query on the right, with publication year charts.' style='width: 400px; height: 126px;'></p>
 <p>In each publication year chart, <b>SUM</b> shows the number of matching content items per year. Select <b>%</b> to see what proportion of all content items published that year match the query.</p>
 <p>Below the charts, explore media sources, languages, countries, persons, locations, topics and other characteristics. Each column ranks values independently, so a newspaper can appear in a different row in each column.</p>
-<p><img src='/assets/images/faqs/inspect-sources-2x.png' alt='Media sources in the three Inspect columns. Die Tat appears second for query A and first for the intersection and query B.'></p>
+<p><img src='/assets/images/faqs/inspect-sources-2x.png' alt='Media sources in the three Inspect columns. Die Tat appears second for query A and first for the intersection and query B.' style='width: 400px; height: 81px;'></p>
 <p>Select <b>Open in search page</b> above any column to examine its underlying results and refine them further.</p>
 
 <p><b>Using Compare</b></p>
 <p>Select <b>Compare A &amp; B</b> to display diverging bar charts. The charts focus on values found among the shared items. For each value, the blue bar on the left shows the count for A and the red bar on the right shows the count for B. The hatched sections mark the items in both sets.</p>
-<p><img src='/assets/images/faqs/compare-bars-2x.png' alt='Country and language charts comparing item counts in A and B. Hatching near the centre marks results in common.'></p>
+<p><img src='/assets/images/faqs/compare-bars-2x.png' alt='Country and language charts comparing item counts in A and B. Hatching near the centre marks results in common.' style='width: 400px; height: 110px;'></p>
 
 <p><b>Changing the scale and sort order</b></p>
-<p><img src='/assets/images/faqs/compare-controls-2x.png' alt='Compare controls with Square root scale and Absolute intersection sorting selected.'></p>
+<p><img src='/assets/images/faqs/compare-controls-2x.png' alt='Compare controls with Square root scale and Absolute intersection sorting selected.' style='width: 400px; height: 60px;'></p>
 <p>With <b>Linear</b>, bar lengths are proportional to the counts. <b>Square root</b> makes smaller values easier to see when the counts differ greatly. Changing the scale leaves the counts unchanged.</p>
 <ul>
   <li><b>Absolute intersection</b> ranks values by the number of items matching both queries.</li>
