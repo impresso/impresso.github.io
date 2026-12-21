@@ -1,7 +1,816 @@
 [
   {
+    "key": "2A8JUMN2",
+    "version": 17422,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/2A8JUMN2",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/2A8JUMN2",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Vidal-Gorène",
+      "parsedDate": "2026-11-06",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/2A8JUMN2",
+      "type": "speech",
+      "citation-key": "vidal-gorène_impresso_2026",
+      "event-title": "Impresso Seminar",
+      "title": "Impresso Seminar #6: Press Advertisements as Urban Evidence: Mapping Armenian Paris in the XXth Century",
+      "URL": "https://impresso-project.ch/events/history/2026/03/19/Impresso-seminar-spring-2026.html",
+      "author": [
+        {
+          "family": "Vidal-Gorène",
+          "given": "Chahan"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            6
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "QNHPSF3U",
+    "version": 17423,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/QNHPSF3U",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/QNHPSF3U",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Bisiani",
+      "parsedDate": "2026-07-05",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/QNHPSF3U",
+      "type": "speech",
+      "citation-key": "bisiani_impresso_2026",
+      "event-title": "Impresso Seminar",
+      "title": "Impresso Seminar #5: Local in Name Only: Computational Methods to Mapping the Hollowing Out of UK Local News",
+      "URL": "https://impresso-project.ch/events/history/2026/03/19/Impresso-seminar-spring-2026.html",
+      "author": [
+        {
+          "family": "Bisiani",
+          "given": "Simona"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            5
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "2G39937Q",
+    "version": 17424,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/2G39937Q",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/2G39937Q",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Profeta and Cornelius",
+      "parsedDate": "2026-02-04",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/2G39937Q",
+      "type": "speech",
+      "citation-key": "profeta_impresso_2026",
+      "event-title": "Impresso Seminar",
+      "title": "Impresso Seminar #4: Mini-Muse. A preliminary study on the integration of Natural Language Process algorithms and data visualization to analyze publications on history",
+      "URL": "https://impresso-project.ch/events/history/2026/03/19/Impresso-seminar-spring-2026.html",
+      "author": [
+        {
+          "family": "Profeta",
+          "given": "Giovanni"
+        },
+        {
+          "family": "Cornelius",
+          "given": "Joseph"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            4
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "ZYJGSPL8",
+    "version": 17425,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/ZYJGSPL8",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/ZYJGSPL8",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Merminod",
+      "parsedDate": "2025-11-12",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/ZYJGSPL8",
+      "type": "speech",
+      "citation-key": "merminod_impresso_2025",
+      "event-title": "Impresso Seminar",
+      "title": "Impresso Seminar #3: From written products to writing processes: a linguistic perspective on news production",
+      "URL": "https://impresso-project.ch/events/history/2025/10/28/Impresso-seminar-2025.html",
+      "author": [
+        {
+          "family": "Merminod",
+          "given": "Gilles"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            12
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "MFGMBZ2I",
+    "version": 17426,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/MFGMBZ2I",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/MFGMBZ2I",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Le Cam and Valeriola",
+      "parsedDate": "2025-11-27",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/MFGMBZ2I",
+      "type": "speech",
+      "citation-key": "lecam_impresso_2025",
+      "event-title": "Impresso Seminar",
+      "title": "Impresso Seminar #2: Repopulating newsrooms with computational methods",
+      "URL": "https://impresso-project.ch/events/history/2025/10/28/Impresso-seminar-2025.html",
+      "author": [
+        {
+          "family": "Le Cam",
+          "given": "Florence"
+        },
+        {
+          "family": "Valeriola",
+          "given": "Sebastien de"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            27
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "PIGVFXZR",
+    "version": 17427,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/PIGVFXZR",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/PIGVFXZR",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Serif",
+      "parsedDate": "2025-11-13",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/PIGVFXZR",
+      "type": "speech",
+      "citation-key": "serif_impresso_2025",
+      "event-title": "Impresso Seminar",
+      "title": "Impresso Seminar #1: Structuring and enriching classified ads from an 18th century advertiser. Potentials and pitfalls (and obstacles and dead-ends)",
+      "URL": "https://impresso-project.ch/events/history/2025/10/28/Impresso-seminar-2025.html",
+      "author": [
+        {
+          "family": "Serif",
+          "given": "Ina"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            13
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "FVDKCT79",
+    "version": 17457,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/FVDKCT79",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/FVDKCT79",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/MFCZJCID",
+        "type": "application/json",
+        "attachmentType": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Ehrmann et al.",
+      "parsedDate": "2026",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/FVDKCT79",
+      "type": "webpage",
+      "abstract": "Website for HIPE-OCRepair: ICDAR2026 Competition on LLM-Assisted OCR Post-Correction for Historical Documents",
+      "citation-key": "Ehrmann2026c",
+      "container-title": "HIPE-OCRepair 2026",
+      "language": "en-US",
+      "title": "HIPE-OCRepair 2026 – LLM-Assisted OCR Post-Correction for Historical Documents (Competition @ICDAR2026)",
+      "URL": "https://github.com/HIPE-OCRepair-2026/",
+      "author": [
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        },
+        {
+          "family": "Opitz",
+          "given": "Juri"
+        },
+        {
+          "family": "Boros",
+          "given": "Emanuela"
+        },
+        {
+          "family": "Michail",
+          "given": "Andrianos"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            23
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "FKMWBWG6",
+    "version": 17458,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/FKMWBWG6",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/FKMWBWG6",
+        "type": "text/html"
+      },
+      "attachment": {
+        "href": "https://api.zotero.org/groups/1486708/items/IXD47X3Q",
+        "type": "application/json",
+        "attachmentType": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Opitz et al.",
+      "parsedDate": "2026",
+      "numChildren": 1
+    },
+    "csljson": {
+      "id": "4709830/FKMWBWG6",
+      "type": "speech",
+      "citation-key": "Opitz2026a",
+      "container-title": "HIPE 2026",
+      "language": "en-US",
+      "title": "HIPE 2026 – Evaluating Accurate and Efficient Person–Place Relation Extraction from Multilingual Historical Texts (Evaluation Lab @CLEF2026)",
+      "URL": "https://hipe-eval.github.io/HIPE-2026/",
+      "author": [
+        {
+          "family": "Opitz",
+          "given": "Juri"
+        },
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Raclé",
+          "given": "Corina"
+        },
+        {
+          "family": "Michail",
+          "given": "Andrianos"
+        },
+        {
+          "family": "Romanello",
+          "given": "Matteo"
+        },
+        {
+          "family": "Boros",
+          "given": "Emanuela"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            23
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "SLKV4FQ6",
+    "version": 17514,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/SLKV4FQ6",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/SLKV4FQ6",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Düring et al.",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/SLKV4FQ6",
+      "type": "paper-conference",
+      "citation-key": "Düring2026",
+      "event-title": "Digital Humanities 2026",
+      "publisher-place": "Daejeon",
+      "title": "Meaning, Similarity, and Relevance. Reflections on the Integration of Multilingual and Multimodal Embeddings in Historical Media Research",
+      "URL": "https://dh-daejeon.vercel.app/abs/296",
+      "author": [
+        {
+          "family": "Düring",
+          "given": "Marten"
+        },
+        {
+          "family": "Vy",
+          "given": "Cao"
+        },
+        {
+          "family": "Beelen",
+          "given": "Kaspar"
+        },
+        {
+          "family": "Mello",
+          "given": "Caio"
+        },
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        },
+        {
+          "family": "Clematide",
+          "given": "Simon"
+        },
+        {
+          "family": "Boros",
+          "given": "Emanuela"
+        },
+        {
+          "family": "Conti",
+          "given": "Pauline"
+        },
+        {
+          "family": "Andrianos",
+          "given": "Michail"
+        },
+        {
+          "family": "Opitz",
+          "given": "Juri"
+        },
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        },
+        {
+          "family": "Michelet",
+          "given": "Arthur"
+        },
+        {
+          "family": "Affan",
+          "given": "Ferdaous"
+        },
+        {
+          "family": "Ruppen Coutaz",
+          "given": "Raphaëlle"
+        },
+        {
+          "family": "Guido",
+          "given": "Daniele"
+        },
+        {
+          "family": "Mitsurov",
+          "given": "Kirill"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  },
+  {
     "key": "YJQB464F",
-    "version": 12606,
+    "version": 16963,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -54,6 +863,7 @@
       "id": "4709830/YJQB464F",
       "type": "speech",
       "citation-key": "Düring2025",
+      "collection-title": "Impresso 2 Workshops",
       "container-title": "Multimodal Embeddings Workshop - Impresso",
       "note": "Type: Workshop",
       "publisher-place": "Luxembourg",
@@ -104,7 +914,7 @@
   },
   {
     "key": "GPTMBYXT",
-    "version": 11129,
+    "version": 16961,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -139,12 +949,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -156,7 +966,8 @@
     "csljson": {
       "id": "4709830/GPTMBYXT",
       "type": "speech",
-      "citation-key": "Impressoteam29",
+      "citation-key": "impressoteam_impresso_29xx",
+      "collection-title": "Impresso 2 Workshops",
       "genre": "Workshop",
       "publisher-place": "Belval",
       "title": "Impresso Workshop #2: Beyond Boundaries. Data Labs for Historical Media Archives",
@@ -178,7 +989,7 @@
   },
   {
     "key": "DVHTI7FB",
-    "version": 11126,
+    "version": 16916,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -213,12 +1024,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -230,7 +1041,7 @@
     "csljson": {
       "id": "4709830/DVHTI7FB",
       "type": "paper-conference",
-      "citation-key": "RuppenCoutaz2026",
+      "citation-key": "ruppencoutaz_impresso_2026",
       "container-title": "Radio and Newspapers: What Intersections for Media History?",
       "publisher-place": "Lausanne",
       "title": "Impresso Conference #2: Radio and Newspapers: What Intersections for Media History?",
@@ -264,7 +1075,7 @@
   },
   {
     "key": "MLBHPWU2",
-    "version": 11120,
+    "version": 16915,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -305,24 +1116,24 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
       },
       "creatorSummary": "Ruppen Coutaz et al.",
-      "parsedDate": "2025",
+      "parsedDate": "2025-01-28",
       "numChildren": 1
     },
     "csljson": {
       "id": "4709830/MLBHPWU2",
       "type": "paper-conference",
-      "citation-key": "RuppenCoutaz27",
+      "citation-key": "ruppencoutaz_impresso_2025",
       "container-title": "Transmedia History: Circulations, Reconfigurations and New Methodologies",
       "DOI": "https://impresso.github.io/transmedia/",
       "publisher-place": "Lausanne",
@@ -348,16 +1159,17 @@
       "issued": {
         "date-parts": [
           [
-            "2025"
+            2025,
+            1,
+            28
           ]
-        ],
-        "season": "28.01"
+        ]
       }
     }
   },
   {
     "key": "FRLR9QEK",
-    "version": 11119,
+    "version": 16914,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -392,12 +1204,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -408,7 +1220,7 @@
     "csljson": {
       "id": "4709830/FRLR9QEK",
       "type": "speech",
-      "citation-key": "2025a",
+      "citation-key": "_impresso_2025",
       "genre": "Online Meeting",
       "title": "Impresso Datalab: Virtual event with partners",
       "issued": {
@@ -424,7 +1236,7 @@
   },
   {
     "key": "Z5BKY2NU",
-    "version": 10901,
+    "version": 16910,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -459,12 +1271,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -476,7 +1288,7 @@
     "csljson": {
       "id": "4709830/Z5BKY2NU",
       "type": "speech",
-      "citation-key": "keckImpressoTalkVisualization2019",
+      "citation-key": "keck_impresso_2019",
       "event-title": "impresso Talks Series",
       "publisher-place": "Belval",
       "title": "impresso Talk #8: Visualization for newspapers corpus exploration across time and space",
@@ -504,7 +1316,7 @@
   },
   {
     "key": "D7DMUUJ5",
-    "version": 10901,
+    "version": 16911,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -539,12 +1351,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -556,7 +1368,7 @@
     "csljson": {
       "id": "4709830/D7DMUUJ5",
       "type": "speech",
-      "citation-key": "bergaminiImpressoTalkTalking2019",
+      "citation-key": "bergamini_impresso_2019",
       "event-title": "impresso Talks Series",
       "publisher-place": "Belval",
       "title": "impresso Talk #9: Talking about Europe: in La Stampa, Le Monde, Die Zeit and Der Spiegel, 1940s - 2010s",
@@ -584,7 +1396,7 @@
   },
   {
     "key": "S9TKV5ZI",
-    "version": 12472,
+    "version": 16912,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -624,12 +1436,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -642,7 +1454,7 @@
       "id": "4709830/S9TKV5ZI",
       "type": "speech",
       "abstract": "Beschreibung Methoden zur Zusammenstellung und Erschließung von Texten werden nicht nur in der Linguistik, sondern allgemein in den Geisteswissenschaften und jenseits von fachlichen Grenzen vielseitig eingesetzt, nicht zuletzt seit dem empirical turn. Ohne maschinell gestützte Herangehensweisen sind manche Textsammlungen nicht mehr produktiv für die Forschung zu greifen, zu überprüfen oder zu durchleuchten. Es wird nicht … Digillu-Workshop: Zusammenstellung und Erschließung von Korpusdaten weiterlesen →",
-      "citation-key": "Ehrmann2019c",
+      "citation-key": "ehrmann_digilluworkshop_2019",
       "genre": "Workshop",
       "language": "de-DE",
       "shortTitle": "Digillu-Workshop",
@@ -677,7 +1489,7 @@
   },
   {
     "key": "R6KA72UF",
-    "version": 10891,
+    "version": 16899,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -712,12 +1524,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -729,7 +1541,7 @@
     "csljson": {
       "id": "4709830/R6KA72UF",
       "type": "speech",
-      "citation-key": "weversImpressoTalkDatadriven2019",
+      "citation-key": "wevers_impresso_2019",
       "event-title": "impresso Talks Series",
       "publisher-place": "Belval",
       "title": "impresso Talk #3: A data-driven approach to exploring and analyzing digitized newspapers",
@@ -753,7 +1565,7 @@
   },
   {
     "key": "XJABHHWP",
-    "version": 10891,
+    "version": 16898,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -788,12 +1600,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -805,7 +1617,7 @@
     "csljson": {
       "id": "4709830/XJABHHWP",
       "type": "speech",
-      "citation-key": "seulImpressoTalkGerman2019",
+      "citation-key": "seul_impresso_2019",
       "event-title": "impresso Talks Series",
       "publisher-place": "Belval",
       "title": "impresso Talk #4: German Antisemitism and the Press during the Weimar Republic (1918-1933)",
@@ -829,7 +1641,7 @@
   },
   {
     "key": "DXPAGEEM",
-    "version": 10891,
+    "version": 16897,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -864,12 +1676,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -881,7 +1693,7 @@
     "csljson": {
       "id": "4709830/DXPAGEEM",
       "type": "speech",
-      "citation-key": "vanlangeImpressoTalkTantrum2019",
+      "citation-key": "vanlange_impresso_2019",
       "event-title": "impresso Talks Series",
       "publisher-place": "Belval",
       "title": "impresso Talk #5: Beyond the tantrum: Questioning shared intuitions in historiography with emotion mining",
@@ -905,7 +1717,7 @@
   },
   {
     "key": "NZALY3QE",
-    "version": 10891,
+    "version": 16896,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -940,12 +1752,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -957,7 +1769,7 @@
     "csljson": {
       "id": "4709830/NZALY3QE",
       "type": "speech",
-      "citation-key": "glaurdicImpressoTalkThus2019",
+      "citation-key": "glaurdić_impresso_2019",
       "event-title": "impresso Talks Series",
       "publisher-place": "Belval",
       "title": "impresso Talk #6: Thus Spoke the People: Public Discourse in Belgrade's Politika on the Eve of Yugoslav Wars",
@@ -985,7 +1797,7 @@
   },
   {
     "key": "LZ9WWBD5",
-    "version": 10891,
+    "version": 16895,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1020,12 +1832,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1037,7 +1849,7 @@
     "csljson": {
       "id": "4709830/LZ9WWBD5",
       "type": "speech",
-      "citation-key": "marschallImpressoTalkDevelopment2019",
+      "citation-key": "marschall_impresso_2019",
       "event-title": "impresso Talks Series",
       "publisher-place": "Belval",
       "title": "impresso Talk #7: Development of a new digital document viewer at the Luxembourg National Library",
@@ -1061,7 +1873,7 @@
   },
   {
     "key": "VDHT3RKW",
-    "version": 10890,
+    "version": 16900,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1096,12 +1908,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1113,7 +1925,7 @@
     "csljson": {
       "id": "4709830/VDHT3RKW",
       "type": "speech",
-      "citation-key": "impressoteamImpressoWorkshopKickoff2017",
+      "citation-key": "impressoteam_impresso_2017",
       "genre": "Workshop",
       "publisher-place": "Lausanne",
       "title": "impresso workshop #1 - Kick-off workshop and 1st consortium meeting",
@@ -1137,7 +1949,7 @@
   },
   {
     "key": "MVBHJAMK",
-    "version": 10889,
+    "version": 16984,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1172,12 +1984,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1190,7 +2002,7 @@
       "id": "4709830/MVBHJAMK",
       "type": "speech",
       "abstract": "impresso Laurel workshop, École polytechnique fédérale de Lausanne (EPFL)",
-      "citation-key": "impressoteamImpressoWorkshopLavender2018",
+      "citation-key": "impressoteam_impresso_2018",
       "genre": "Workshop",
       "language": "en",
       "publisher-place": "Beval",
@@ -1224,7 +2036,7 @@
   },
   {
     "key": "UI2ZFQNV",
-    "version": 10889,
+    "version": 16902,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1264,12 +2076,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1282,7 +2094,7 @@
       "id": "4709830/UI2ZFQNV",
       "type": "speech",
       "abstract": "impresso Laurel workshop, École polytechnique fédérale de Lausanne (EPFL)",
-      "citation-key": "impressoteamImpressoWorkshopLaurel2018",
+      "citation-key": "impressoteam_impresso_2018a",
       "genre": "Workshop",
       "language": "en",
       "publisher-place": "Lausanne",
@@ -1316,7 +2128,7 @@
   },
   {
     "key": "CQC5PYLL",
-    "version": 10889,
+    "version": 16903,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1351,12 +2163,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1368,7 +2180,7 @@
     "csljson": {
       "id": "4709830/CQC5PYLL",
       "type": "speech",
-      "citation-key": "hengchenTopicModellingApplied2018",
+      "citation-key": "hengchen_topic_2018",
       "genre": "Workshop",
       "publisher-place": "Beval",
       "title": "Topic modelling applied to the European Commission digitised Archives",
@@ -1391,7 +2203,7 @@
   },
   {
     "key": "YK58C72R",
-    "version": 10889,
+    "version": 16905,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1431,12 +2243,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1449,7 +2261,7 @@
       "id": "4709830/YK58C72R",
       "type": "speech",
       "abstract": "On the morning of 8 February, a group of historians using newspapers for their research at the C2DH were invited to attend a second impresso user workshop.",
-      "citation-key": "impressoteamImpressoWorkshop1ter2018",
+      "citation-key": "impressoteam_impresso_2018b",
       "genre": "Workshop",
       "language": "en",
       "publisher-place": "Belval",
@@ -1483,7 +2295,7 @@
   },
   {
     "key": "A3G49URE",
-    "version": 10889,
+    "version": 16985,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1518,12 +2330,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1535,7 +2347,7 @@
     "csljson": {
       "id": "4709830/A3G49URE",
       "type": "speech",
-      "citation-key": "impressoteamImpressoWorkshop1bis2018",
+      "citation-key": "impressoteam_impresso_2018c",
       "event-title": "Edelweiss",
       "genre": "Workshop",
       "publisher-place": "Basel",
@@ -1560,7 +2372,7 @@
   },
   {
     "key": "7J8QHLQP",
-    "version": 10889,
+    "version": 16894,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1595,12 +2407,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1612,7 +2424,7 @@
     "csljson": {
       "id": "4709830/7J8QHLQP",
       "type": "speech",
-      "citation-key": "doucetImpressoTalkSequential2018",
+      "citation-key": "doucet_impresso_2018",
       "event-title": "impresso Talks Series",
       "publisher-place": "Lausanne",
       "title": "impresso Talk #1: Sequential pattern mining for robust event detection, Switzerland, Lausanne",
@@ -1636,7 +2448,7 @@
   },
   {
     "key": "MMHGDPHA",
-    "version": 10889,
+    "version": 16906,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1671,12 +2483,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1688,7 +2500,7 @@
     "csljson": {
       "id": "4709830/MMHGDPHA",
       "type": "speech",
-      "citation-key": "marjanenImpressoTalkOmnipresence2018",
+      "citation-key": "marjanen_impresso_2018",
       "event-title": "impresso Talks Series",
       "publisher-place": "Belval",
       "title": "impresso Talk #2: The Omnipresence of the Nation: Preliminary Remarks in Studying Nationhood through Digitized Newspapers",
@@ -1716,7 +2528,7 @@
   },
   {
     "key": "LLVAH6TG",
-    "version": 10889,
+    "version": 16907,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1751,12 +2563,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1768,7 +2580,7 @@
     "csljson": {
       "id": "4709830/LLVAH6TG",
       "type": "speech",
-      "citation-key": "strobelCommunityCallTopic2019",
+      "citation-key": "ströbel_community_2019",
       "event-title": "impresso Community Call",
       "publisher-place": "Zurich",
       "title": "Community call #2: Topic Modeling in the impresso web application",
@@ -1795,7 +2607,7 @@
   },
   {
     "key": "3WCED92V",
-    "version": 10888,
+    "version": 16908,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1830,12 +2642,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1847,7 +2659,7 @@
     "csljson": {
       "id": "4709830/3WCED92V",
       "type": "speech",
-      "citation-key": "guidoCommunityCallIntroducing2018",
+      "citation-key": "guido_community_2018",
       "event-title": "impresso Community Call",
       "publisher-place": "Belval",
       "title": "Community Call #1: Introducing the impresso Interface",
@@ -1874,7 +2686,7 @@
   },
   {
     "key": "9W4CJSF4",
-    "version": 12457,
+    "version": 16909,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1914,12 +2726,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1932,7 +2744,7 @@
       "id": "4709830/9W4CJSF4",
       "type": "speech",
       "abstract": "Prochaine manifestation Colloque, 29-30 Novembre 2018, Paris Les magazines illustrés de la première moitié du 20e siècle à l’ère des humanités numériques  – Allemagne / France en regard et acteurs en dialogue Die Illustrierten aus der ersten Hälfte des 20. Jahrhunderts in der Zeit der Digital Humanities – Deutschland / Frankreich im Vergleich – Akteure … Continuer la lecture de « Accueil »",
-      "citation-key": "Ehrmann2018d",
+      "citation-key": "ehrmann_magazines_2018",
       "language": "fr-FR",
       "publisher-place": "Paris",
       "title": "Les magazines illustrés de la première moitié du 20e siècle à l’ère des humanités numériques – Allemagne / France en regard et acteurs en dialogue",

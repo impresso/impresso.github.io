@@ -1,7 +1,242 @@
 [
   {
+    "key": "YIADYQAK",
+    "version": 17436,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/YIADYQAK",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/YIADYQAK",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 359502,
+        "username": "Martin Grandjean",
+        "name": "Martin Grandjean",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/martin_grandjean",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Grandjean",
+      "parsedDate": "2026",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/YIADYQAK",
+      "type": "speech",
+      "citation-key": "grandjean_presse_2026",
+      "genre": "MA Course (1 semester)",
+      "language": "French",
+      "publisher-place": "Unidistance",
+      "title": "La presse numérisée pour l'histoire suisse",
+      "URL": "https://unidistance.ch/histoire/master/plan-detudes",
+      "author": [
+        {
+          "family": "Grandjean",
+          "given": "Martin"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            "2026"
+          ]
+        ],
+        "season": "Autumn"
+      }
+    }
+  },
+  {
+    "key": "BA2HPXEX",
+    "version": 17455,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/BA2HPXEX",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/BA2HPXEX",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Ehrmann",
+      "parsedDate": "2026-03-26",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/BA2HPXEX",
+      "type": "speech",
+      "citation-key": "Ehrmann2026a",
+      "container-title": "Atelier disciplinaire : Histoire – Cycle 2 (7-8P)",
+      "event-title": "EduNum Histoire Printemps 2026 | HEP Vaud",
+      "genre": "Lecture",
+      "language": "French",
+      "publisher-place": "Lausanne, Switzerland",
+      "title": "Travailler avec la presse numérisée",
+      "author": [
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            26
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "key": "PLJMP8T2",
+    "version": 17456,
+    "library": {
+      "type": "group",
+      "id": 1486708,
+      "name": "Impresso",
+      "links": {
+        "alternate": {
+          "href": "https://www.zotero.org/groups/1486708",
+          "type": "text/html"
+        }
+      }
+    },
+    "links": {
+      "self": {
+        "href": "https://api.zotero.org/groups/1486708/items/PLJMP8T2",
+        "type": "application/json"
+      },
+      "alternate": {
+        "href": "https://www.zotero.org/groups/1486708/items/PLJMP8T2",
+        "type": "text/html"
+      }
+    },
+    "meta": {
+      "createdByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
+      "lastModifiedByUser": {
+        "id": 7205131,
+        "username": "itsarturito",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/itsarturito",
+            "type": "text/html"
+          }
+        }
+      },
+      "creatorSummary": "Ehrmann",
+      "parsedDate": "2026-01-23",
+      "numChildren": 0
+    },
+    "csljson": {
+      "id": "4709830/PLJMP8T2",
+      "type": "speech",
+      "citation-key": "Ehrmann2026b",
+      "collection-title": "FORSCHUNGSMETHODEN UND DIGITAL HUMANITIES",
+      "container-title": "Master of Advanced studies in Archival,  Library and information science, Module 3A",
+      "genre": "Lecture",
+      "language": "French",
+      "publisher-place": "Lausanne, Switzerland",
+      "shortTitle": "MAS ALIS - Impresso Lecture",
+      "title": "Impresso II Media Monitoring of the Past – Beyond Borders",
+      "title-short": "MAS ALIS - Impresso Lecture",
+      "URL": "https://alis.unibe.ch/cas___mas_alis/studienziele/index_ger.html",
+      "author": [
+        {
+          "family": "Ehrmann",
+          "given": "Maud"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            23
+          ]
+        ]
+      }
+    }
+  },
+  {
     "key": "D7ZH3QDL",
-    "version": 12601,
+    "version": 16960,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -36,12 +271,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -53,7 +288,7 @@
     "csljson": {
       "id": "4709830/D7ZH3QDL",
       "type": "speech",
-      "citation-key": "RuppenCoutaz2023",
+      "citation-key": "ruppencoutaz_presse_2023",
       "genre": "EPFL SHS MA Course",
       "publisher-place": "EPFL, Lausanne",
       "title": "Presse et histoire numérique",
@@ -79,7 +314,7 @@
   },
   {
     "key": "87DVS5KQ",
-    "version": 11126,
+    "version": 16958,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -113,17 +348,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ruppen Coutaz et al.",
       "parsedDate": "2025",
       "numChildren": 0
@@ -131,7 +355,7 @@
     "csljson": {
       "id": "4709830/87DVS5KQ",
       "type": "speech",
-      "citation-key": "RuppenCoutaz2025b",
+      "citation-key": "ruppencoutaz_presse_2025",
       "genre": "EPFL SHS MA Course",
       "publisher-place": "EPFL, Lausanne",
       "title": "Presse et histoire numérique",
@@ -161,7 +385,7 @@
   },
   {
     "key": "IA4BUUX6",
-    "version": 12597,
+    "version": 16954,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -196,12 +420,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -213,7 +437,7 @@
     "csljson": {
       "id": "4709830/IA4BUUX6",
       "type": "speech",
-      "citation-key": "RuppenCoutaz2024",
+      "citation-key": "ruppencoutaz_presse_2024",
       "genre": "EPFL SHS MA Course",
       "publisher-place": "EPFL, Lausanne",
       "title": "Presse et histoire numérique",
@@ -239,7 +463,7 @@
   },
   {
     "key": "37582YIQ",
-    "version": 11121,
+    "version": 16955,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -274,12 +498,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -291,7 +515,7 @@
     "csljson": {
       "id": "4709830/37582YIQ",
       "type": "speech",
-      "citation-key": "Grandjean2025a",
+      "citation-key": "grandjean_presse_2025",
       "genre": "MA Course (1 semester)",
       "language": "French",
       "publisher-place": "Unidistance",
@@ -315,7 +539,7 @@
   },
   {
     "key": "IDPEVLHY",
-    "version": 11121,
+    "version": 16957,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -350,12 +574,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -367,7 +591,7 @@
     "csljson": {
       "id": "4709830/IDPEVLHY",
       "type": "speech",
-      "citation-key": "Grandjean2024",
+      "citation-key": "grandjean_presse_2024",
       "genre": "MA Course (1 semester)",
       "language": "French",
       "publisher-place": "Unidistance",
@@ -391,7 +615,7 @@
   },
   {
     "key": "26LQWPUW",
-    "version": 11121,
+    "version": 16956,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -426,12 +650,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -443,7 +667,7 @@
     "csljson": {
       "id": "4709830/26LQWPUW",
       "type": "speech",
-      "citation-key": "Grandjean2025b",
+      "citation-key": "grandjean_presse_2025a",
       "genre": "MA Course (1 semester)",
       "language": "French",
       "publisher-place": "Unidistance",
@@ -467,7 +691,7 @@
   },
   {
     "key": "85R43E46",
-    "version": 11119,
+    "version": 16952,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -502,12 +726,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -520,7 +744,7 @@
       "id": "4709830/85R43E46",
       "type": "speech",
       "abstract": "In dieser Unterrichtseinheit erfahren die Teilnehmenden Hintergrundinformationen zur technischen Aufbereitung von Volltexten für Information Retrieval (IR) und erlernen die Anwendung von IR-Techniken zur Bearbeitung von Forschungsfragen am Beispiel des Impresso-Projekts. Zu Beginn demonstrieren wir in der Impresso Web-App Techniken für Suchanfragen, auch unter spezialisierter Anwendung von Filtern aus Metadaten und Text-Mining-Resultaten. Anschließend verschaffen wir uns einen Überblick über Methoden, die derzeit für die Named Entity Erkennung und und das Named Entity Linking angewendet werden (Personen, Toponyme), und diskutieren die damit verbundenen Möglichkeiten und Herausforderungen. Es folgt eine Hands-On-Session, in der wir thematische Textsammlungen extrahieren/erstellen, mithilfe von maschineller und menschlicher Intelligenz. Danach möchten wir uns über die gesammelten Erfahrungen austauschen, zum Beispiel indem wir Resultate teilen und Fehler, bzw. Fehlerquellen, besprechen und analysieren. Die Einheit endet mit einer allgemeinen Reflektion zu datenbasierten Methoden und der Verwendung von maschineller Inhaltsanalyse von Texten.",
-      "citation-key": "Clematide2024",
+      "citation-key": "clematide_historische_2024",
       "event-title": "Summer School: Digitale Methoden der Zeitungsanalyse",
       "genre": "Summer school",
       "language": "German",
@@ -546,7 +770,7 @@
   },
   {
     "key": "VWI4HTGX",
-    "version": 11118,
+    "version": 16951,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -580,13 +804,24 @@
           }
         }
       },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
       "creatorSummary": "Michelet",
       "numChildren": 0
     },
     "csljson": {
       "id": "4709830/VWI4HTGX",
       "type": "speech",
-      "citation-key": "Michelet2024a",
+      "citation-key": "michelet_archives_08.10.24",
       "event-title": "Séminaires MA et BA en histoire contemporaine",
       "genre": "BA and MA classes",
       "publisher-place": "Université de Lausanne",
@@ -610,7 +845,7 @@
   },
   {
     "key": "NWXG9U85",
-    "version": 11118,
+    "version": 16949,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -644,13 +879,24 @@
           }
         }
       },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
       "creatorSummary": "Ruppen Coutaz and Michelet",
       "numChildren": 0
     },
     "csljson": {
       "id": "4709830/NWXG9U85",
       "type": "speech",
-      "citation-key": "RuppenCoutaz2025c",
+      "citation-key": "ruppencoutaz_lhistoire_12.3.25",
       "event-title": "Cours propédeutique en histoire contemporaine",
       "genre": "BA class",
       "publisher-place": "Université de Lausanne",
@@ -678,7 +924,7 @@
   },
   {
     "key": "VTHCV8ZR",
-    "version": 11118,
+    "version": 16950,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -712,13 +958,24 @@
           }
         }
       },
+      "lastModifiedByUser": {
+        "id": 4214855,
+        "username": "maudehrmann",
+        "name": "",
+        "links": {
+          "alternate": {
+            "href": "https://www.zotero.org/maudehrmann",
+            "type": "text/html"
+          }
+        }
+      },
       "creatorSummary": "Michelet",
       "numChildren": 0
     },
     "csljson": {
       "id": "4709830/VTHCV8ZR",
       "type": "speech",
-      "citation-key": "Michelet2025a",
+      "citation-key": "michelet_archives_26.3.25",
       "event-title": "Séminaire propédeutique en histoire contemporaine",
       "genre": "BA class",
       "publisher-place": "Université de Lausanne",
@@ -742,7 +999,7 @@
   },
   {
     "key": "C4U27K6V",
-    "version": 12595,
+    "version": 16948,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -776,17 +1033,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann, Maud",
       "parsedDate": "2024-02-27",
       "numChildren": 0
@@ -794,7 +1040,7 @@
     "csljson": {
       "id": "4709830/C4U27K6V",
       "type": "speech",
-      "citation-key": "EhrmannMaud2024",
+      "citation-key": "ehrmannmaud_explorer_2024",
       "event-title": "Atelier MA Histoire Contemporaine",
       "genre": "Guest Lecture",
       "publisher-place": "Fribourg, Switzerland",
@@ -818,7 +1064,7 @@
   },
   {
     "key": "CRRVWAKJ",
-    "version": 12587,
+    "version": 16947,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -852,17 +1098,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann",
       "parsedDate": "2023-12-15",
       "numChildren": 0
@@ -870,7 +1105,7 @@
     "csljson": {
       "id": "4709830/CRRVWAKJ",
       "type": "speech",
-      "citation-key": "Ehrmann2023b",
+      "citation-key": "ehrmann_explorer_2023",
       "event-title": "Master Of Advanced Studies In Archival, Library And Information Science (MAS Alis)",
       "genre": "Guest Lecture",
       "publisher-place": "Bern, Switizerland",
@@ -894,7 +1129,7 @@
   },
   {
     "key": "MRN4I55W",
-    "version": 12585,
+    "version": 16946,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -928,17 +1163,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann",
       "parsedDate": "2024-11-18",
       "numChildren": 0
@@ -946,7 +1170,7 @@
     "csljson": {
       "id": "4709830/MRN4I55W",
       "type": "speech",
-      "citation-key": "Ehrmann2024b",
+      "citation-key": "ehrmann_exploiter_2024",
       "genre": "Guest Lecture, Académie du Journalisme et des Médias (AJM)",
       "publisher-place": "Universtié de Neuchâtel",
       "title": "Exploiter les archives de medias numérisées",
@@ -969,7 +1193,7 @@
   },
   {
     "key": "DSBBJMW6",
-    "version": 12589,
+    "version": 16945,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1003,17 +1227,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2021-02-17",
       "numChildren": 0
@@ -1021,7 +1234,7 @@
     "csljson": {
       "id": "4709830/DSBBJMW6",
       "type": "speech",
-      "citation-key": "Ehrmann2021a",
+      "citation-key": "ehrmann_humanités_2021",
       "genre": "Formation Continue UNIL-EPFL",
       "publisher-place": "Online",
       "title": "Humanités numériques Introduction théorique et application pratique",
@@ -1052,7 +1265,7 @@
   },
   {
     "key": "IK9NP7TZ",
-    "version": 12588,
+    "version": 16944,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1086,17 +1299,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann et al.",
       "parsedDate": "2024-05-02",
       "numChildren": 0
@@ -1104,7 +1306,7 @@
     "csljson": {
       "id": "4709830/IK9NP7TZ",
       "type": "speech",
-      "citation-key": "Ehrmann2024c",
+      "citation-key": "ehrmann_histoire_2024",
       "event-title": "Formation Continue UNIL-EPFL",
       "genre": "Continued Training",
       "language": "french",
@@ -1137,7 +1339,7 @@
   },
   {
     "key": "8REXYSXD",
-    "version": 12586,
+    "version": 16943,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1171,17 +1373,6 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
       "creatorSummary": "Ehrmann and Romanello",
       "parsedDate": "2025-03-04",
       "numChildren": 0
@@ -1189,7 +1380,7 @@
     "csljson": {
       "id": "4709830/8REXYSXD",
       "type": "speech",
-      "citation-key": "Ehrmann2025",
+      "citation-key": "ehrmann_atelier_2025",
       "event-title": "EduNum 2025",
       "genre": "Continued training for secondary school teachers (HEP Vaud)",
       "publisher-place": "Lausanne, Switzerland",
@@ -1217,7 +1408,7 @@
   },
   {
     "key": "ENVR9LCP",
-    "version": 10890,
+    "version": 16940,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1252,12 +1443,12 @@
         }
       },
       "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
+        "id": 4214855,
+        "username": "maudehrmann",
         "name": "",
         "links": {
           "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
+            "href": "https://www.zotero.org/maudehrmann",
             "type": "text/html"
           }
         }
@@ -1267,14 +1458,14 @@
     "csljson": {
       "id": "4709830/ENVR9LCP",
       "type": "speech",
-      "citation-key": "zotero-item-3370",
+      "citation-key": "_digitisation_",
       "event-title": "Ranke 2",
       "title": "The digitisation of newspapers: how to turn a page"
     }
   },
   {
     "key": "4BJYG2RG",
-    "version": 12467,
+    "version": 17453,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1352,7 +1543,7 @@
   },
   {
     "key": "YBS89Y9S",
-    "version": 12465,
+    "version": 17399,
     "library": {
       "type": "group",
       "id": 1486708,
@@ -1386,18 +1577,7 @@
           }
         }
       },
-      "lastModifiedByUser": {
-        "id": 7205131,
-        "username": "itsarturito",
-        "name": "",
-        "links": {
-          "alternate": {
-            "href": "https://www.zotero.org/itsarturito",
-            "type": "text/html"
-          }
-        }
-      },
-      "creatorSummary": "Ehrmann, Maud and Stroëbel, Phillip",
+      "creatorSummary": "Ehrmann and Stroëbel, Phillip",
       "parsedDate": "2018-10-23",
       "numChildren": 0
     },
@@ -1405,14 +1585,14 @@
       "id": "4709830/YBS89Y9S",
       "type": "speech",
       "abstract": "Quick presentation of impresso project, presentation of data management and system architecture, presentation of HTR experiments on NZZ.",
-      "citation-key": "EhrmannMaud2018a",
+      "citation-key": "ehrmann_guest_2018",
       "genre": "Guest Lecture",
       "publisher-place": "Zurich",
       "title": "Guest lecture for the seminar \"History in a Digitized World\" of Prof. Martin Dusinberre and Dr. Tobias Hodel, Zurich History department.",
       "URL": "https://drive.google.com/drive/folders/1t_ewhUyI2GTHuXag3QgDtvVSZ6K-2EIW?ogsrc=32",
       "author": [
         {
-          "family": "Ehrmann, Maud",
+          "family": "Ehrmann",
           "given": ""
         },
         {
