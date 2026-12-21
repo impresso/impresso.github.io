@@ -81,5 +81,5 @@ We look forward to seeing you there!
 
 ## Publications
 
-Curious to explore the research we published in 2026? You can find the full list of publications, along with our earlier work, on the [Impresso publications page](/ouputs/).
+Curious to explore the research we published in 2026? You can find the full list of publications, along with our earlier work, on the [Impresso publications page](/outputs/).
 
