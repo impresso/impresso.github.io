@@ -310,7 +310,8 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p>With partial access, you may see the player and read the transcript even if you cannot play the recording.</p>
 
 <p><b>How reliable are the transcripts?</b></p>
-<p>Impresso uses automatic speech recognition (ASR) to convert speech into searchable text. Names and unfamiliar words can be misrecognised, especially when speakers overlap or the recording quality is poor. Before analysing or quoting a passage, check it against the recording whenever possible.</p>
+<p>The organisations that provide the recordings use automatic speech recognition (ASR) to produce the transcripts you search in Impresso. Even clear speech can be <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#i-have-noticed-mistakes'>transcribed incorrectly</a>, especially when speakers switch languages or a voice-over overlaps with the original speech.</p>
+<p>Before analysing or quoting a passage, check it against the recording whenever your access permissions allow.</p>
 
 <p><b>Citing a radio broadcast</b></p>
 <p>Open the <b>Cite as</b> tab for citation details. Include the episode title, programme, broadcast date, archive and a link to the item. If you refer to a particular passage, add its timestamp. See the <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#how-can-i-cite-impresso'>guidance on citing Impresso material</a> for examples and conditions on quotations.</p>
