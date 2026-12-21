@@ -142,7 +142,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p>For example, to study newspaper coverage of the opening months of the First World War, enter <b>1914-07-28</b> as the start date and <b>1914-12-31</b> as the end date.</p>
 <p><img src='/assets/images/faqs/publication-date-2x.png' alt='Publication date timeline with Published between set to 28 July and 31 December 1914 and the Apply button below.'></p>
 <p>You can change the dates later or click <b>Reset</b> in the Publication date filter to remove the date restriction.</p>
-<p>Switching between <a href='https://impresso-project.ch/faq/search-features/#relative-vs-absolute-year-graph'>SUM and %</a> or between the <a href='https://impresso-project.ch/faq/search-features/#linear-vs-power-scale-year-graph'>LINEAR and POWER scales</a> changes how the timeline displays your results. It leaves your date range unchanged.</p>
+<p>Switching between <a href='https://impresso-project.ch/app/faq#relative-vs-absolute-year-graph'>SUM and %</a> or between the <a href='https://impresso-project.ch/app/faq#linear-vs-power-scale-year-graph'>LINEAR and POWER scales</a> changes how the timeline displays your results. It leaves your date range unchanged.</p>
 
 ## How do Media source, Provider, Media type and Source medium differ? {#how-do-media-source-provider-media-type-and-source-medium-differ}
 
@@ -162,7 +162,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 
 <p><b>How can I combine these filters?</b></p>
 <p>To research French radio coverage of influenza, search for <i>grippe</i> and select <b>radio broadcast</b> under <b>Media type</b>. Choose <b>INA</b> under <b>Provider</b> and <i>Le téléphone sonne</i> under <b>Media source</b>. Use <b>Source medium</b> to narrow the results further where several formats are available.</p>
-<p>Learn more about <a href='https://impresso-project.ch/faq/about-the-impresso-project/#which-newspapers'>the Impresso corpus</a> and <a href='https://impresso-project.ch/faq/search-features/#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>how to find, listen to and cite a radio broadcast</a>.</p>
+<p>Learn more about <a href='https://impresso-project.ch/app/faq#which-newspapers'>the Impresso corpus</a> and <a href='https://impresso-project.ch/app/faq#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>how to find, listen to and cite a radio broadcast</a>.</p>
 
 ## What is the difference between SUM and %? {#relative-vs-absolute-year-graph}
 
@@ -313,7 +313,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p>Impresso uses automatic speech recognition (ASR) to convert speech into searchable text. Names and unfamiliar words can be misrecognised, especially when speakers overlap or the recording quality is poor. Before analysing or quoting a passage, check it against the recording whenever possible.</p>
 
 <p><b>Citing a radio broadcast</b></p>
-<p>Open the <b>Cite as</b> tab for citation details. Include the episode title, programme, broadcast date, archive and a link to the item. If you refer to a particular passage, add its timestamp. See the <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#how-can-i-cite-impresso'>guidance on citing Impresso material</a> for examples and conditions on quotations.</p>
+<p>Open the <b>Cite as</b> tab for citation details. Include the episode title, programme, broadcast date, archive and a link to the item. If you refer to a particular passage, add its timestamp. See the <a href='https://impresso-project.ch/app/faq#how-can-i-cite-impresso'>guidance on citing Impresso material</a> for examples and conditions on quotations.</p>
 
 ## How do search modes work? {#how-do-search-modes-work}
 

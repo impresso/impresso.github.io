@@ -46,7 +46,7 @@ Impresso uses automated methods to make historical newspapers and radio broadcas
 
 ### The OCR quality filter lets you restrict your search to texts with a particular estimated recognition quality. Higher scores generally indicate more readable transcripts, although individual words may still be incorrect.
 
-<p>The OCR quality score ranges from 0 to 1. A higher score indicates that a larger proportion of the distinct word forms assessed appear in the reference vocabulary. See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#What-OCR'>How does Impresso estimate OCR quality?</a> for a worked example.</p>
+<p>The OCR quality score ranges from 0 to 1. A higher score indicates that a larger proportion of the distinct word forms assessed appear in the reference vocabulary. See <a href='https://impresso-project.ch/app/faq#What-OCR'>How does Impresso estimate OCR quality?</a> for a worked example.</p>
 
 <p><b>How to use the filter</b></p>
 <ol>
@@ -183,7 +183,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Try <i>Washington commanded the army</i> and <i>The embassy opened in Washington</i>. Does the system recognise <i>Washington</i> in both sentences? How does the surrounding text affect the category and the suggested link?</p>
 
 <p><b>Why is this useful?</b></p>
-<p>You can use <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#what-do-person-location-and-organisation-filters-match'>named entity filters</a> to refine searches and investigate relationships between people, places and organisations.</p>
+<p>You can use <a href='https://impresso-project.ch/app/faq#what-do-person-location-and-organisation-filters-match'>named entity filters</a> to refine searches and investigate relationships between people, places and organisations.</p>
 <p>Recognition and linking are automated processes. Some names may be missed, incorrectly classified or linked to the wrong entity.</p>
 
 <p><b>Learn more</b></p>
@@ -245,7 +245,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li>Try alternative spellings and compare entity filters with keyword searches.</li>
   <li>Inspect several examples before drawing conclusions from automatically generated statistics.</li>
 </ul>
-<p>To <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#i-would-like-to-give-feedback'>report a problem</a>, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
+<p>To <a href='https://impresso-project.ch/app/faq#i-would-like-to-give-feedback'>report a problem</a>, use <b>Send feedback</b> and include a link to the affected item, a description of the error and, where possible, the expected reading or identification.</p>
 
 ## What is topic modelling? {#what-is-topic-modeling}
 
@@ -357,7 +357,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 <p><b>Learn more</b></p>
 <ul>
-  <li>See <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#how-are-topic-labels-generated'>How are topic labels generated, and how reliable are they?</a> for guidance on interpreting labels and confidence ratings.</li>
+  <li>See <a href='https://impresso-project.ch/app/faq#how-are-topic-labels-generated'>How are topic labels generated, and how reliable are they?</a> for guidance on interpreting labels and confidence ratings.</li>
   <li>Use the <a href='https://huggingface.co/spaces/simon-clmtd/topics-exploration-v3'>Impresso Topic Explorer</a> on Hugging Face to compare the relative frequency of topics across decades within a language.</li>
 </ul>
 
@@ -429,7 +429,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Open <a href='https://impresso-project.ch/app/text-reuse'>Text Reuse</a> and enter search terms or apply filters. For example, <a href='https://impresso-project.ch/app/text-reuse?p=1&amp;sq=CgIYAgoOEAIYByABKgZncmlwcGUKEAgCEAIYByABKgZ2YWNjaW4=&amp;sort=date'>search for <i>grippe</i> while excluding <i>vaccin</i></a> to explore French reports on influenza.</p>
 <p><b>Overview</b> summarises characteristics of your results, including newspapers, countries, languages, topics and named entities.</p>
 <p><img src='/assets/images/faqs/reuse-overview-2x.png' alt='Overview of passages containing grippe and excluding vaccin, grouped by newspaper, country and language.'></p>
-<p><b>Clusters</b> shows one result for each matching cluster. <b>Passages</b> lists individual matching passages and lets you <a href='https://impresso-project.ch/faq/text-reuse-filters/#how-to-compare-text-reuse-passages'>compare them with other passages in the same cluster</a>.</p>
+<p><b>Clusters</b> shows one result for each matching cluster. <b>Passages</b> lists individual matching passages and lets you <a href='https://impresso-project.ch/app/faq#how-to-compare-text-reuse-passages'>compare them with other passages in the same cluster</a>.</p>
 <p><img src='/assets/images/faqs/reuse-passages-2x.png' alt='Passages from 1832 and 1833 with their cluster sizes, lexical overlap, time spans and comparison buttons.'></p>
 
 <p><b>Interpreting the results</b></p>
@@ -510,6 +510,6 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 ### An error ID is a unique identifier associated with a technical error in the Impresso Web App. It helps the Impresso team investigate the problem when you report it.
 
 <p>If an error message includes an error ID, you will find it in square brackets alongside the message.</p>
-<p>Click <a href='https://impresso-project.ch/faq/access-to-and-use-of-the-impresso-corpus/#i-would-like-to-give-feedback'>Send feedback</a> and select <b>Report a Problem</b>. The form may already list the error and its ID under <b>Errors that will be reported</b>.</p>
+<p>Click <a href='https://impresso-project.ch/app/faq#i-would-like-to-give-feedback'>Send feedback</a> and select <b>Report a Problem</b>. The form may already list the error and its ID under <b>Errors that will be reported</b>.</p>
 <p>Describe what you were doing when the error occurred. If you report the problem by email, include the error ID or a screenshot of the error message, together with a link to the affected page.</p>
 <p>An error ID is different from the identifier of an article or broadcast. Mistakes in a transcription, such as incorrectly recognised words, can be reported as data issues without an error ID.</p>

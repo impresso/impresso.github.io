@@ -46,7 +46,7 @@ order: 7
 <p>You can start with a single query. Once you have entered both queries, read the three columns from left to right.</p>
 <ul>
   <li><b>A</b> shows all items matching the first query.</li>
-  <li><b>The middle column</b> shows items matching both queries, also called the <a href='https://impresso-project.ch/faq/inspect-and-compare/#what-is-the-intersection-in-inspect-and-compare'>intersection</a>.</li>
+  <li><b>The middle column</b> shows items matching both queries, also called the <a href='https://impresso-project.ch/app/faq#what-is-the-intersection-in-inspect-and-compare'>intersection</a>.</li>
   <li><b>B</b> shows all items matching the second query.</li>
 </ul>
 <p><img src='/assets/images/faqs/inspect-years-2x.png' alt='Inspect showing the Martin Luther query on the left, results in common in the middle and the Huldrych Zwingli query on the right, with publication year charts.'></p>

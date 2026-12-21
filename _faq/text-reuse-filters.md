@@ -71,7 +71,7 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 <p>Lexical overlap ignores word order. A score of 80% does not mean that 80% of a passage was copied verbatim.</p>
 
 <p><b>How can I use this filter?</b></p>
-<p>Start with a high minimum overlap to find closely matching passages. Lower the threshold to explore more substantial variations. <a href='https://impresso-project.ch/faq/text-reuse-filters/#how-to-compare-text-reuse-passages'>Compare individual passages</a> to see what accounts for the differences.</p>
+<p>Start with a high minimum overlap to find closely matching passages. Lower the threshold to explore more substantial variations. <a href='https://impresso-project.ch/app/faq#how-to-compare-text-reuse-passages'>Compare individual passages</a> to see what accounts for the differences.</p>
 <p><img src='/assets/images/faqs/reuse-overlap-span-2x.png' alt='Lexical overlap and Time span in days histograms with sliders for selecting a percentage range and an interval in days.'></p>
 
 ## What is the time span of a text reuse cluster? {#text-reuse-filter-textReuseClusterDayDelta}
@@ -135,10 +135,10 @@ Use the **text reuse filters** to explore when passages appeared, how often they
 
 <p>Each cluster has an identifier and several descriptive measures.</p>
 <ul>
-  <li><a href='https://impresso-project.ch/faq/text-reuse-filters/#text-reuse-filter-textReuseClusterSize'>Cluster size</a> counts all passages in the cluster.</li>
+  <li><a href='https://impresso-project.ch/app/faq#text-reuse-filter-textReuseClusterSize'>Cluster size</a> counts all passages in the cluster.</li>
   <li><b>Earliest and latest publication dates</b> mark the first and last detected occurrences in the processed corpus.</li>
-  <li><a href='https://impresso-project.ch/faq/text-reuse-filters/#text-reuse-filter-textReuseClusterDayDelta'>Time span</a> measures the interval between those dates.</li>
-  <li><a href='https://impresso-project.ch/faq/text-reuse-filters/#text-reuse-filter-textReuseClusterLexicalOverlap'>Lexical overlap</a> measures how much vocabulary the passages share.</li>
+  <li><a href='https://impresso-project.ch/app/faq#text-reuse-filter-textReuseClusterDayDelta'>Time span</a> measures the interval between those dates.</li>
+  <li><a href='https://impresso-project.ch/app/faq#text-reuse-filter-textReuseClusterLexicalOverlap'>Lexical overlap</a> measures how much vocabulary the passages share.</li>
 </ul>
 <p>For example, a cluster of five passages with 43.64% lexical overlap over 979 days brings together five occurrences published over nearly three years.</p>
 <p>Inspect the individual passages and their publication contexts to see how regularly the text appeared and whether some versions are more similar than others. The metadata alone cannot establish which publication first produced the text.</p>
