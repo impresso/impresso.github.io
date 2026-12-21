@@ -310,7 +310,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p>With partial access, you may see the player and read the transcript even if you cannot play the recording.</p>
 
 <p><b>How reliable are the transcripts?</b></p>
-<p>The organisations that provide the recordings use automatic speech recognition (ASR) to produce the transcripts you search in Impresso. Even clear speech can be <a href='https://impresso-project.ch/faq/data-processing-and-text-analysis/#i-have-noticed-mistakes'>transcribed incorrectly</a>, especially when speakers switch languages or a voice-over overlaps with the original speech.</p>
+<p>The organisations that provide the recordings use automatic speech recognition (ASR) to produce the transcripts you search in Impresso. Even clear speech can be <a href='https://impresso-project.ch/app/faq#i-have-noticed-mistakes'>transcribed incorrectly</a>, especially when speakers switch languages or a voice-over overlaps with the original speech.</p>
 <p>Before analysing or quoting a passage, check it against the recording whenever your access permissions allow.</p>
 
 <p><b>Citing a radio broadcast</b></p>
