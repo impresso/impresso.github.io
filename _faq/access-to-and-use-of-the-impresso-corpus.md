@@ -23,7 +23,9 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li><b>Student User</b> — With proof of enrolment, you can access additional protected material alongside the Basic User features.</li>
   <li><b>Academic User</b> — With proof of academic affiliation, you can access additional protected material alongside the Basic User features.</li>
 </ul>
+<p><b>Special Membership</b> can provide additional access to material from particular data providers. The conditions depend on the institution and the material concerned. If this option is available for your account, open your account menu and select <b>View Special Membership</b>.</p>
 <p>The <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> lists permissions separately for scans, transcripts, images, audio and exports. Check the entry for the type of material you need.</p>
+<p>When searching, you may need to select several access categories to include the material available to you. See <a href='https://impresso-project.ch/app/faq#why-does-filtering-by-user-plan-hide-some-items'>Why does filtering by user plan hide some items I can access?</a></p>
 
 ## Why does filtering by user plan hide some items I can access? {#why-does-filtering-by-user-plan-hide-some-items}
 
@@ -61,7 +63,14 @@ You can explore Impresso without an account. What you can read, listen to or dow
 
 <p>For example, you can explore the <i>Journal de Genève</i> with a Basic User account. Exporting its transcripts requires at least a Student User plan. Check the <a href='https://impresso-project.ch/datalab/corpus-overview/'>corpus overview</a> for the requirements that apply to your source.</p>
 <p>For radio broadcasts, sign in to open the item. Access to the transcript and permission to play the recording can differ.</p>
-<p>In text search, use <b>Availability in Web App</b>, <b>Transcript availability</b> or <b>Facsimile availability</b> to narrow your results. A facsimile is a scan of the original page. Check the item’s access information to see what you can open with your plan.</p>
+<p>In Search Text, you can narrow your results using three availability filters.</p>
+<ul>
+  <li><b>Availability in Web App</b> — Find items available for exploration under the selected access categories.</li>
+  <li><b>Transcript availability</b> — Find items whose transcripts are available under the selected access categories.</li>
+  <li><b>Facsimile availability</b> — Find items whose original scanned pages are available under the selected access categories.</li>
+</ul>
+<p>Your user plan may cover several categories. See <a href='https://impresso-project.ch/app/faq#why-does-filtering-by-user-plan-hide-some-items'>Why does filtering by user plan hide some items I can access?</a></p>
+<p>Check the item’s access information to see which permissions apply to your account.</p>
 <p>If a page or recording is missing from the archive, changing plans won’t make it available.</p>
 
 ## Can I use Impresso in the classroom? {#can-i-use-impresso-interface-in-the-classroom}
