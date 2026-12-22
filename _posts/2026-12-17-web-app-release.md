@@ -92,8 +92,6 @@ As more content becomes available in the Web App, we are making it easier to sha
   <div data-csl-entry-id="NWGZ-1899-12-23-a-i0021" class="csl-entry">Letters and Essays. (1899, December 23). <i>Northern Weekly Gazette</i>, 2. British Library (BL). https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021</div>
 </div><a href="https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021" target="_blank" rel="noopener noreferrer">→ link</a></div></div>
 
-> Letters and Essays. (1899, December 23). *Northern Weekly Gazette*, 2. British Library (BL). [https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021](https://impresso-project.ch/app/content-item/NWGZ-1899-12-23-a-i0021)
-
 ## Designed with our users
 
 This release is the result of intensive co-design work. Many ideas came from colleagues and partners, some of whom built small prototypes with AI-assisted coding tools to test their concepts visually before we implemented them. The [Impresso@BnF Datathon](INSERT_DATATHON_BLOGPOST_URL) in Paris on 28–30 October 2026 added further inspiration, and a fair share of technical challenges.
