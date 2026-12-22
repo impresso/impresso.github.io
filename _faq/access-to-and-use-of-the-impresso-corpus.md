@@ -131,7 +131,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p>Choose this option to ask about data availability or terms of use, share your experience with Impresso or suggest improvements.</p>
 <p><b>Report a Problem</b></p>
 <p>Choose this option if you encounter a problem with the interface or the data. If you are unsure about its origin, select <b>I don't know</b>.</p>
-<p><img src='/assets/images/faqs/feedback-report-problem-2x.png' alt='Report a Problem tab of the Impresso feedback form with the options Interface, Data and I don’t know, a details field and an optional email field.' style='width: 291px; height: 400px;'></p>
+<p><img src='/assets/images/faqs/feedback-report-problem-2x.png' alt='Report a Problem tab of the Impresso feedback form with the options Interface, Data and I don’t know, a details field and an optional email field.' style='width: 291px; max-width: 100%; height: auto; aspect-ratio: 291 / 400;'></p>
 <p>To help us investigate, please answer three questions.</p>
 <ul>
   <li>What were you trying to do?</li>
