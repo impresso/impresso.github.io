@@ -3,6 +3,9 @@ name: Fetch Zotero Data
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   fetch_data:
     runs-on: ubuntu-latest
