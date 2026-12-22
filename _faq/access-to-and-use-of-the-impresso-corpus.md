@@ -25,6 +25,29 @@ You can explore Impresso without an account. What you can read, listen to or dow
 </ul>
 <p>The <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> lists permissions separately for scans, transcripts, images, audio and exports. Check the entry for the type of material you need.</p>
 
+## Why does filtering by user plan hide some items I can access? {#why-does-filtering-by-user-plan-hide-some-items}
+
+### The availability filters match the access categories you select. Your user plan may cover several categories. Select each one you want to include in your search.
+
+<p>Suppose you have an Academic User account. If you select only <b>Academic User Plan</b> under <b>Availability in Web App</b>, your results will leave out items listed only under <b>Basic User Plan</b> or <b>Public Domain</b>, even though you can access them.</p>
+<p>To include all three categories, follow these steps.</p>
+<ol>
+  <li>Open <b>Availability in Web App</b> in the Search Text sidebar.</li>
+  <li>Select <b>Basic User Plan</b>, <b>Public Domain</b> and <b>Academic User Plan</b>.</li>
+  <li>Click <b>Apply</b>.</li>
+</ol>
+<p><img src='/assets/images/faqs/availability-filter-2x.png' alt='Availability in Web App with Basic User Plan, Public Domain and Academic User Plan selected, ready to apply.' style='width: 332px; max-width: 100%; height: auto; aspect-ratio: 332 / 251;'></p>
+<p>Your results will include items matching any of the three selected categories.</p>
+<p>The same principle applies to <b>Transcript availability</b> and <b>Facsimile availability</b>. The categories you see may differ because permissions to explore an item, read its transcript and view its scan can vary.</p>
+<p>Selecting an access category does not grant additional permissions.</p>
+<p><b>Learn more</b></p>
+<ul>
+  <li><a href='https://impresso-project.ch/app/plans'>Compare user plans and their permissions</a>.</li>
+  <li>Find out <a href='https://impresso-project.ch/app/faq#how-do-i-request-a-change-of-user-plan'>how to request a change of user plan</a>.</li>
+  <li>Check the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Impresso corpus overview</a> for access conditions for individual media sources.</li>
+  <li>If available for your account, select <b>View Special Membership</b> in your account menu to review additional access arrangements with individual data providers.</li>
+</ul>
+
 ## How do I request a change of user plan? {#how-do-i-request-a-change-of-user-plan}
 
 ### Sign in, open the menu under your name in the top-right corner and select Request change of plan. Choose the plan that matches your current status.
