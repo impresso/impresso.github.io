@@ -23,6 +23,13 @@ bundle install
 bundle exec jekyll serve
 ```
 
+If you use [rbenv](https://github.com/rbenv/rbenv), set the Ruby version and run:
+
+```bash
+rbenv local 3.4.12
+rbenv exec bundle install && rbenv exec bundle exec jekyll serve
+```
+
 Your local site resides here now: [localhost:4000](http://localhost:4000/)
 
 Details on [setting up your GitHub Pages site locally with Jekyll](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/)
@@ -153,3 +160,31 @@ date: YYYY-MM-DD # Publication date of the blogpost, optional if date in the fil
 +     caption: 'Figure 1: Caption of the figure'
 ---
 ```
+
+## How to add an image to a FAQ entry
+
+Store the image under `assets/images/` and reference it from the `_faq/*.md` page with an `<img>` tag. Every FAQ image needs an inline `style` that reserves its space, so that the page does not shift while images load (this keeps anchor links on the right heading). The script computes it for you, fitting the image in a 400x400 px frame:
+
+```bash
+node scripts/nodejs/faq-image-sizes.ts                              # update the _faq pages
+node scripts/nodejs/faq-image-sizes.ts --max-width 500 --max-height 300
+node scripts/nodejs/faq-image-sizes.ts --check                      # only report, exit 1 if out of date
+```
+
+It requires Node 24 or later and writes `style='width: Wpx; max-width: 100%; height: auto; aspect-ratio: W / H;'`, keeping any other CSS already present. The `FAQ image sizes` GitHub workflow runs the `--check` mode on pull requests and fails if an image has no up-to-date style, is missing, or is not under `/assets/`. Run the script locally and commit the result to fix it.
+
+## How to update the publication lists from Zotero
+
+The `_data/*.json` files for publications, presentations, datasets, etc. are downloaded from the impresso Zotero group (id `1486708`) with `scripts/nodejs/zotero.ts`. It requires Node 24 or later:
+
+```bash
+cd scripts/nodejs
+npm install
+export ZOTERO_TOKEN=...   # Zotero API key, needed for the private collections
+node zotero.ts download-collection <gid> <cid> <output>   # one collection, e.g. 1486708 SPFKFKMN ../../_data/scientificPublications.json
+node zotero.ts download-group <gid> <output>              # all the items of a group
+node zotero.ts --help
+npm run typecheck                                         # type check the scripts
+```
+
+The `Fetch Zotero Data` GitHub workflow (manual run from the Actions tab) downloads all the collections, using the `ZOTERO_TOKEN` repository secret, and commits the changed files.
