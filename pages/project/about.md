@@ -35,7 +35,7 @@ We thank the [Swiss National Science Foundation (SNSF)](https://www.snf.ch/en) a
 ### Principal investigators of the second Impresso project
 
 - [Maud Ehrmann](/people/maud-ehrmann/), Digital Humanities Laboratory, EPFL
-- [Simon Clematide](/people/simon-clematide/), Department of Computational Linguistics, Zurich University
+- [Simon Clematide](/people/simon-clematide/), Department of Artificial Intelligence for Language and Speech, University of Zurich
 - [Raphaëlle Ruppen Coutaz](/people/raphaelleruppen), History Department, Lausanne University
 - [Marten Düring](/people/marten-duering/), Centre for Contemporary and Digital History, Luxembourg University
 

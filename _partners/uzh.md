@@ -1,10 +1,10 @@
 ---
 category: core-partner
 ordering: 02-uzh
-title: Department of Computational Linguistics, UZH.
+title: Department of Artificial Intelligence for Language and Speech
 picture: /assets/images/uzh-logo.jpg
 logo: logos/UZH.svg
-description: Institute of Computational Linguistics Zurich University, Switzerland
+description: Department of Artificial Intelligence for Language and Speech, Switzerland
 remoteUrl: https://www.cl.uzh.ch/en.html
 ---
 
