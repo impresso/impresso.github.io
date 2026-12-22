@@ -8,10 +8,10 @@ theme_bootstrap_layout:
 keep_files: [pagefind]
 base: https://impresso-project.ch
 default_author:
-  title: impresso team
+  title: Impresso team
   slug: impresso-team
   url: /author/impresso-team
-title: impresso
+title: Impresso
 lang: en
 languages: ['en', 'fr', 'de']
 timezone: Europe/Zurich
