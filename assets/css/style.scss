@@ -38,29 +38,27 @@ figure.respect-margin img {
 
 // FAQ screenshots: same frame as the blog figures (see figure styles in _layouts/page.html)
 .Page__contents p:has(> img[src^="/assets/images/faqs/"]) {
-  color: var(--bs-light);
   background: var(--bs-dark);
   padding: 1px;
   border-radius: 5px;
   overflow: hidden;
   margin: 1rem 0 0.5rem;
-}
-.Page__contents p > img[src^="/assets/images/faqs/"] {
-  display: block;
+  width: fit-content;
   max-width: 100%;
-  border-top-left-radius: 4.5px;
-  border-top-right-radius: 4.5px;
-  border: 1px solid var(--bs-dark);
-}
-@media (min-width: 992px) {
-  .Page__contents p:has(> img[src^="/assets/images/faqs/"]) {
+
+  @media (min-width: 992px) {
     margin: 0.5rem -0.5rem 0 !important;
   }
-}
-@media (min-width: 1200px) {
-  .Page__contents p:has(> img[src^="/assets/images/faqs/"]) {
+  @media (min-width: 1200px) {
     max-width: 50%;
     margin: 1rem 0 0.5rem !important;
+  }
+
+  > img {
+    display: block;
+    max-width: 100%;
+    border-radius: 4.5px 4.5px 0 0;
+    border: 1px solid var(--bs-dark);
   }
 }
 
