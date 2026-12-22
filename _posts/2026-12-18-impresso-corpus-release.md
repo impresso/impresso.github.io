@@ -31,7 +31,8 @@ Bringing such diverse material together also requires a common way to represent 
 
 ## What is new in this release
 
-This release adds 619 titles to the corpus. The British Library (BL), the Institut national de l'audiovisuel (INA), Radio Télévision Suisse (RTS) and Swissinfo join the corpus for the first time, while the National Library of France (BnF), the Bibliothèque cantonale et universitaire de Lausanne (BCUL) and the National Library of Luxembourg (BnL) contribute many additional titles.
+This release adds 619 titles to the corpus. The British Library (BL), the Institut national de l'audiovisuel (INA), Radio Télévision Suisse (RTS) and Swissinfo join the corpus for the first time, while the National Library of France (BnF), the Bibliothèque cantonale et universitaire de Lausanne (BCUL) and the National Library of Luxembourg (BnL) contribute many additional titles.  
+
 
 | Partner | New titles | Total titles |
 | --- | ---: | ---: |
@@ -42,6 +43,7 @@ This release adds 619 titles to the corpus. The British Library (BL), the Instit
 | Institut national de l'audiovisuel (INA) | 44 | 44 |
 | Bibliothèque cantonale et universitaire de Lausanne (BCUL) | 35 | 78 |
 | Swissinfo | 5 | 5 |
+
 
 Altogether, the corpus now brings together collections from 12 partners: 659 newspaper titles and 94 radio titles. Compared with the previous release (2025-05), it has grown as follows:
 
@@ -54,12 +56,13 @@ Altogether, the corpus now brings together collections from 12 partners: 659 new
 | Images | 4,002,089 | 8,619,651 |
 | Tokens | 15.7 billion | 35.6 billion |
 
-The corpus also includes 72,843 radio recordings.
+
+The corpus also includes 72,843 radio recordings. The three largest collections, from the BnF, the British Library and the Swiss National Library (SNL), together hold about 80% of all tokens.
+
 
 {% assign figure=page.figure[0] %}
 {% include figure.html %}
 
-The three largest collections, from the BnF, the British Library and the Swiss National Library (SNL), together hold about 80% of all tokens.
 
 ## A transnational and transmedia corpus
 
@@ -95,12 +98,11 @@ A corpus of this size and diversity is uneven, and it is worth knowing where.
 {% assign figure=page.figure[4] %}
 {% include figure.html %}
 
-**Access.** Access to content depends on your user plan, as described in our Terms of Use. About a quarter of the corpus is open to all users, including most of the British Library collections and part of the BnF ones. The Basic plan covers nearly half of the corpus, mostly from the Swiss National Library, while the content reserved for the Academic plan comes almost entirely from the BnF.
+**Access.** Access to content depends on your user plan, as described in our Terms of Use. About a quarter of the corpus is open to all users, including most of the British Library collections and part of the BnF ones. The Basic plan covers nearly half of the corpus, mostly from the Swiss National Library, while the content reserved for the Academic plan comes almost entirely from the BnF. The [release card](https://github.com/impresso/impresso-data-release/releases/tag/2026-10) provides further statistics for each of these points.
 
 {% assign figure=page.figure[5] %}
 {% include figure.html %}
 
-The [release card](https://github.com/impresso/impresso-data-release/releases/tag/2026-10) provides further statistics for each of these points.
 
 ## What comes next
 
