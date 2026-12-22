@@ -1,5 +1,6 @@
-// Usage: node faq-image-sizes.ts [--max-width 400] [--max-height 400] [--dry-run] [--check]
-// Sets inline CSS width/height on every <img> in ../../_faq so it fits the frame.
+// Usage: node faq-image-sizes.ts [--max-width 400] [--max-height 400] [--dry-run] [--check] [--force] [--help]
+// Sets responsive inline CSS (width, max-width, height:auto, aspect-ratio) on every
+// <img> in ../../_faq so it fits the frame and reserves its space before loading.
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
@@ -7,14 +8,35 @@ import { parseArgs } from 'node:util';
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const FAQ_DIR = path.join(ROOT, '_faq');
 
+const HELP = `Usage: node scripts/nodejs/faq-image-sizes.ts [options]
+
+Sets responsive inline CSS (width, max-width, height:auto, aspect-ratio) on every
+<img> in _faq so it fits the frame and reserves its space before loading.
+Images that already have a width and aspect-ratio style are skipped unless --force is used.
+
+Options:
+  --max-width <px>    Maximum frame width (default: 400)
+  --max-height <px>   Maximum frame height (default: 400)
+  --dry-run           Report what would change without writing files
+  --check             Like --dry-run, but exit with code 1 if anything is out of date
+  --force             Recompute the style of all images, even those already sized
+  -h, --help          Show this help
+`;
+
 const { values } = parseArgs({
   options: {
     'max-width': { type: 'string', default: '400' },
     'max-height': { type: 'string', default: '400' },
     'dry-run': { type: 'boolean', default: false },
     check: { type: 'boolean', default: false },
+    force: { type: 'boolean', default: false },
+    help: { type: 'boolean', short: 'h', default: false },
   },
 });
+if (values.help) {
+  console.log(HELP);
+  process.exit(0);
+}
 const maxW = Number(values['max-width']);
 const maxH = Number(values['max-height']);
 if (!(maxW > 0) || !(maxH > 0)) throw new Error('max-width and max-height must be positive numbers');
@@ -60,8 +82,13 @@ function setStyle(style: string, size: Size): string {
   const props = style
     .split(';')
     .map((s) => s.trim())
-    .filter((s) => s && !/^(width|height)\s*:/i.test(s));
-  props.push(`width: ${size.width}px`, `height: ${size.height}px`);
+    .filter((s) => s && !/^(width|height|max-width|aspect-ratio)\s*:/i.test(s));
+  props.push(
+    `width: ${size.width}px`,
+    'max-width: 100%',
+    'height: auto',
+    `aspect-ratio: ${size.width} / ${size.height}`,
+  );
   return props.join('; ') + ';';
 }
 
@@ -84,6 +111,7 @@ for (const file of fs.readdirSync(FAQ_DIR).filter((f) => f.endsWith('.md'))) {
 
     const styleRe = /\bstyle\s*=\s*(['"])(.*?)\1/i;
     const m = styleRe.exec(tag);
+    if (m && !values.force && /(^|;)\s*width\s*:/i.test(m[2]) && /(^|;)\s*aspect-ratio\s*:/i.test(m[2])) return tag;
     if (m) return tag.replace(styleRe, `style='${setStyle(m[2], size)}'`);
     return tag.replace(/\s*\/?>$/, (end) => ` style='${setStyle('', size)}'${end.trim()}`);
   });
