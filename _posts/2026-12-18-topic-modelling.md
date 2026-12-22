@@ -6,7 +6,7 @@ published: true
 category: news
 figure:
   - src: posts/topics2026-03-topic-in-impresso-overview.png
-    caption: 'The topic "French parliamentary politics" in the Impresso Web App: articles over time, newspapers, people, places and related topics'
+    caption: 'The topic “French parliamentary politics” in the Impresso Web App: articles over time, newspapers, people, places and related topics'
   - src: posts/topics2026-01-topic-distribution.png
     caption: Topic distribution for German in the Impresso Topic Explorer, top 25 topics
   - src: posts/topics2026-02-time-x-topics.png
