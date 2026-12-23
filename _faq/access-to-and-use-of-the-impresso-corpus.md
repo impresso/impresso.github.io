@@ -78,13 +78,13 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p>In this context, retrieving data refers specifically to downloading or exporting it. Searching for documents and consulting the results within Impresso are considered exploration.</p>
 <p>Permissions to explore and retrieve data are determined separately. They depend on the <a href='#what-are-the-copyrights'>data domain</a>, the conditions established by the partner institution and <a href='#what-can-i-access-with-each-user-plan'>your user plan</a>.</p>
 <p>For example, you may be able to read the transcript of a newspaper article in the Web App but require a different user plan to export that transcript for analysis with your own research tools.</p>
-<p>Retrieval permissions may also differ between the various components of the same item. You may, for instance, be able to retrieve an article's metadata and transcript without being authorised to download its facsimile.</p>
+<p>Access permissions may also differ between the various components of the same item. You may, for instance, be able to read an article's transcript without being authorised to view the original scanned page.</p>
 <p><b>How can I check what I am allowed to explore or retrieve?</b></p>
 <p>In the Web App, use the following filters in text search:</p>
 <ul>
   <li><b>Availability in Web App</b> — to identify material you can explore in the Web App.</li>
   <li><b>Transcript availability</b> — to identify material whose transcripts you can retrieve.</li>
-  <li><b>Facsimile availability</b> — to identify material whose facsimiles you can retrieve.</li>
+  <li><b>Facsimile availability</b> — to identify material whose original scanned pages you can view in the Web App.</li>
 </ul>
 <p>You can also consult the <a href='https://impresso-project.ch/app/plans'>User Plans</a> page for an overview of the permissions associated with each plan.</p>
 <p>Permission to retrieve data does not automatically authorise you to redistribute it or use it for any purpose. The conditions governing the reuse of the material continue to apply.</p>
@@ -123,7 +123,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 </ul>
 <p><b>Coming soon: Special Membership</b> — Some partner institutions may grant additional access to specific collections, subject to their own eligibility criteria and approval procedures. A Special Membership will allow you to request such access in addition to your existing user plan.</p>
 <p><b>How do I know which material I can access with my plan?</b></p>
-<p>The <a href='https://impresso-project.ch/app/plans'>User Plans</a> page provides a detailed comparison of the four plans. It distinguishes between permissions to access and export different types of data, including metadata, facsimiles, images, audio recordings, transcripts and semantic enrichments.</p>
+<p>The <a href='https://impresso-project.ch/app/plans'>User Plans</a> page provides a detailed comparison of the four plans. It distinguishes between permissions to view different types of material and permissions to export data.</p>
 <p>These permissions may vary from one collection to another. For example, a Basic User may be able to read the transcript of a newspaper article, while exporting that transcript may require a Student User or Academic User plan.</p>
 <p>Some collections require additional authorisation from the partner institution providing the material. Even an Academic User account does not automatically grant access to the entire Impresso corpus.</p>
 <p><b>How do I obtain or change a user plan?</b></p>
@@ -189,7 +189,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 
 ## Why can I find an item but not read its transcript, see its scan or play its audio? {#why-is-access-to-an-item-restricted}
 
-### Impresso allows you to discover historical sources even when access to their content is restricted. Metadata and semantic enrichments remain accessible to all users. Permissions to explore the original material in the Web App or to retrieve its transcripts and facsimiles depend on your user plan and the conditions established by the partner institution.
+### Impresso allows you to discover historical sources even when access to their content is restricted. Metadata and semantic enrichments remain accessible to all users. Permissions to explore the original material, view facsimiles or retrieve transcripts depend on your user plan and the conditions established by the partner institution.
 
 <p>When searching the Impresso corpus, you may find items for which you have only partial access.</p>
 <p><b>Metadata and semantic enrichments are accessible to all users</b>, irrespective of whether the underlying historical sources belong to the Public Data Domain or the Protected Data Domain.</p>
@@ -206,14 +206,14 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <ul>
   <li><b>Web App</b> — Whether you can explore the item in the Web App.</li>
   <li><b>Transcript</b> — Whether you can retrieve the item's transcript, for example through a CSV export or the Impresso Datalab.</li>
-  <li><b>Facsimile</b> — Whether you can retrieve a digital image of the original newspaper page.</li>
+  <li><b>Facsimile</b> — Whether you can view the original scanned newspaper page in the viewer.</li>
 </ul>
 <p><b>How can I find material that I am authorised to access?</b></p>
 <p>In text search, use the following filters to narrow your results according to your access permissions:</p>
 <ul>
   <li><b>Availability in Web App</b> — Filter items according to your permission to explore them in the Web App.</li>
   <li><b>Transcript availability</b> — Filter items according to your permission to retrieve their transcripts.</li>
-  <li><b>Facsimile availability</b> — Filter items according to your permission to retrieve their facsimiles.</li>
+  <li><b>Facsimile availability</b> — Filter items according to your permission to view their original scanned pages.</li>
 </ul>
 <p><b>How can I obtain additional access?</b></p>
 <p>If you already have an Impresso account, make sure you are signed in. You can then check <a href='#what-can-i-access-with-each-user-plan'>what your user plan allows you to access</a>.</p>
@@ -325,16 +325,6 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p>You can therefore have lawful access to material belonging to both the Public Data Domain and the Protected Data Domain.</p>
 <p>You must respect the access conditions established by Impresso and its partners. In particular, you must not circumvent access restrictions, use another person's account or API token, or harvest data through unauthorised means.</p>
 <p>Your permission to access material and your permission to download or export it may differ. See <a href='#what-is-the-difference-between-exploring-and-retrieving-data'>What is the difference between exploring and retrieving data?</a>.</p>
-<p><b>What legal conditions apply to computational research and text and data mining?</b></p>
-<p>Text and data mining may involve the reproduction and processing of copyright-protected material. Specific copyright exceptions exist to facilitate computational research under certain conditions.</p>
-<ul>
-  <li><b>In Switzerland</b>, <a href='https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en#art_24_d'>Article 24d of the Swiss Copyright Act</a> permits the reproduction of lawfully accessible works for scientific research when the reproduction results from the use of a technical process.</li>
-  <li><b>In the European Union</b>, <a href='https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32019L0790'>Article 3 of the Directive on Copyright in the Digital Single Market</a> provides a specific exception for scientific research conducted by qualifying research organisations and cultural heritage institutions. Article 4 provides a broader exception for text and data mining, subject to certain conditions, including the absence of an appropriate reservation of rights.</li>
-</ul>
-<p>The Impresso Terms of Use are governed by Swiss law. The copyright legislation applicable to your research may also depend on where and how your research is conducted.</p>
-<p>Provided the relevant legal conditions are met, copyright exceptions may allow you to perform text and data mining on copyright-protected material without seeking additional authorisation from the copyright holders.</p>
-<p>These exceptions do not automatically grant access to additional material or authorise the redistribution of the underlying historical sources.</p>
-<p>You are responsible for ensuring that your research complies with the applicable legislation and conditions of use.</p>
 <p><b>What does this mean in practice?</b></p>
 <p>The following examples illustrate typical academic research activities that you can perform with Impresso data, subject to the access permissions and conditions described above.</p>
 <ul>
@@ -346,6 +336,11 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li><b>Publishing research findings</b> — Publish statistical analyses, visualisations and aggregated findings derived from your research, provided they do not amount to an unauthorised reproduction or redistribution of the underlying historical sources. Please observe the applicable citation and attribution requirements.</li>
 </ul>
 <p>The <a href='https://impresso-project.ch/datalab/'>Impresso Datalab</a> provides documentation and <a href='https://impresso-project.ch/datalab/notebooks/'>Jupyter notebooks</a> illustrating how to retrieve, process and analyse Impresso data programmatically.</p>
+<p>For guidance on sharing your research data and methods, see <a href='#how-can-i-share-my-research-data-and-make-my-analyses-reproducible'>How can I share my research data and make my analyses reproducible?</a>.</p>
+<p><b>What legal conditions apply to computational research?</b></p>
+<p>You are responsible for ensuring that your research complies with the applicable legislation and the conditions governing your use of Impresso data.</p>
+<p>Copyright legislation may provide specific exceptions for scientific research and text and data mining (TDM), subject to certain conditions. See, for example, <a href='https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en#art_24_d'>Article 24d of the Swiss Copyright Act</a> and <a href='https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32019L0790'>Articles 3 and 4 of the European Directive on Copyright in the Digital Single Market</a>.</p>
+<p>These exceptions do not automatically grant access to additional material or authorise the redistribution of the underlying historical sources.</p>
 <p><b>Can I download large datasets for computational research?</b></p>
 <p>Permission to perform text and data mining does not imply permission to download unlimited quantities of data. Please respect the access conditions and download limits associated with each Impresso service.</p>
 <p>The Impresso Terms of Use <b>prohibit mass downloading through the Web App and API</b>, including material belonging to the Public Data Domain.</p>
@@ -412,28 +407,236 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li><a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a>, particularly sections 7 and 8.</li>
 </ul>
 
-## How shall I cite documents and the project? {#how-can-i-cite-impresso}
+## How should I quote and cite historical sources and the Impresso Project? {#how-can-i-cite-impresso}
 
-### Open an item and select Cite as. Include the source details, the data owner, the Impresso link and, where available, the archive’s permanent link. If you used Impresso to analyse the material, cite the project as well.
+### When using historical sources discovered or accessed through Impresso, acknowledge the original source, the cultural heritage institution providing it and the Impresso Project. Use **Cite as** to obtain bibliographic information and **Share** to embed public-domain newspaper articles on your website or blog.
 
-<p><b>Newspaper articles</b></p>
-<p>Give the author and article title where available, followed by the newspaper, date and page. Add the archive details and links. Here is an example from the Le Temps archives.</p>
-<blockquote><p>Duperrex, Emile. “Sous le joug de l’Office suisse de compensation.” <i>Journal de Genève</i>, 7 November 1950, p. 7. Le Temps archives. <a href='https://impresso-project.ch/app/issue/JDG-1950-11-07-a/view?p=7&amp;articleId=i0087'>View in Impresso</a>. Accessed 20 September 2024.</p></blockquote>
-<p><b>Radio broadcasts</b></p>
-<p>Give the episode title, programme, broadcast date and archive. If you refer to a particular passage, add its timestamp.</p>
-<blockquote><p>“Les ravages de la grippe et comment s’en protéger.” <i>Le téléphone sonne</i>, 21 September 1995. Institut national de l’audiovisuel (INA). <a href='https://impresso-project.ch/app/audio-content-item/TelSonne-1995-09-21-a-i0001'>View in Impresso</a>. Accessed 18 December 2026.</p></blockquote>
-<p>Check any conditions the data owner places on quotations. <a href='https://impresso-project.ch/app/terms-of-use'>Section 9 of the Terms of Use</a> includes specific guidance for INA recordings.</p>
-<p><b>The Impresso project</b></p>
+<p>When using material from Impresso in your research, publications, teaching or other activities, please distinguish between <b>quoting</b> a historical source and <b>citing</b> it.</p>
+<ul>
+  <li><b>Quoting</b> means reproducing an extract from a historical source, such as a passage from a newspaper article or an excerpt from a radio broadcast.</li>
+  <li><b>Citing</b> means providing a bibliographic reference that identifies the source and allows others to locate it.</li>
+</ul>
+<p>Whenever you quote a historical source, you must also cite it. You should also cite sources that you discuss or analyse without directly quoting them.</p>
+<p><b>How much of a historical source may I quote?</b></p>
+<p>Quotations must be justified by the purpose for which they are used, such as illustrating an argument, commenting on a historical event or supporting a scientific analysis. Their length must be proportionate to that purpose.</p>
+<p>Quotations must be clearly identified as such, appropriately credited and respect the moral rights of the original authors.</p>
+<p>Specific conditions may apply depending on the source and the institution providing it.</p>
+<ul>
+  <li><b>Institut national de l'audiovisuel (INA)</b> — Quotations from INA material must comply with the French <i>droit de courte citation</i> (right of short quotation), as defined in Article L.122-5 of the French Intellectual Property Code.</li>
+  <li><b>Bibliothèque nationale de France (BnF)</b> — When reusing digitised material provided by the BnF through Gallica, you must include one of the following source acknowledgements, in accordance with the <a href='https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica'>Gallica Terms of Use</a>:
+    <ul>
+      <li><i>Source gallica.bnf.fr / Bibliothèque nationale de France</i></li>
+      <li><i>Source gallica.bnf.fr / BnF</i></li>
+    </ul>
+  </li>
+</ul>
+<p><b>How should I cite a historical source?</b></p>
+<p>In the Impresso Web App, open the item you wish to cite and select <b>Cite as</b> to obtain its bibliographic information.</p>
+<p>A complete reference should include:</p>
+<ul>
+  <li>The bibliographic information identifying the original historical source.</li>
+  <li>The cultural heritage institution or data owner providing the material.</li>
+  <li>The URL of the item in Impresso.</li>
+  <li>The permanent URL (permalink) of the original archival record, where available.</li>
+  <li>The date on which you accessed the material.</li>
+</ul>
+<p>You can adapt the following examples to the citation style used in your discipline or publication.</p>
+<p><b>Example: Newspaper article</b></p>
+<p>Include the author's name and article title, where available, followed by the newspaper title, publication date and page number.</p>
+<blockquote><p>Duperrex, Emile. “Sous le joug de l’Office suisse de compensation.” <i>Journal de Genève</i>, 7 November 1950, p. 7. Le Temps archives. Accessed through <a href='https://impresso-project.ch/app/issue/JDG-1950-11-07-a/view?p=7&amp;articleId=i0087'>Impresso</a>, 20 September 2024.</p></blockquote>
+<p><b>Example: Radio broadcast</b></p>
+<p>Include the episode title, programme title, broadcast date and archival institution. When referring to a specific passage, provide the corresponding timestamp.</p>
+<blockquote><p>“Les ravages de la grippe et comment s’en protéger.” <i>Le téléphone sonne</i>, 21 September 1995. Institut national de l’audiovisuel (INA). Accessed through <a href='https://impresso-project.ch/app/audio-content-item/TelSonne-1995-09-21-a-i0001'>Impresso</a>, 18 December 2026.</p></blockquote>
+<p>For further guidance, see <a href='https://impresso-project.ch/app/faq#how-do-i-find-listen-to-and-cite-a-radio-broadcast'>How do I find, listen to and cite a radio broadcast?</a>.</p>
+<p><b>How can I embed a historical newspaper article on my website or blog?</b></p>
+<p>For newspaper articles belonging to the Public Data Domain, Impresso provides a sharing widget that allows you to display the original facsimile directly on your website, blog or online publication.</p>
+<ol>
+  <li>Open the article in the Impresso Web App and click <b>Share</b>.</li>
+  <li>Customise the appearance of the widget and select the page or region you wish to display.</li>
+  <li>Preview the result and click <b>Copy to Clipboard</b>.</li>
+  <li>Paste the generated HTML code into your website or blog.</li>
+</ol>
+<p>The widget includes a bibliographic reference and a link to the original item in Impresso. Please retain this information and acknowledge the Impresso Project when embedding material.</p>
+<p><b>How should I acknowledge the Impresso Project?</b></p>
+<p>Whenever you use historical sources discovered or accessed through Impresso, you must acknowledge the contribution of the Impresso Project. This also applies if you subsequently consult the original documents through another archive or platform.</p>
+<p>Please also acknowledge Impresso when using its metadata, semantic enrichments, analytical tools, datasets or computational models.</p>
+<p>We are currently preparing a scientific publication presenting the Impresso research infrastructure, which will provide a dedicated reference for citing the project.</p>
+<p>In the meantime, you may use the following acknowledgement in your publications, presentations or other research outputs:</p>
+<blockquote><p>This research was conducted using <a href='https://impresso-project.ch/'>Impresso – Media Monitoring of the Past</a>, a digital research infrastructure for the exploration and computational analysis of historical newspapers and radio archives.</p></blockquote>
+<p>You may also include the full project reference:</p>
 <blockquote><p><a href='https://impresso-project.ch/'>Impresso – Media Monitoring of the Past II. Beyond Borders: Connecting Historical Newspapers and Radio</a>. Funded by the Swiss National Science Foundation (SNSF 213585) and the Luxembourg National Research Fund (17498891).</p></blockquote>
-<p>If you used a particular dataset or method, see the <a href='https://impresso-project.ch/outputs/'>project publications</a> for references.</p>
+<p><b>How should I cite specific components of Impresso?</b></p>
+<p>If you use a particular component of the Impresso research infrastructure, such as its named entity recognition, topic modelling, text reuse detection or image classification functionalities, we encourage you to cite the corresponding scientific publication.</p>
+<p>Our <a href='https://impresso-project.ch/outputs/'>Scientific Publications</a> page provides an overview of the research conducted within the project and the methods underlying the different components of the platform.</p>
+<p>If you use a specific dataset or computational model, please also consult its accompanying citation instructions and include the version of the resource and its persistent identifier, such as a DOI, where available.</p>
+<p>You can find these resources on the Impresso website:</p>
+<ul>
+  <li><a href='https://impresso-project.ch/outputs/datasets/'>Impresso Datasets</a></li>
+  <li><a href='https://impresso-project.ch/outputs/models/'>Impresso Models</a></li>
+</ul>
+<p>Many of our <a href='https://huggingface.co/impresso-project/datasets'>datasets</a> and <a href='https://huggingface.co/impresso-project/models'>models</a> are also available on <a href='https://huggingface.co/impresso-project'>Impresso's Hugging Face page</a>, together with their documentation, licensing conditions and citation instructions.</p>
+<p>For further information, see <a href='#how-am-i-allowed-to-use-impresso-data'>How am I allowed to use Impresso data?</a> and section 9 of the <a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a>.</p>
 
-## Can I download metadata, text and images? {#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts}
+## What can I download and what restrictions apply? {#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts}
 
-### You can export search results as a CSV file. Your permissions determine which fields contain data. The Impresso Terms of Use prohibit mass downloading through the Web App and API, including for public-domain material.
+### You can export metadata, semantic enrichments and, where permitted, transcripts. Each user has a single monthly limit of 200,000 items shared across CSV exports in the Web App and downloads through the API. Facsimiles and audio recordings cannot be downloaded directly from Impresso. Mass downloading is prohibited under the Impresso Terms of Use.
 
-<p>In text search, open <b>Save / Export → Export result list as CSV</b>. The file can include metadata, semantic enrichments and transcript text where permitted. A CSV export does not include the page scans or image files themselves.</p>
-<p>For step-by-step instructions and an overview of the available fields, see <a href='https://impresso-project.ch/app/faq#how-do-i-export-search-results-or-collections'>How do I export search results or collections as CSV?</a></p>
-<p>For scans and images, check the individual item’s access conditions. If you need a complete dataset or a large research collection, <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> to ask what is available. See <a href='https://impresso-project.ch/app/terms-of-use'>section 8 of the Terms of Use</a>.</p>
+<p>Impresso provides several ways of retrieving data for further analysis outside the platform, through the Web App, the Impresso Datalab and the API.</p>
+<p>The data you can download depend on the type of material, your user plan and any additional permissions granted by partner institutions.</p>
+<p><b>What types of data can I download?</b></p>
+<ul>
+  <li><b>Metadata</b> — Information describing historical sources, such as newspaper titles, publication dates, languages, countries and document identifiers.</li>
+  <li><b>Semantic Enrichments</b> — Information generated through computational analysis, such as automatically identified people, places and organisations, topics and OCR quality estimates.</li>
+  <li><b>Transcripts</b> — The automatically transcribed text of newspaper articles and radio broadcasts, where your permissions allow.</li>
+</ul>
+<p><b>Can I download newspaper facsimiles or audio recordings?</b></p>
+<p>Impresso does not provide direct downloads of newspaper facsimiles or audio recordings.</p>
+<p>If you require copies of the original digitised material for your research or publications, please contact the institution providing the material or the <a href='mailto:info@impresso-project.ch'>Impresso team</a>. We will be happy to help you identify the appropriate contact.</p>
+<p>For newspaper articles in the Public Data Domain, you can also use the <b>Share</b> functionality to <a href='#how-can-i-cite-impresso'>embed a facsimile in your website or blog</a>.</p>
+<p><b>How can I export data from the Web App?</b></p>
+<p>You can export:</p>
+<ul>
+  <li>A list of search results.</li>
+  <li>A selection of individual items from your search results.</li>
+  <li>A personal collection.</li>
+</ul>
+<p>In text search, open <b>Save / Export</b> and select the appropriate CSV export option. To export a personal collection, open the collection and click <b>Export collection</b>.</p>
+<p>The resulting CSV file contains textual and structured data. It does not include newspaper page scans, image files or audio recordings.</p>
+<p>For step-by-step instructions and an overview of the available fields, see <a href='https://impresso-project.ch/app/faq#how-do-i-export-search-results-or-collections'>How do I export search results or collections as CSV?</a>.</p>
+<p><b>Why is some information missing from my export?</b></p>
+<p>Permissions to explore and retrieve material are determined separately. You may, for example, be able to read an article in the Web App without being authorised to export its transcript.</p>
+<p>Some information may also be missing because it is unavailable in the original collection or has not been generated during data processing.</p>
+<p>Use the <b>Transcript availability</b> filter in text search to identify material for which you have permission to retrieve transcripts.</p>
+<p>For further information, see <a href='#why-is-access-to-an-item-restricted'>Why can I find an item but not read its transcript, see its scan or play its audio?</a>.</p>
+<p><b>Can I download data programmatically?</b></p>
+<p>Yes. The Impresso API and Python library allow you to retrieve data programmatically within the limits of your access permissions and the applicable conditions of use.</p>
+<p>See <a href='#do-you-have-an-api'>How can I access the Impresso API and Python library?</a>.</p>
+<p><b>How much data can I download?</b></p>
+<p>The monthly download limit is <b>200,000 content items per user</b>. CSV exports in the Web App, including exports of personal collections, and downloads through the API count towards the same monthly limit. A content item corresponds, for example, to an individual newspaper article or a radio broadcast.</p>
+<p>The Impresso Terms of Use prohibit mass downloading through the Web App and API, including material belonging to the Public Data Domain. The monthly download allowance does not constitute authorisation to systematically harvest entire collections.</p>
+<p>Downloading data does not grant you additional rights to reuse or redistribute them. See <a href='#how-am-i-allowed-to-use-impresso-data'>How am I allowed to use Impresso data?</a>.</p>
+<p><b>What if I need large datasets or complete collections for my research?</b></p>
+<p>We encourage researchers requiring large datasets to <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a>.</p>
+<p>Please tell us about your research project, the collections and time periods you are interested in, the types of data you require and the analyses you intend to perform.</p>
+<p>We will be happy to discuss your requirements, identify suitable data access arrangements and, where necessary, put you in contact with the relevant cultural heritage institutions.</p>
+<p>You may also wish to explore the <a href='https://impresso-project.ch/outputs/datasets/'>datasets published by the Impresso Project</a> and our <a href='https://huggingface.co/datasets/impresso-project'>datasets on Hugging Face</a>.</p>
+<p>For further information, see section 8 of the <a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a>.</p>
+
+## How can I access the Impresso API and Python library? {#do-you-have-an-api}
+
+### The Impresso API and Python library allow you to search, retrieve and analyse historical media data programmatically. Create a free Impresso account and obtain a personal API token through the Impresso Datalab. Tokens are valid for 8 hours.
+
+<p>The Impresso API provides programmatic access to the Impresso corpus, allowing you to integrate historical media data into your own computational research workflows.</p>
+<p>The Impresso Python library facilitates interaction with the API and provides functions for searching, retrieving and analysing data.</p>
+<p><b>What can I do with the Impresso API?</b></p>
+<p>For example, you can:</p>
+<ul>
+  <li>Search newspaper articles and radio broadcasts using keywords and filters.</li>
+  <li>Retrieve metadata and transcripts, where permitted.</li>
+  <li>Explore semantic enrichments, such as named entities, topics and text reuse.</li>
+  <li>Build research corpora and process the results using your own analytical tools.</li>
+</ul>
+<p><b>How do I obtain an API token?</b></p>
+<ol>
+  <li><a href='#how-do-i-create-an-impresso-account'>Create a free Impresso account</a> if you do not already have one.</li>
+  <li>Sign in to the <a href='https://impresso-project.ch/datalab/'>Impresso Datalab</a> using your Impresso credentials.</li>
+  <li>Select <a href='https://impresso-project.ch/datalab/token/'>Get API Token</a>.</li>
+  <li>Copy your personal API token and use it to authenticate your requests.</li>
+</ol>
+<p>Your API token is personal and valid for <b>8 hours</b>, corresponding to a working day. When it expires, you can obtain a new token through the Impresso Datalab.</p>
+<p>Keep your token confidential. Do not share it with others or include it in publicly accessible code, notebooks or repositories.</p>
+<p><b>How do I get started with the Python library?</b></p>
+<p>You can install the Impresso Python library using <code>pip</code>:</p>
+<pre><code>pip install impresso</code></pre>
+<p>You can then connect to the API from your Python environment:</p>
+<pre><code>from impresso import connect
+
+client = connect()</code></pre>
+<p>You will be prompted to enter your API token if required.</p>
+<p>The following resources will help you get started:</p>
+<ul>
+  <li><a href='https://impresso.github.io/impresso-py/'>Impresso Python library documentation</a> — Installation instructions, available functions and examples.</li>
+  <li><a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>A quick guide to searching with the Impresso library</a> — A step-by-step introduction to searching the corpus programmatically.</li>
+  <li><a href='https://impresso-project.ch/datalab/notebooks/'>Impresso Jupyter notebooks</a> — Practical examples of computational analyses that you can adapt to your own research questions.</li>
+</ul>
+<p><b>Which data can I access through the API?</b></p>
+<p>Your API access is subject to the same user permissions and conditions of use as your access through the Web App.</p>
+<p>You can retrieve metadata and semantic enrichments, as well as transcripts for which you have the necessary retrieval permissions.</p>
+<p>Obtaining an API token does not grant additional access to protected material.</p>
+<p><b>Are there any download restrictions?</b></p>
+<p>The monthly download limit of <b>200,000 content items per user</b> is shared between the Web App and the API.</p>
+<p>For example, if you export a collection of 50,000 items through the Web App, you can retrieve up to another 150,000 items through the API during the same month, assuming no other downloads.</p>
+<p>The prohibition on mass downloading also applies to the API.</p>
+<p>For further information, see:</p>
+<ul>
+  <li><a href='#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>What can I download and what restrictions apply?</a></li>
+  <li><a href='#can-i-use-impresso-data-for-computational-research'>Can I use Impresso data for computational research?</a></li>
+  <li><a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a>.</li>
+</ul>
+
+## How can I share my research data and make my analyses reproducible? {#how-can-i-share-my-research-data-and-make-my-analyses-reproducible}
+
+### You can support research reproducibility by sharing your search queries, Impresso content item IDs, research code and methodological documentation. Recording the data and interface versions you used also helps other researchers reproduce your analyses while respecting applicable access and reuse conditions.
+
+<p>The Impresso Project supports open science and encourages researchers to make their research methods, data and results as transparent and reproducible as possible.</p>
+<p>When working with historical media archives, sharing the original research corpus may be subject to copyright and contractual restrictions. There are nevertheless several ways to document and share your research while respecting these conditions.</p>
+<p><b>How can I document my research corpus?</b></p>
+<p>We recommend recording the following information:</p>
+<ul>
+  <li><b>Sources</b> — The newspapers, radio collections and partner institutions included in your research.</li>
+  <li><b>Selection criteria</b> — The time period, languages, geographical coverage and types of documents considered.</li>
+  <li><b>Search queries and filters</b> — The keywords, search expressions and filters used to select your material.</li>
+  <li><b>Impresso content item IDs</b> — The unique identifiers of the individual content items included in your corpus.</li>
+  <li><b>Date of retrieval</b> — The date on which you conducted your search or exported your data.</li>
+  <li><b>Data and software versions</b> — The versions of the datasets, interfaces, models and software used in your analysis.</li>
+</ul>
+<p>The Impresso corpus evolves over time as new collections are integrated and existing data and semantic enrichments are updated. Recording the identifiers of the selected items is therefore particularly important, as repeating the same search at a later date may produce different results.</p>
+<p><b>Where can I find information about Impresso releases?</b></p>
+<p>Information about the latest <b>Data Release</b> and <b>Interface Release</b> is available on the <a href='https://impresso-project.ch/app/'>Impresso Web App homepage</a>.</p>
+<p>Each interface release is accompanied by a <a href='https://github.com/impresso/impresso-data-release/releases'>Data Release Card</a>, which documents the composition of the corpus and provides information about the processing methods and models used to produce the semantic enrichments.</p>
+<p>We recommend recording both release versions when documenting your research.</p>
+<p><b>How can I share my research corpus without redistributing the original documents?</b></p>
+<p>You can export Impresso content item IDs as part of a CSV file and share the list of identifiers alongside your selection criteria and research code.</p>
+<p>Other researchers can use these identifiers to locate the same content items and retrieve the material available to them through their own Impresso accounts.</p>
+<p>This approach allows you to share the composition of your corpus without redistributing the original transcripts, scanned pages or audio recordings.</p>
+<p>See <a href='https://impresso-project.ch/app/faq#how-do-i-export-search-results-or-collections'>How do I export search results or collections as CSV?</a>.</p>
+<p><b>What can I share alongside my research?</b></p>
+<p>Depending on the applicable licensing conditions, you can share:</p>
+<ul>
+  <li>Search queries and selection criteria.</li>
+  <li>Lists of Impresso content item IDs.</li>
+  <li>Research code, scripts and computational notebooks.</li>
+  <li>Documentation of your data processing and analytical methods.</li>
+  <li>Metadata and semantic enrichments, in accordance with their respective licences.</li>
+  <li>Statistical results, visualisations and aggregated findings.</li>
+  <li>Annotations and other research data you have produced, provided that their publication respects the rights associated with the underlying historical sources.</li>
+</ul>
+<p>Before sharing any dataset, check that it does not contain material whose redistribution is prohibited.</p>
+<p><b>What should I keep in mind when sharing computational notebooks and code?</b></p>
+<p>If you use the Impresso API or Python library, we recommend that you:</p>
+<ul>
+  <li>Document the software libraries and versions required to run your analysis.</li>
+  <li>Explain how to retrieve the necessary data from Impresso.</li>
+  <li>Provide instructions for reproducing each stage of your analysis.</li>
+  <li>Remove personal API tokens, passwords and other credentials before sharing your code.</li>
+  <li>Check that saved notebook outputs do not inadvertently contain restricted material.</li>
+</ul>
+<p>Other researchers should use their own Impresso accounts and API tokens to retrieve the data.</p>
+<p><b>Where can I publish my research data and code?</b></p>
+<p>We encourage you to deposit your research outputs in a suitable research repository, such as <a href='https://zenodo.org/'>Zenodo</a> or an institutional data repository, and to provide a persistent identifier, such as a DOI, wherever possible.</p>
+<p>Research code and computational notebooks can also be shared through platforms such as <a href='https://github.com/'>GitHub</a>.</p>
+<p>When publishing your research, please acknowledge the original historical sources, the cultural heritage institutions providing them and the Impresso Project, as well as any specific datasets, models or methods you have used.</p>
+<p><b>Can other researchers reproduce my analysis if they have different access permissions?</b></p>
+<p>Other researchers may have different access permissions depending on their user plan and any additional authorisations granted by partner institutions.</p>
+<p>They may therefore be able to reconstruct the composition of your corpus without having access to all the underlying documents. We recommend documenting any access requirements that may affect the reproducibility of your analysis.</p>
+<p>For further information, see:</p>
+<ul>
+  <li><a href='#how-am-i-allowed-to-use-impresso-data'>How am I allowed to use Impresso data?</a></li>
+  <li><a href='#can-i-use-impresso-data-for-computational-research'>Can I use Impresso data for computational research?</a></li>
+  <li><a href='#how-can-i-cite-impresso'>How should I quote and cite historical sources and the Impresso Project?</a></li>
+  <li><a href='#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>What can I download and what restrictions apply?</a></li>
+  <li><a href='#do-you-have-an-api'>How can I access the Impresso API and Python library?</a></li>
+</ul>
 
 ## Why are some pages or issues not searchable? {#why-are-some-pages-or-issues-not-searchable}
 
@@ -448,13 +651,6 @@ You can explore Impresso without an account. What you can read, listen to or dow
 
 <p>Check <a href='https://impresso-project.ch/app/sources'>Sources</a> to see which years are covered. For a particular date or page, compare the issue with the partner archive’s catalogue or digital copy where available.</p>
 <p>If you can see a scan but cannot find its text by searching, the problem may be text recognition. If the item displays an access restriction, check your user plan.</p>
-
-## Do you have an API? {#do-you-have-an-api}
-
-### Yes. You can use the Impresso API to search the corpus, retrieve metadata and work with results in your own code. Your user plan and the item’s permissions still apply.
-
-<p>Sign in to the <a href='https://impresso-project.ch/datalab/token/'>Impresso Datalab to obtain a personal API token</a>. Tokens expire. Keep yours private and leave it out of shared notebooks and code.</p>
-<p>The <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> shows how to connect, search for a term and filter the results. The <a href='https://impresso-project.ch/app/terms-of-use'>Terms of Use</a> also apply to API requests.</p>
 
 ## How can I give feedback or report a problem? {#i-would-like-to-give-feedback}
 
