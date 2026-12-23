@@ -17,6 +17,8 @@ You can explore Impresso without an account. What you can read, listen to or dow
 
 ### Guests can explore the public-domain collections, metadata and semantic enrichments. A free account lets you save collections and use the API. Students and academic researchers can request access to additional protected material.
 
+<p>To create a free account, select <b>Register</b> in the top-right corner of the Web App. Choose the user plan that matches your current status and complete the registration form. Student and Academic Users must provide an institutional email address and evidence of their affiliation.</p>
+
 <ul>
   <li><b>Guest User</b> — Explore Impresso without creating an account. You can search metadata and automatically identified information such as people, places and topics.</li>
   <li><b>Basic User</b> — Create, save and export personal collections, obtain an API token and access some protected material.</li>
