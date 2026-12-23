@@ -13,9 +13,10 @@ authors:
   - phillip-stroebel
 figure:
   - src: posts/lda-geometric-interpretation.png
+redirect_from: /news/2018/09/07/tradingzone-tm.html
 ---
 
-Trading zone part 4: Topic modeling. This blog post is the last part of [Stepping in the NLP / History trading zone: a series of posts](/news/2018/06/11/tradingzone-umbrella.html).
+Trading zone part 4: Topic modeling. This blog post is the last part of [Stepping in the NLP / History trading zone: a series of posts](/documentation/nlp/history/2018/06/11/tradingzone-umbrella.html).
 
 <!-- more -->
 

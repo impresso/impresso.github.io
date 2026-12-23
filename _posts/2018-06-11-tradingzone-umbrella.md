@@ -13,6 +13,7 @@ authors:
 figure:
   - src: posts/trading-zone.png
     caption: State of impresso newspaper collection - April 2018
+redirect_from: /news/2018/06/11/tradingzone-umbrella.html
 ---
 
 Stepping in the NLP / History trading zone: a series of posts
@@ -28,8 +29,8 @@ With this blog post series, computational linguists would like to step in the tr
 
 This series is divided into three parts:
 
-1. [Named Entity Processing](/news/2018/06/12/tradingzone-ner.html)
-2. [Topic Modeling](/news/2018/09/07/tradingzone-tm.html)
-3. [Text re-use](/news/2018/06/12/tradingzone-tr.html)
+1. [Named Entity Processing](/news/nlp/documentation/2018/06/12/tradingzone-ner.html)
+2. [Topic Modeling](/documentation/nlp/2018/09/07/tradingzone-tm.html)
+3. [Text re-use](/documentation/2018/06/12/tradingzone-tr.html)
 
 {% assign figure=page.figure[0] %}

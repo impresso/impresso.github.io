@@ -10,6 +10,7 @@ authors:
 figure:
   - src: posts/collection_copy2.png
     caption: State of impresso newspaper collection - April 2018
+redirect_from: /news/2018/04/17/state-collection-april18.html
 ---
 
 State of Impresso newspaper collection - April 2018

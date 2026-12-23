@@ -6,6 +6,7 @@ theme_bootstrap_layout:
   main: col-lg-9 offset-lg-3 col-md-9 offset-md-3 g-0 col-xl-10  offset-xl-2
   aside: col-lg-2 col-md-3 g-0
 keep_files: [pagefind]
+url: https://impresso-project.ch
 base: https://impresso-project.ch
 default_author:
   title: Impresso team
@@ -15,6 +16,8 @@ title: Impresso
 lang: en
 languages: ['en', 'fr', 'de']
 timezone: Europe/Zurich
+plugins:
+  - jekyll-redirect-from
 exclude:
   - scripts
   - dep_pages
