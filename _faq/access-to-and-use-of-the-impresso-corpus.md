@@ -263,7 +263,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li>Redistribute the original historical material.</li>
   <li>Use the material for commercial purposes.</li>
   <li>Train or continue training foundation models using the material.</li>
-  <li>Submit the material to external AI services without explicit authorisation.</li>
+  <li>Automatically or systematically transmit the material to external commercial AI services without explicit prior authorisation.</li>
 </ul>
 <p>These restrictions apply regardless of your user plan.</p>
 <p>The development and application of specialised machine learning models for academic research may be possible under specific conditions. Certain activities require prior consultation with Impresso or authorisation from the partner institution concerned.</p>
@@ -355,7 +355,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p>Impresso supports the responsible use of machine learning and artificial intelligence (AI) for academic research. You may apply existing models to analyse historical sources and, under certain conditions, develop specialised models for your research.</p>
 <p>Specific restrictions apply to Media Archives belonging to the <b>Protected Data Domain</b>. Depending on the purpose and scale of your research and the methods you intend to use, prior consultation with Impresso or authorisation from a partner institution may be required.</p>
 <p>The Impresso Terms of Use <b>prohibit the training or continued training of foundation models using Media Archives belonging to the Protected Data Domain</b>.</p>
-<p>You must not submit protected historical material to external AI services without explicit authorisation.</p>
+<p>You must not automatically or systematically transmit protected historical material to external commercial AI services without explicit prior authorisation.</p>
 <p>For detailed guidance, including an overview of permitted activities and when to contact us, see <a href='#can-i-use-impresso-data-to-train-and-apply-ai-models'>Can I use Impresso data to train and apply AI models?</a>.</p>
 <p>For more information about permitted uses, see <a href='#how-am-i-allowed-to-use-impresso-data'>How am I allowed to use Impresso data?</a> and the <a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a>.</p>
 
@@ -377,21 +377,21 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <table class='table table-sm'>
   <thead><tr><th scope='col'>Research activity</th><th scope='col'>Conditions</th></tr></thead>
   <tbody>
-    <tr><td>Apply an existing AI model locally to analyse historical sources</td><td>Permitted</td></tr>
+    <tr><td>Apply an existing AI model locally or within authorised institutional infrastructure</td><td>Permitted</td></tr>
     <tr><td>Generate embeddings for research purposes</td><td>Permitted</td></tr>
-    <tr><td>Train a task-specific model from scratch using up to 40,000 content items</td><td>Permitted*</td></tr>
-    <tr><td>Train a task-specific model using more than 40,000 content items</td><td>Contact us beforehand</td></tr>
-    <tr><td>Train a model using an entire collection</td><td>Contact us beforehand</td></tr>
+    <tr><td>Train a task-specific model from scratch using up to 50,000 content items</td><td>Permitted*</td></tr>
+    <tr><td>Train a task-specific model using more than 50,000 content items</td><td>Contact us beforehand</td></tr>
+    <tr><td>Train a model using an entire protected collection from a partner institution</td><td>Contact us beforehand</td></tr>
     <tr><td>Fine-tune a pretrained foundation model for a specific research task</td><td>Contact us beforehand</td></tr>
     <tr><td>Train a foundation model from scratch</td><td>Prohibited</td></tr>
     <tr><td>Continue pretraining a foundation model</td><td>Prohibited</td></tr>
-    <tr><td>Submit historical material to an external AI service</td><td>Prior authorisation required</td></tr>
+    <tr><td>Automatically or systematically transmit protected material to external commercial AI services</td><td>Prohibited without explicit prior authorisation</td></tr>
     <tr><td>Publish or distribute a trained model</td><td>Contact us beforehand</td></tr>
     <tr><td>Redistribute original Media Archives as a training dataset</td><td>Prohibited</td></tr>
     <tr><td>Use Media Archives for commercial AI development or applications</td><td>Prohibited</td></tr>
   </tbody>
 </table>
-<p>* Prior consultation is required when using an entire protected collection or protected material provided by INA for model training, irrespective of the size of the dataset. Other partner-specific requirements may apply.</p>
+<p>* Prior consultation is required when using an entire protected collection from a partner institution or protected material provided by INA for model training, irrespective of the size of the dataset. Other partner-specific requirements may apply.</p>
 <p>Where several conditions apply to your research, please observe the most restrictive applicable condition.</p>
 <p><b>What about material belonging to the Public Data Domain?</b></p>
 <p>The specific restrictions described above concern Media Archives belonging to the Protected Data Domain. For public-domain material, please observe applicable legislation and the conditions governing access to Impresso services, including download limits and the prohibition on mass downloading.</p>
@@ -409,14 +409,14 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p><b>When should I contact Impresso before training a model?</b></p>
 <p>If your research involves Media Archives belonging to the <b>Protected Data Domain</b>, please <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> before starting your project if you intend to:</p>
 <ul>
-  <li>Use <b>more than 40,000 distinct Impresso content items</b> for model training.</li>
-  <li>Use an entire protected collection, irrespective of its size.</li>
+  <li>Use <b>more than 50,000 distinct Impresso content items</b> for model training.</li>
+  <li>Use an entire protected collection from a partner institution, irrespective of its size.</li>
   <li>Adapt or fine-tune an existing foundation model.</li>
   <li>Publish or distribute a model trained on protected historical material.</li>
 </ul>
-<p>The threshold of 40,000 content items applies to the total number of distinct protected content items used for training within a research project, including material obtained through several downloads.</p>
+<p>Count each protected Impresso content item only once across all personal collections and downloads used for training within the same research project. If you use more than 50,000 distinct protected items in total, please contact us before training.</p>
 <p>This threshold is intended to identify research projects requiring prior consultation. Smaller datasets remain subject to the applicable conditions of use and any partner-specific requirements.</p>
-<p>It is independent of the monthly download limit applicable to Impresso services.</p>
+<p>The consultation threshold applies to the research project as a whole. It is independent of the size limit for individual personal collections and the monthly download limit.</p>
 <p><b>For protected material provided by the Institut national de l'audiovisuel (INA), prior consultation is mandatory for any model training, irrespective of the size of the dataset.</b> Please contact the Impresso team before starting your project so that we can clarify the conditions and obtain the necessary authorisation from INA.</p>
 <p>When contacting us, please describe your research project, the collections you intend to use, the approximate size of your training dataset, the type of model you wish to develop and how you intend to share your results.</p>
 <p>We will be happy to help you clarify the applicable conditions and put you in contact with the relevant partner institutions. Both the Impresso team and our cultural heritage partners are keen to learn about new research using these collections.</p>
@@ -429,16 +429,25 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p><b>Can I use external AI services to analyse Impresso material?</b></p>
 <p>Applying an existing AI model to historical sources is a different activity from training a model. You may, for example, wish to identify themes in a collection of newspaper articles, classify documents or extract structured information from historical texts.</p>
 <p>However, submitting material to an external AI service involves transmitting data to a third party. Depending on the service, this material may be stored, processed further or used for model training.</p>
-<p><b>You must not submit Media Archives belonging to the Protected Data Domain to external AI services without explicit authorisation.</b></p>
+<p><b>The automated or systematic transmission of Media Archives belonging to the Protected Data Domain to external commercial AI services is prohibited without explicit prior authorisation.</b></p>
 <p>This includes:</p>
 <ul>
-  <li>Copying newspaper articles or radio transcripts into an AI chatbot.</li>
-  <li>Uploading digitised newspaper pages, images or audio recordings.</li>
-  <li>Sending historical documents to an external AI service through an API.</li>
-  <li>Providing protected material to an externally hosted retrieval-augmented generation (RAG) system.</li>
+  <li>Programmatically submitting newspaper articles or radio transcripts to external AI services through an API.</li>
+  <li>Uploading collections of digitised newspaper pages, images or audio recordings for automated processing.</li>
+  <li>Providing protected material to externally hosted retrieval-augmented generation (RAG) systems.</li>
 </ul>
-<p>This applies to both free and commercial services, including services that state that they do not use submitted material for model training.</p>
-<p>Where possible, we encourage researchers to use locally deployed models or appropriately authorised institutional computing infrastructure.</p>
+<p>This restriction also applies to services that state that they do not use submitted material for model training.</p>
+<p>For individual and occasional uses of AI assistants, please exercise particular care when handling protected material. Ensure that you are authorised to share the material concerned and familiarise yourself with the service's data processing and retention policies.</p>
+<p><b>What alternatives are there to external AI services?</b></p>
+<p>When working with protected historical material, we strongly recommend using AI models, including large language models (LLMs), that run locally on your own computer or within a secure computing environment managed or authorised by your research institution.</p>
+<p>Depending on your research needs, this may include:</p>
+<ul>
+  <li>Running locally installed open-weight language models.</li>
+  <li>Using on-premises AI services provided by your university or research institution.</li>
+  <li>Using institutional high-performance computing (HPC) infrastructure.</li>
+</ul>
+<p>These approaches can help you retain control over your research data and avoid transmitting protected material to unauthorised third parties.</p>
+<p>Please ensure that your computing environment and software comply with applicable data protection, confidentiality and access requirements.</p>
 <p><b>What about metadata and semantic enrichments?</b></p>
 <p>The specific restrictions on foundation model training described above concern Media Archives belonging to the Protected Data Domain.</p>
 <ul>
