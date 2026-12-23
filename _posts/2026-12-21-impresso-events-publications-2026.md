@@ -57,7 +57,7 @@ Our EPFL and University of Zurich teams, including [Maud Ehrmann](/people/maud-e
 {% assign figure=page.figure[3] %}
 {% include figure.html %}
 
-Maud, Simon, Juri and their collaborators also organised two international evaluation initiatives: [HIPE-OCRepair 2026](https://github.com/HIPE-OCRepair-2026/), an ICDAR competition on LLM-assisted OCR post-correction for historical documents, and [HIPE 2026](https://hipe-eval.github.io/HIPE-2026/), a CLEF evaluation lab on person–place relation extraction from multilingual historical texts.
+Maud, Simon, Juri and their collaborators also organised two international evaluation initiatives: [HIPE-OCRepair 2026](https://hipe-eval.github.io/HIPE-OCRepair-2026/), an ICDAR competition on LLM-assisted OCR post-correction for historical documents, and [HIPE 2026](https://hipe-eval.github.io/HIPE-2026/), a CLEF evaluation lab on person–place relation extraction from multilingual historical texts.
 
 In October, the Impresso team headed to Paris for the [Impresso@BnF Datathon – Historical Media Across Languages and Modalities](https://impresso.github.io/news/2026/06/19/impresso-bnf-event-cfp.html), co-organised with the Bibliothèque nationale de France. Over three days, from 28 to 30 October, participants worked with digitised historical media collections, explored the possibilities offered by the Impresso WebApp and Datalab, and experimented with computational methods applied to their own research questions.
 
