@@ -14,6 +14,7 @@ figure:
     caption: Current entry in the digitised newspaper collections
   - src: posts/Generosity.png
     caption: Towards a diversification of search options
+redirect_from: /news/2018/02/08/buttercup.html
 ---
 
 On the morning of 8 February, a group of historians using newspapers for their research at the C2DH were invited to attend a second Impresso user workshop.
