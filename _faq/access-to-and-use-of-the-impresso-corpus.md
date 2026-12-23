@@ -101,8 +101,8 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li>Click <b>Register</b> in the top-right corner of the Web App or go directly to the <a href='https://impresso-project.ch/app/user/register'>registration page</a>.</li>
   <li>Select the user plan that best describes your current status: <b>Basic User</b>, <b>Student User</b> or <b>Academic User</b>. You can <a href='#what-can-i-access-with-each-user-plan'>compare the available user plans</a> before making your choice.</li>
   <li>Complete the registration form with your first name, last name, email address and password. Depending on the selected plan, you will also need to provide information about your institutional affiliation.</li>
-  <li>Read and accept the <a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a> and submit your registration.</li>
-  <li>Check your inbox and follow the verification link sent to your email address.</li>
+  <li>Read and accept the <a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a> and submit your registration. If you selected the Student User or Academic User plan, click <b>Confirm and Register</b> in the confirmation dialog.</li>
+  <li>Open the verification link in your inbox, enter the email address you used to register and submit the verification form.</li>
 </ol>
 <p>If you register as a <b>Student User</b> or an <b>Academic User</b>, please use your institutional email address and be prepared to provide evidence of your enrolment or academic affiliation.</p>
 <p><b>What happens after registration?</b></p>
