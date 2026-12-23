@@ -233,6 +233,8 @@ You can explore Impresso without an account. What you can read, listen to or dow
 ### How you may use Impresso data depends on the type of data, the copyright status of the material and the conditions established by our cultural heritage partners. Historical media archives may be available for research, educational or personal use. Metadata and semantic enrichments have their own licensing conditions.
 
 <p>Impresso aims to facilitate the use of historical media archives for research, education and personal exploration, while respecting copyright and the agreements established with its cultural heritage partners.</p>
+<p>We encourage the <b>fair and responsible use of these resources</b>, in accordance with applicable legislation and the conditions under which they are made available.</p>
+<p>The guidance below concerns material obtained through Impresso. If you obtain the same historical material independently from another source, the conditions governing that source and the applicable legislation will determine how you may use it.</p>
 <p>Being authorised to access or download material does not automatically mean that you are authorised to use it for any purpose.</p>
 <p>The conditions governing reuse depend on the <a href='#what-do-you-mean-by-impresso-material'>type of data</a> concerned.</p>
 <p><b>How may I use historical media archives?</b></p>
@@ -254,15 +256,18 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p><b>How can I check which uses are permitted?</b></p>
 <p>Consult the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Corpus Catalogue</a> to identify the conditions applicable to the collection and time period you are interested in. Check the copyright and permitted-use information associated with the material you intend to reuse.</p>
 <p>If you are unsure whether your intended use is permitted, or if you wish to use material for purposes beyond those specified, please <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> or the partner institution providing the material.</p>
-<p><b>Which uses are prohibited?</b></p>
-<p>Under the Impresso Terms of Use, you must not:</p>
+<p><b>Which uses are prohibited or subject to specific conditions?</b></p>
+<p>The Impresso Terms of Use prohibit <b>mass downloading through Impresso services</b>, including data belonging to the Public Data Domain.</p>
+<p>For <b>Media Archives belonging to the Protected Data Domain</b>, you must not:</p>
 <ul>
-  <li><b>Mass-download data</b> through Impresso services, including data belonging to the Public Data Domain.</li>
-  <li><b>Redistribute Media Archives</b> obtained through Impresso.</li>
-  <li><b>Use Media Archives for commercial purposes.</b></li>
-  <li><b>Train or continue training foundation models</b> using Media Archives belonging to the Protected Data Domain.</li>
+  <li>Redistribute the original historical material.</li>
+  <li>Use the material for commercial purposes.</li>
+  <li>Train or continue training foundation models using the material.</li>
+  <li>Submit the material to external AI services without explicit authorisation.</li>
 </ul>
 <p>These restrictions apply regardless of your user plan.</p>
+<p>The development and application of specialised machine learning models for academic research may be possible under specific conditions. Certain activities require prior consultation with Impresso or authorisation from the partner institution concerned.</p>
+<p>For further information, see <a href='#can-i-use-impresso-data-to-train-and-apply-ai-models'>Can I use Impresso data to train and apply AI models?</a>.</p>
 <p>If you require large datasets for your research or wish to use material for purposes beyond those authorised by the Terms of Use, please <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> or the partner institution providing the material.</p>
 <p><b>What are my obligations when quoting or citing material?</b></p>
 <p>When using historical sources discovered or accessed through Impresso, you must acknowledge:</p>
@@ -312,7 +317,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 ### Yes, for academic research purposes, provided you have lawful access to the material and comply with the applicable conditions of use. The Impresso Web App and Datalab have been developed to support computational research on historical media archives.
 
 <p>Enabling computational research on historical media archives is one of the central objectives of the Impresso Project. The Impresso Datalab has been developed hand in hand with the Impresso Web App to support researchers in exploring, processing and analysing historical newspapers and radio archives at scale.</p>
-<p>Computational research may involve a variety of methods, including text and data mining (TDM), statistical analysis, natural language processing, network analysis and data visualisation.</p>
+<p>Computational research may involve a variety of methods, including text and data mining (TDM), statistical analysis, natural language processing, machine learning, network analysis and data visualisation.</p>
 <p><b>What does lawful access mean in Impresso?</b></p>
 <p>Lawful access means that you are entitled to access the material concerned and have obtained it through legitimate means.</p>
 <p>In the context of Impresso, this includes:</p>
@@ -333,6 +338,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li><b>Studying historical actors</b> — Analyse the co-occurrence of people and organisations mentioned in newspapers and radio broadcasts to construct and visualise historical networks.</li>
   <li><b>Investigating the circulation of news</b> — Use text reuse data to study how articles or passages were reproduced across different newspapers.</li>
   <li><b>Comparing media coverage</b> — Analyse how a particular historical event was reported in newspapers and radio broadcasts.</li>
+  <li><b>Applying machine learning models</b> — Use an existing model to classify newspaper articles by genre, identify named entities or analyse the visual content of historical newspapers, subject to the applicable access and processing conditions.</li>
   <li><b>Publishing research findings</b> — Publish statistical analyses, visualisations and aggregated findings derived from your research, provided they do not amount to an unauthorised reproduction or redistribution of the underlying historical sources. Please observe the applicable citation and attribution requirements.</li>
 </ul>
 <p>The <a href='https://impresso-project.ch/datalab/'>Impresso Datalab</a> provides documentation and <a href='https://impresso-project.ch/datalab/notebooks/'>Jupyter notebooks</a> illustrating how to retrieve, process and analyse Impresso data programmatically.</p>
@@ -345,24 +351,52 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p>Permission to perform text and data mining does not imply permission to download unlimited quantities of data. Please respect the access conditions and download limits associated with each Impresso service.</p>
 <p>The Impresso Terms of Use <b>prohibit mass downloading through the Web App and API</b>, including material belonging to the Public Data Domain.</p>
 <p>If your research requires large datasets or complete collections, please <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a>, describing your research project, the data you require and the analyses you intend to perform.</p>
-<p><b>Can I use Impresso material to train AI models?</b></p>
+<p><b>Can I use machine learning and artificial intelligence in my research?</b></p>
+<p>Impresso supports the responsible use of machine learning and artificial intelligence (AI) for academic research. You may apply existing models to analyse historical sources and, under certain conditions, develop specialised models for your research.</p>
+<p>Specific restrictions apply to Media Archives belonging to the <b>Protected Data Domain</b>. Depending on the purpose and scale of your research and the methods you intend to use, prior consultation with Impresso or authorisation from a partner institution may be required.</p>
 <p>The Impresso Terms of Use <b>prohibit the training or continued training of foundation models using Media Archives belonging to the Protected Data Domain</b>.</p>
-<p>For further information, see <a href='#can-i-use-impresso-data-to-train-and-apply-ai-models'>Can I use Impresso data to train and apply AI models?</a>.</p>
+<p>You must not submit protected historical material to external AI services without explicit authorisation.</p>
+<p>For detailed guidance, including an overview of permitted activities and when to contact us, see <a href='#can-i-use-impresso-data-to-train-and-apply-ai-models'>Can I use Impresso data to train and apply AI models?</a>.</p>
 <p>For more information about permitted uses, see <a href='#how-am-i-allowed-to-use-impresso-data'>How am I allowed to use Impresso data?</a> and the <a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a>.</p>
 
 ## Can I use Impresso data to train and apply AI models? {#can-i-use-impresso-data-to-train-and-apply-ai-models}
 
-### The Impresso Terms of Use prohibit the training or continued training of foundation models using Media Archives belonging to the Protected Data Domain. The development of specialised machine learning models for academic research may be possible under specific conditions. Impresso also provides models and datasets for research purposes.
+### Impresso supports the responsible use of machine learning and artificial intelligence for academic research. Permitted uses depend on the type of data, the purpose and scale of your research, and the methods you intend to use. Specific restrictions apply to protected historical media archives, particularly concerning foundation model training and external AI services.
 
-<p>Machine learning is central to the work of the Impresso Project. We develop and apply computational methods to process, enrich and analyse historical newspapers and radio archives.</p>
-<p>The conditions governing the use of Impresso material for artificial intelligence (AI) depend on the type of data, the intended purpose and the type of model concerned.</p>
-<p><b>Can I train foundation models using Impresso material?</b></p>
-<p>The Impresso Terms of Use <b>prohibit the training or continued training of foundation models using Media Archives belonging to the Protected Data Domain</b>.</p>
-<p>Foundation models are models trained on large quantities of data that can be adapted to a wide range of tasks. Large language models (LLMs) are a prominent example.</p>
-<p>This prohibition applies to protected historical media archives, including newspaper transcripts, digitised newspaper pages, images and radio recordings, irrespective of your user plan.</p>
-<p>If your research requires such material for foundation model training, please <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> or the cultural heritage institution providing the material to discuss your requirements.</p>
+<p>Machine learning and artificial intelligence (AI) are central to the work of the Impresso Project. We develop and apply computational methods to process, enrich and analyse historical newspapers and radio archives, and we encourage researchers to explore new methods and research questions using these collections.</p>
+<p>Impresso brings together historical material from numerous libraries, archives and other cultural heritage institutions. Much of this material remains protected by copyright and is made available thanks to agreements with our partners.</p>
+<p>We therefore ask our users to follow the principles of <b>fair, responsible and transparent research</b>, respecting applicable legislation, intellectual property rights and the conditions under which our partners have entrusted us with their collections.</p>
+<p>The technologies, legal frameworks and practices surrounding AI are evolving rapidly. We regularly review our guidance and encourage you to contact us if you are uncertain about a particular use or are planning research involving new methods or substantial amounts of protected material.</p>
+<p><b>What can I do with historical media archives obtained through Impresso?</b></p>
+<p>The following guidance concerns <b>Media Archives obtained through Impresso</b>, including newspaper transcripts, digitised newspaper pages, images and radio recordings.</p>
+<p>If you obtain the same historical material independently from another source, the conditions governing that source and the applicable legislation will determine how you may use it.</p>
+<p>The table below summarises the conditions governing the use of <b>Media Archives belonging to the Protected Data Domain</b> for machine learning and AI research.</p>
+<p><b>All permissions described in this table apply exclusively to academic research purposes. Commercial use of protected Media Archives is prohibited.</b></p>
+<p>You must have lawful access to the material and comply with applicable legislation, the Impresso Terms of Use and any additional conditions established by the institutions providing it.</p>
+<p>Unless otherwise indicated, permitted activities may be undertaken without prior consultation with Impresso.</p>
+<table class='table table-sm'>
+  <thead><tr><th scope='col'>Research activity</th><th scope='col'>Conditions</th></tr></thead>
+  <tbody>
+    <tr><td>Apply an existing AI model locally to analyse historical sources</td><td>Permitted</td></tr>
+    <tr><td>Generate embeddings for research purposes</td><td>Permitted</td></tr>
+    <tr><td>Train a task-specific model from scratch using up to 40,000 content items</td><td>Permitted*</td></tr>
+    <tr><td>Train a task-specific model using more than 40,000 content items</td><td>Contact us beforehand</td></tr>
+    <tr><td>Train a model using an entire collection</td><td>Contact us beforehand</td></tr>
+    <tr><td>Fine-tune a pretrained foundation model for a specific research task</td><td>Contact us beforehand</td></tr>
+    <tr><td>Train a foundation model from scratch</td><td>Prohibited</td></tr>
+    <tr><td>Continue pretraining a foundation model</td><td>Prohibited</td></tr>
+    <tr><td>Submit historical material to an external AI service</td><td>Prior authorisation required</td></tr>
+    <tr><td>Publish or distribute a trained model</td><td>Contact us beforehand</td></tr>
+    <tr><td>Redistribute original Media Archives as a training dataset</td><td>Prohibited</td></tr>
+    <tr><td>Use Media Archives for commercial AI development or applications</td><td>Prohibited</td></tr>
+  </tbody>
+</table>
+<p>* Prior consultation is required when using an entire protected collection or protected material provided by INA for model training, irrespective of the size of the dataset. Other partner-specific requirements may apply.</p>
+<p>Where several conditions apply to your research, please observe the most restrictive applicable condition.</p>
+<p><b>What about material belonging to the Public Data Domain?</b></p>
+<p>The specific restrictions described above concern Media Archives belonging to the Protected Data Domain. For public-domain material, please observe applicable legislation and the conditions governing access to Impresso services, including download limits and the prohibition on mass downloading.</p>
 <p><b>Can I develop specialised machine learning models for academic research?</b></p>
-<p>Developing specialised machine learning models for academic research may be possible, provided that you have lawful access to the data and comply with the applicable conditions of use.</p>
+<p>Yes, provided that you have lawful access to the material and that your research complies with the applicable conditions.</p>
 <p>Examples of such research include:</p>
 <ul>
   <li>Developing models to recognise people, places and organisations in historical texts.</li>
@@ -371,23 +405,54 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li>Developing methods for identifying and classifying historical photographs, illustrations and advertisements.</li>
   <li>Investigating methods for detecting text reuse across historical publications.</li>
 </ul>
-<p>If you intend to use Media Archives belonging to the <b>Protected Data Domain</b> to train a specialised machine learning model, we strongly recommend that you <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> before starting your project. Some partner institutions require prior consultation or explicit authorisation.</p>
-<p><b>For protected material provided by the Institut national de l'audiovisuel (INA), prior consultation is mandatory.</b> Please contact the Impresso team before undertaking any model training so that we can clarify the conditions and obtain the necessary authorisation from INA.</p>
-<p>The Terms of Use also prohibit fine-tuning an existing foundation model using Media Archives in the Protected Data Domain. If your research requires this, please <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> before starting to discuss whether a separate arrangement is possible.</p>
-<p>Please tell us about your research project, the collections you intend to use, the type of model you wish to develop and how you intend to share your results. We will be happy to help you clarify the applicable conditions and put you in contact with the relevant partner institutions. Both the Impresso team and our cultural heritage partners are keen to learn about new research using these collections.</p>
-<p><b>What about material in the Public Data Domain, metadata and semantic enrichments?</b></p>
-<p>The specific prohibition on foundation model training established in the Impresso Terms of Use concerns Media Archives belonging to the Protected Data Domain.</p>
-<p>For other types of data, the following conditions apply:</p>
+<p>Such research may involve statistical methods, traditional machine learning or neural networks, including the development of specialised models trained from scratch.</p>
+<p><b>When should I contact Impresso before training a model?</b></p>
+<p>If your research involves Media Archives belonging to the <b>Protected Data Domain</b>, please <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> before starting your project if you intend to:</p>
 <ul>
-  <li><b>Media Archives belonging to the Public Data Domain</b> — These may be used for academic machine learning research, subject to the conditions governing the use of Impresso services. The prohibition on mass downloading continues to apply.</li>
-  <li><b>Metadata</b> — You may use metadata for computational research in accordance with the licensing conditions accompanying the data.</li>
-  <li><b>Semantic Enrichments</b> — You may use semantic enrichments for computational research in accordance with their applicable licence, which is <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a> unless otherwise specified.</li>
+  <li>Use <b>more than 40,000 distinct Impresso content items</b> for model training.</li>
+  <li>Use an entire protected collection, irrespective of its size.</li>
+  <li>Adapt or fine-tune an existing foundation model.</li>
+  <li>Publish or distribute a model trained on protected historical material.</li>
 </ul>
-<p>If you intend to publish training datasets or distribute trained models, please check the licensing and redistribution conditions applicable to the data used in their development.</p>
-<p><b>Can I use an existing AI model to analyse Impresso material?</b></p>
-<p>Using an existing model to analyse historical sources is a different activity from training a model. For example, you may wish to identify themes in a collection of newspaper articles, classify documents or extract structured information from historical texts.</p>
-<p>Particular care is required when using external AI services. Uploading historical documents, transcripts, images or recordings to third-party services may result in their storage, redistribution or subsequent use for model training.</p>
-<p>Before submitting material to an external AI service, check that you are authorised to share it with that service and review its data processing and retention policies.</p>
+<p>The threshold of 40,000 content items applies to the total number of distinct protected content items used for training within a research project, including material obtained through several downloads.</p>
+<p>This threshold is intended to identify research projects requiring prior consultation. Smaller datasets remain subject to the applicable conditions of use and any partner-specific requirements.</p>
+<p>It is independent of the monthly download limit applicable to Impresso services.</p>
+<p><b>For protected material provided by the Institut national de l'audiovisuel (INA), prior consultation is mandatory for any model training, irrespective of the size of the dataset.</b> Please contact the Impresso team before starting your project so that we can clarify the conditions and obtain the necessary authorisation from INA.</p>
+<p>When contacting us, please describe your research project, the collections you intend to use, the approximate size of your training dataset, the type of model you wish to develop and how you intend to share your results.</p>
+<p>We will be happy to help you clarify the applicable conditions and put you in contact with the relevant partner institutions. Both the Impresso team and our cultural heritage partners are keen to learn about new research using these collections.</p>
+<p><b>Can I train or fine-tune a foundation model?</b></p>
+<p>Foundation models are models trained on large quantities of data that can be adapted to a wide range of tasks. Large language models (LLMs) are a prominent example.</p>
+<p>The Impresso Terms of Use <b>prohibit the training or continued training of foundation models using Media Archives belonging to the Protected Data Domain</b>.</p>
+<p>This restriction applies irrespective of your user plan or the size of your training dataset.</p>
+<p>Specialised machine learning models are often developed by adapting existing pretrained models to a particular task. This process, commonly referred to as <i>fine-tuning</i>, is widely used in computational research.</p>
+<p>If you intend to fine-tune an existing foundation model for a specific research task using protected historical material, please <a href='mailto:info@impresso-project.ch'>contact the Impresso team</a> beforehand. We can help you establish whether the intended use is permitted and whether additional authorisation from the partner institution is required.</p>
+<p><b>Can I use external AI services to analyse Impresso material?</b></p>
+<p>Applying an existing AI model to historical sources is a different activity from training a model. You may, for example, wish to identify themes in a collection of newspaper articles, classify documents or extract structured information from historical texts.</p>
+<p>However, submitting material to an external AI service involves transmitting data to a third party. Depending on the service, this material may be stored, processed further or used for model training.</p>
+<p><b>You must not submit Media Archives belonging to the Protected Data Domain to external AI services without explicit authorisation.</b></p>
+<p>This includes:</p>
+<ul>
+  <li>Copying newspaper articles or radio transcripts into an AI chatbot.</li>
+  <li>Uploading digitised newspaper pages, images or audio recordings.</li>
+  <li>Sending historical documents to an external AI service through an API.</li>
+  <li>Providing protected material to an externally hosted retrieval-augmented generation (RAG) system.</li>
+</ul>
+<p>This applies to both free and commercial services, including services that state that they do not use submitted material for model training.</p>
+<p>Where possible, we encourage researchers to use locally deployed models or appropriately authorised institutional computing infrastructure.</p>
+<p><b>What about metadata and semantic enrichments?</b></p>
+<p>The specific restrictions on foundation model training described above concern Media Archives belonging to the Protected Data Domain.</p>
+<ul>
+  <li><b>Metadata</b> may be used for machine learning research in accordance with the licensing conditions accompanying the data.</li>
+  <li><b>Semantic Enrichments</b> may be used in accordance with their applicable licence, which is <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a> unless otherwise specified.</li>
+</ul>
+<p>When combining different types of Impresso data in a training dataset, please observe the conditions applicable to each of its components.</p>
+<p><b>Can I publish my training datasets and trained models?</b></p>
+<p>We support open science and encourage researchers to share their methods, research code, models and results wherever possible.</p>
+<p>Before publishing a training dataset or distributing a trained model, please check the licensing and redistribution conditions associated with the underlying data.</p>
+<p>In particular, you should consider whether a trained model could reproduce substantial portions of protected historical material or otherwise make that material accessible to unauthorised users.</p>
+<p><b>Permission to develop a model for academic research does not automatically authorise its subsequent commercial exploitation.</b></p>
+<p>Where sharing the original training material is restricted, you can document your dataset by publishing the Impresso content item IDs, selection criteria, annotations where permitted, and processing methods.</p>
+<p>See <a href='#how-can-i-share-my-research-data-and-make-my-analyses-reproducible'>How can I share my research data and make my analyses reproducible?</a>.</p>
 <p><b>Does Impresso provide machine learning models and datasets?</b></p>
 <p>Yes. The Impresso Project develops and publishes machine learning models and research datasets specifically designed for the processing and analysis of historical media.</p>
 <p>These include resources for named entity recognition and linking, image classification, historical text processing and other computational tasks.</p>
@@ -404,6 +469,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
   <li><a href='#what-do-you-mean-by-impresso-material'>What types of data does Impresso provide?</a></li>
   <li><a href='#how-am-i-allowed-to-use-impresso-data'>How am I allowed to use Impresso data?</a></li>
   <li><a href='#can-i-use-impresso-data-for-computational-research'>Can I use Impresso data for computational research?</a></li>
+  <li><a href='#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>What can I download and what restrictions apply?</a></li>
   <li><a href='https://impresso-project.ch/app/terms-of-use'>Impresso Terms of Use</a>, particularly sections 7 and 8.</li>
 </ul>
 
