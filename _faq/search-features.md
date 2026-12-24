@@ -58,7 +58,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
   <li><b>Try alternative spellings.</b> Historical names, place names and other words may have changed over time. Use OR to include different variants.</li>
   <li><b>Try a shorter search.</b> A distinctive word may be easier to find than a complete phrase, especially when the digitised text contains recognition errors.</li>
   <li><b>Consider other languages.</b> The same event may have been described using different terms in different languages.</li>
-  <li><b>Check the available sources.</b> Open <a href='https://impresso-project.ch/app/sources'>Sources</a> to verify that the publication and period you are interested in are covered.</li>
+  <li><b>Check the available sources.</b> Open the <a href='https://impresso-project.ch/app/sources'>Corpus overview</a> to verify that the publication and period you are interested in are covered.</li>
 </ul>
 <p>If you know the publication and date of a particular article, try browsing the corresponding issue directly. A scanned page may be available even if its text cannot be found through a keyword search.</p>
 
@@ -299,7 +299,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p>Enter a keyword in <a href='https://impresso-project.ch/app/search'>Search Text</a> and press Enter. For example, search for <i>grippe</i> to find discussions of influenza on French-language radio.</p>
 <p>Expand <b>Media type</b>, tick the box next to <b>radio broadcast</b> and select <b>Apply</b>. Clicking the label itself opens a panel with more information.</p>
 <p><img src='/assets/images/faqs/radio-filter-2x.png' alt='Media type filter with radio broadcast ticked and the Apply button below.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 176;'></p>
-<p>Use the date and <b>Media source</b> filters to narrow the results to a particular period or programme. To see which programmes and years are available, open <a href='https://impresso-project.ch/app/sources'>Explore → Sources</a>.</p>
+<p>Use the date and <b>Media source</b> filters to narrow the results to a particular period or programme. To see which programmes and years are available, open <a href='https://impresso-project.ch/app/sources'>Explore → Corpus overview</a>.</p>
 <p><img src='/assets/images/faqs/radio-results-2x.png' alt='Search results for grippe restricted to radio broadcasts, showing a result from Le téléphone sonne with its date, listening time and archive.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 89;'></p>
 
 <p><b>Listening and following the transcript</b></p>
