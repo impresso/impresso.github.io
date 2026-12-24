@@ -48,7 +48,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 
 <p><b>Typing the operators</b></p>
 <p>You can also type AND, OR and NOT in the keyword search box. Write them in capital letters.</p>
-<table>
+<table class='table table-sm'>
   <thead><tr><th>Query</th><th>What it finds</th></tr></thead>
   <tbody>
     <tr><td><i>grippe OR vaccin</i></td><td>Items containing at least one of the two keywords.</td></tr>
