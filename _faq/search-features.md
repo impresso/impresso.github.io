@@ -46,6 +46,20 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p><b>Result</b> — (<i>grippe</i> OR <i>épidémie</i>) AND <i>vaccin</i></p>
 <p><img src='/assets/images/faqs/combined-search-2x.png' alt='One filter groups grippe OR épidémie. A second filter requires vaccin.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 244;'></p>
 
+<p><b>Typing the operators</b></p>
+<p>You can also type AND, OR and NOT in the keyword search box. Write them in capital letters.</p>
+<table class='table table-sm'>
+  <thead><tr><th>Query</th><th>What it finds</th></tr></thead>
+  <tbody>
+    <tr><td><i>grippe OR vaccin</i></td><td>Items containing at least one of the two keywords.</td></tr>
+    <tr><td><i>grippe AND vaccin</i></td><td>Items containing both keywords.</td></tr>
+    <tr><td><i>grippe NOT vaccin</i></td><td>Items containing <i>grippe</i> but not <i>vaccin</i>.</td></tr>
+    <tr><td><i>(grippe OR épidémie) AND vaccin</i></td><td>Items containing <i>vaccin</i> and at least one of the keywords in parentheses.</td></tr>
+  </tbody>
+</table>
+<p>Without an operator, several words are searched as an exact phrase. Commas and lowercase words such as <i>or</i> are ordinary text. To search for a capitalised AND, OR or NOT as a word, put the phrase in double quotes, for example <i>"grippe OR vaccin"</i>.</p>
+<p>Some combinations cannot be expressed with filters, such as <i>(grippe AND vaccin) OR épidémie</i>. Impresso then shows a hint and does not run the search.</p>
+
 <p>If your search returns too few results, try removing a filter or adding alternative spellings with OR. Historical spelling variations and text recognition errors can affect keyword searches.</p>
 
 ## Why does my search return no results? {#why-does-my-search-return-no-results}
