@@ -48,6 +48,47 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 
 <p>If your search returns too few results, try removing a filter or adding alternative spellings with OR. Historical spelling variations and text recognition errors can affect keyword searches.</p>
 
+## Which query syntax can I use in keyword searches? {#which-query-syntax-can-i-use}
+
+### Several words are searched as a phrase. You can also find words that are close together, and combine keywords with AND, OR and NOT, using filters in the Web App or operators in the Python library.
+
+<table class='table table-sm'>
+  <thead><tr><th>I want to find</th><th>In the Web App</th><th>In the Python library</th></tr></thead>
+  <tbody>
+    <tr><td>A word</td><td><code>grippe</code></td><td><code>term="grippe"</code></td></tr>
+    <tr><td>An exact phrase</td><td><code>grippe espagnole</code></td><td><code>term="grippe espagnole"</code></td></tr>
+    <tr><td>Words close together</td><td><code>"vente vins"~5</code></td><td><code>term='"vente vins"~5'</code></td></tr>
+    <tr><td>All keywords</td><td>Enter <i>vente</i> and <i>vins</i> one after the other.</td><td><code>term=AND("vente", "vins")</code></td></tr>
+    <tr><td>At least one keyword</td><td>Click the <i>vente</i> filter, select <b>‘OR’ …</b> and enter <i>vins</i>.</td><td><code>term=OR("vente", "vins")</code></td></tr>
+    <tr><td>One keyword but not another</td><td>Enter both, then set <i>vins</i> to <b>NOT contains</b>.</td><td><code>term=AND("vente") &amp; ~AND("vins")</code></td></tr>
+    <tr><td>Alternatives and a required word</td><td>Group <i>vente</i> and <i>vins</i> with OR, then enter <i>prix</i> as a separate filter.</td><td><code>term=OR("vente", "vins") &amp; AND("prix")</code></td></tr>
+  </tbody>
+</table>
+<p>See <a href='#how-to-make-and-and-or-queries'>How do I make AND, OR and NOT queries?</a> for step-by-step instructions in the Web App.</p>
+
+<p><b>Finding words that are close together</b></p>
+<p>Put the words in quotation marks and add <code>~</code> and a number from 1 to 5. The number indicates how many other words may stand between your keywords. For example, <code>"vente vins"~5</code> also finds <i>vente de vins</i>. Higher numbers can also find the words in reverse order.</p>
+<p>Use straight quotation marks and leave no space before <code>~</code>. You can use this syntax to search the text and titles of content items, image captions and text reuse passages.</p>
+
+<p><b>What does Impresso ignore?</b></p>
+<ul>
+  <li><b>Capital letters and accents.</b> <i>Épidémie</i> and <i>epidemie</i> give the same results.</li>
+  <li><b>Punctuation.</b> <i>vente-vins</i> gives the same results as <i>vente vins</i>.</li>
+  <li><b>Some very common words.</b> The phrases <i>vente et vins</i> and <i>vente ou vins</i> give the same results.</li>
+  <li><b>Some word endings.</b> Depending on the language, a search can also find other forms of a word.</li>
+</ul>
+
+<p><b>What is not supported?</b></p>
+<ul>
+  <li><b>Wildcards.</b> <code>vent*</code> gives the same results as <code>vent</code>.</li>
+  <li><b>Tolerance for spelling differences.</b> <code>~</code> measures the distance between words, not between letters. Add spelling variants with OR instead.</li>
+  <li><b>OR between separate filters.</b> A search such as (<i>vente</i> AND <i>vins</i>) OR <i>prix</i> is not possible. Run two searches instead.</li>
+</ul>
+
+<p><b>Using the Python library</b></p>
+<p>Import the operators with <code>from impresso import AND, OR</code>. The <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> in the Impresso Datalab shows how to use them.</p>
+<p>Two further options, which you can import in the same way, change how several words are read. <code>Fuzzy("vente vins")</code> is equivalent to <code>"vente vins"~1</code>. <code>Soft("vente vins")</code> finds items containing at least one of the words.</p>
+
 ## Why does my search return no results? {#why-does-my-search-return-no-results}
 
 ### A search may return no results because your filters are too restrictive, the material is missing from the corpus, or the words you are looking for were written or recognised differently. Start with a simpler query and add filters gradually.
