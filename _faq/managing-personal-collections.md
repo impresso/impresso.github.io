@@ -131,4 +131,4 @@ order: 6
 
 <p><b>Why is some text missing from my export?</b></p>
 <p>You may be able to read a document in the Web App without permission to export its full transcript. Export permissions depend on your user plan and the conditions that apply to the source. Transcripts or annotations may also be missing because they have not been generated for a particular item.</p>
-<p>Check the <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> and the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Impresso corpus overview</a> for details. For bulk access, see <a href='https://impresso-project.ch/app/faq#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>Can I download metadata, text and images?</a></p>
+<p>Check the <a href='https://impresso-project.ch/app/plans'>User Plans overview</a> and the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Corpus Catalogue</a> in the Datalab for details. For bulk access, see <a href='https://impresso-project.ch/app/faq#am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts'>Can I download metadata, text and images?</a></p>

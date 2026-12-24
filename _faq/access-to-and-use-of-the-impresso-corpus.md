@@ -715,7 +715,7 @@ client = connect()</code></pre>
 
 ### A library’s holdings may have gaps. Other pages or issues may be missing because they were never digitised or because files were lost or damaged during processing or transfer.
 
-<p>Check <a href='https://impresso-project.ch/app/sources'>Sources</a> to see which years are covered. For a particular date or page, compare the issue with the partner archive’s catalogue or digital copy where available.</p>
+<p>Check the <a href='https://impresso-project.ch/app/sources'>Corpus overview</a> to see which years are covered. For a particular date or page, compare the issue with the partner archive’s catalogue or digital copy where available.</p>
 <p>If you can see a scan but cannot find its text by searching, the problem may be text recognition. If the item displays an access restriction, check your user plan.</p>
 
 ## How can I give feedback or report a problem? {#i-would-like-to-give-feedback}

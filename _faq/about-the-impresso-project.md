@@ -24,10 +24,10 @@ Learn more about the Impresso project, the historical media collections availabl
 
 ## What data do you have in your corpus? {#which-newspapers}
 
-### The Impresso corpus brings together historical newspapers and radio broadcasts. Open Explore → Sources to see which publications and programmes are available and which years they cover.
+### The Impresso corpus brings together historical newspapers and radio broadcasts. In the Web App, open Explore → Corpus overview to see which publications and programmes are available and which years they cover.
 
-<p>In <a href='https://impresso-project.ch/app/sources'>Sources</a>, look up a newspaper or radio programme before you start a search. If you’re comparing two periods, check how much material is available for each. Gaps in coverage can affect the trends you see.</p>
-<p>Our <a href='https://impresso-project.ch/consortium/associated-partners/'>partner institutions</a> provide the material. The <a href='https://impresso-project.ch/datalab/corpus-overview/'>Datalab corpus overview</a> gives more detail about the collections and access conditions.</p>
+<p>In the <a href='https://impresso-project.ch/app/sources'>Corpus overview</a>, look up a newspaper or radio programme before you start a search. If you’re comparing two periods, check how much material is available for each. Gaps in coverage can affect the trends you see.</p>
+<p>Our <a href='https://impresso-project.ch/consortium/associated-partners/'>partner institutions</a> provide the material. In the Datalab, the <a href='https://impresso-project.ch/datalab/corpus-overview/'>Corpus Catalogue</a> gives more detail about the collections and access conditions.</p>
 
 ## What is the Impresso Datalab? {#what-impresso-datalab}
 
