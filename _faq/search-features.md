@@ -371,6 +371,17 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p>For example, you could search for <i>measures taken to prevent the spread of infectious diseases</i> to explore passages discussing quarantine, school closures or other public health measures.</p>
 <p>Semantic search uses computational models to identify similarities in meaning between your query and passages in the corpus. Relevant passages may contain none of the exact words in your query. Conversely, some results may be only loosely related to your research question.</p>
 
+<p><b>Combining Semantic with keywords and filters</b></p>
+<p>You can narrow a semantic search with keywords and filters, for example with a time period or a newspaper. Impresso applies them first. It then compares only the matching content items with your query and ranks them by similarity.</p>
+<p>For example, narrow the search above to items about influenza published between 1918 and 1920.</p>
+<ol>
+  <li>Select <b>Semantic</b>, enter <i>measures taken to prevent the spread of infectious diseases</i> and press Enter. In the window that opens, click <b>Search</b>. Close the window when the search is done. Your query is now a filter below the search field.</li>
+  <li>Switch to <b>Keywords</b>, enter <i>grippe</i> and press Enter. Your semantic query stays active.</li>
+  <li>In the <a href='#how-do-i-restrict-a-search-to-a-date-range'>Publication date</a> filter, click <b>Add new date filter</b> and enter <b>1918-01-01</b> as the start date and <b>1920-12-31</b> as the end date. Click <b>Apply</b>.</li>
+</ol>
+<p>All results now come from these years and contain the keyword. The keyword does not affect the ranking, which depends only on how similar the content is to your query.</p>
+<p>A semantic search shows only the content items most similar to your query, not every relevant one. The number of results, the timeline and the numbers in the filters therefore do not tell you how often a topic occurs in the corpus. To find other items, change your query, keywords or filters.</p>
+
 <p><b>Prompt</b></p>
 <p>Use <b>Prompt</b> when you would like help developing a search strategy. You can describe your research interests in everyday language and ask Impresso’s AI assistant, Barista, to suggest search terms or help refine your query.</p>
 <p>For example, you could ask Barista the following question.</p>
