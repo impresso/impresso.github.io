@@ -276,7 +276,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p><b>Filtering by image characteristics</b></p>
 <p>Expand a filter with the <b>+</b> button to see its options.</p>
 <ul>
-  <li><b>Visual content</b> distinguishes regions classified as <i>Image</i> from those classified as <i>Not an Image</i>.</li>
+  <li><b>Visual content</b> distinguishes regions classified as <i>Image</i> from those classified as <i>Non-image region</i>. The latter were detected as images during layout recognition but show something else, such as enlarged lettering.</li>
   <li><b>Technique</b> distinguishes photographs from other material.</li>
   <li><b>Communication goal</b> describes the purpose of the image, such as advertising or entertainment.</li>
   <li><b>Content type</b> describes what the image shows or the form it takes. Examples include portraits, landscapes and caricatures.</li>
