@@ -21,7 +21,7 @@ figure:
     caption: Sharing public-domain content from the Impresso Web App
 ---
 
-With our winter release, the [Impresso corpus](https://impresso-project.ch/news/2026/12/18/impresso-corpus-release.html) has grown to 753 newspaper and radio titles from 12 partners, enriched with new semantic layers such as document and image embeddings and an image taxonomy.
+With our winter release, the [Impresso corpus](https://impresso-project.ch/news/2026/12/18/impresso-corpus-release.html) has grown to 753 newspaper and radio titles from 12 partners, enriched with [new semantic layers](https://impresso-project.ch/news/2026/12/21/wrapping-up-2026.html#new-processing-and-enrichments) such as document and image embeddings and an image taxonomy.
 
 Bringing this material to users has led us to redesign several parts of the Impresso Web App, which now brings radio and newspapers together in a single search environment. You can explore our collections by keyword, by meaning, or with the help of [Barista, our new AI assistant](https://impresso-project.ch/news/2026/12/17/barista.html), explore the corpus on a timeline, filter images by what they show and what they were made for, and share public-domain content.
 
@@ -46,7 +46,7 @@ In semantic mode, you search by meaning rather than by exact wording. You can en
 
 Image search follows the same direction. You could already select an image and use it as a query to find visually similar images. Image search now also lets you search image captions by keyword, and semantic search from text to image will soon follow.
 
-The interface for semantic search is still being refined, but it already returns useful results. Try it on the [search page](https://impresso-project.ch/app/search).
+The interface for semantic search is still being refined, but it already returns useful results. Try it on the [search page](https://impresso-project.ch/app/search). For the models behind it, read our [post on the new enrichments and embeddings](https://impresso-project.ch/news/2026/12/21/wrapping-up-2026.html#new-processing-and-enrichments).
 
 ## Radio broadcasts alongside newspapers
 
@@ -94,5 +94,5 @@ As more content becomes available in the Web App, we are making it easier to sha
 
 ## Designed with our users
 
-This release is the result of intensive co-design work. Many ideas came from colleagues and partners, some of whom built small prototypes with AI-assisted coding tools to test their concepts visually before we implemented them. The Impresso@BnF Datathon in Paris on 28–30 October 2026 added further inspiration, and a fair share of technical challenges.
+This release is the result of intensive co-design work. Many ideas came from colleagues and partners, some of whom built small prototypes with AI-assisted coding tools to test their concepts visually before we implemented them. The [Impresso@BnF Datathon](https://impresso-project.ch/news/2026/12/21/impresso-events-publications-2026.html#new-methods-new-research) in Paris on 28–30 October 2026 added further inspiration, and a fair share of technical challenges.
 
