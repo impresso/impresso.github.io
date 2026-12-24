@@ -79,21 +79,29 @@ Impresso project overview and app presentation made at the Digital Humanities 20
 </div>
 </figure>
 
-### Frequently asked questions
+### Web App documentation and FAQ
 
-FAQs are accessible via the info buttons distributed across the interface, and on the [FAQ page](https://impresso-project.ch/app/faq). They provide short explanations about text processing, of the interface features and the underlying processes, as well as the terms of use explanations on the copyright status of the Impresso materials (images, OCR text, semantic annotations).
+The [Web App documentation](https://impresso-project.ch/app/faq) answers frequently asked questions about the corpus, the search features, the text processing behind them and the terms of use. The info buttons in the Web App show the same answers next to the feature they explain.
 
-<!-- <a class="d-block image-link"
-  style="max-width:400px;"
-  href='https://impresso-project.ch/app/faq'
-  title='Impresso App FAQ Page'>
-  <img src="/assets/images/application/impresso-app-faq.png" class="d-block mb-1" />
-  &rarr; Impresso App FAQ Page
-</a> -->
 <figure class='respect-margin'>
-      <img class='cover' src='{{'/assets/images/application/impresso-app-faq.png' | relative_url }}'>
+      <img class='cover' alt='Documentation page of the Impresso Web App, with the list of questions on the left and the answers on the right' src='{{'/assets/images/application/impresso-app-documentation.jpg' | relative_url }}'>
       <figcaption class="wrapper">
-          <p><a href='https://impresso-project.ch/app/faq' title='Impresso App FAQ Page'><em>impresso</em> App FAQ Page</a></p>
+          <p><a href='https://impresso-project.ch/app/faq' title='Impresso Web App documentation'><em>impresso</em> Web App documentation</a></p>
+      </figcaption>
+    </figure>
+
+## About the Impresso Datalab
+
+The [Impresso Datalab](https://impresso-project.ch/datalab/) gives you access to the corpus, its enrichments and our models from your own code. These resources help you get started:
+
+- **[Jupyter notebooks](https://impresso-project.ch/datalab/notebooks/)** — Tutorials that you can read online or run in Google Colab. Start with the [introduction to the Impresso Python library](https://impresso-project.ch/datalab/notebooks/impresso-py-connect/) and the [quick guide to searching](https://impresso-project.ch/datalab/notebooks/impresso-py-search/). Others show how to work with embeddings, maps and entity networks.
+- **[Python library documentation](https://impresso.github.io/impresso-py/)** — Reference for the functions of the Impresso Python library.
+- **[API documentation](https://impresso-project.ch/public-api/v1/docs)** — Reference for direct access to the REST API.
+
+<figure class='respect-margin'>
+      <img class='cover' alt='List of Jupyter notebooks in the Impresso Datalab, each with a button to open it in Colab' src='{{'/assets/images/application/impresso-datalab-notebooks.jpg' | relative_url }}'>
+      <figcaption class="wrapper">
+          <p><a href='https://impresso-project.ch/datalab/notebooks/' title='Notebooks in the Impresso Datalab'>Notebooks in the <em>impresso</em> Datalab</a></p>
       </figcaption>
     </figure>
 
