@@ -8,15 +8,15 @@ figure:
   - src: posts/ai-through-history.jpg
     caption: The Luxembourg Impresso team at the AI through History, History through AI conference, June 2026.
   - src: posts/comite-science-histo.jpg
-    caption: The Lausanne Impresso team at the centennial conference of the Comité International des Sciences Historiques in Leipzig.
+    caption: The Lausanne-UNIL Impresso team at the centennial conference of the Comité International des Sciences Historiques in Leipzig, August 2026.
   - src: posts/avatars-vy-fifi.jpg
     caption: Ferdaous Affan and Vy Cao, organisers of the Avatars of Colonial Discourse symposium in Luxembourg, October 2026.
   - src: posts/swisstext-maud.jpg
-    caption: EPFL Impresso team, including Maud Ehrmann, at SwissText 2026 in June.
+    caption: Lea Blinière (EPFL master student) and Maud Ehrmann at SwissText in Zurich, June 2026.
   - src: posts/datathon-group-pic.jpg
-    caption: EPFL Impresso team, including Maud Ehrmann, at SwissText 2026 in June.
+    caption: Participants of the Impresso@BnF Datathon, at the Bibliothèque nationale de France in Paris, October 2026.
   - src: posts/cn2-team.jpg
-    caption: EPFL Impresso team, including Maud Ehrmann, at SwissText 2026 in June.
+    caption: Impresso team members during the second Impresso conference on newspapers and radio in Lausanne, June 2026.
 ---
 
 From South Korea to Ireland, the Impresso team has been travelling throughout 2026, sharing the project's progress and research findings, one conference and workshop at a time. As the year draws to a close, we look back at some of these encounters, the research we shared and the conversations we took part in.
