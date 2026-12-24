@@ -82,7 +82,7 @@ The corpus also includes 72,843 radio recordings. The three largest collections,
 
 Each Impresso data release comes with a [release card](https://github.com/impresso/impresso-data-release/releases/tag/2026-10) and a set of manifests. The release card gives an overview of the corpus and its enrichments, with the models used and their statistics. The manifests document every stage of the processing pipeline, from data preparation to semantic enrichment and ingestion into the interfaces: the code and configuration of each processing job, the models, and statistics on the output down to the level of each title and year. Together, they make it possible to know exactly which data are available in the Web App and the Datalab at a given time, to trace how they were produced, and to cite a specific release.
 
-All collections go through the same processing pipelines and receive the same semantic enrichments, which we present in a [separate post](link). In figures, this release includes 36.2 million named entities with 2 billion mentions in the text, 23 million text reuse passages, 8.6 million classified images, and embeddings for all images and articles.
+All collections go through the same processing pipelines and receive the same semantic enrichments. In figures, this release includes 36.2 million named entities with 2 billion mentions in the text, 23 million text reuse passages, 8.6 million classified images, and embeddings for all images and articles.
 
 ## Know your corpus
 

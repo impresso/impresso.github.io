@@ -70,8 +70,6 @@ results
 
 You can learn how to use Impresso embeddings through our newly published notebooks [Introduction to embeddings with Impresso data](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_introduction-to-embeddings.ipynb) and [Explore historical images through text-to-image search and visual similarity](https://github.com/impresso/impresso-datalab-notebooks/blob/main/embeddings/explore_multimodal-embeddings.ipynb).
 
-To know more about Impresso embeddings, models and parameters, you can visit the blog post on the release of [Impresso embeddings]().
-
 
 ## Updated interface: compiling resources by 'Tasks'
 
