@@ -14,7 +14,7 @@ Learn more about the Impresso project, the historical media collections availabl
 <p>Our <a href='https://impresso-project.ch/consortium/team/'>research team</a> is based at four institutions.</p>
 <ul>
   <li>The Digital Humanities Laboratory (DHLAB) at the École polytechnique fédérale de Lausanne (EPFL)</li>
-  <li>The Department of Computational Linguistics at the University of Zurich</li>
+  <li>The Department of AI for Language and Speech at the University of Zurich, known until the end of 2026 as the Department of Computational Linguistics</li>
   <li>The Luxembourg Centre for Contemporary and Digital History (C²DH) at the University of Luxembourg</li>
   <li>The History Department at the University of Lausanne</li>
 </ul>
