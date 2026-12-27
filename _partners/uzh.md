@@ -1,10 +1,10 @@
 ---
 category: core-partner
 ordering: 02-uzh
-title: Department of Artificial Intelligence for Language and Speech
+title: Department of AI for Language and Speech
 picture: /assets/images/uzh-logo.jpg
 logo: logos/UZH.svg
-description: Department of Artificial Intelligence for Language and Speech, Switzerland
+description: Department of AI for Language and Speech, Switzerland
 remoteUrl: https://www.cl.uzh.ch/en.html
 ---
 
