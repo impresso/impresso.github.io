@@ -498,6 +498,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 </ul>
 <p><b>How should I cite a historical source?</b></p>
 <p>In the Impresso Web App, open the item you wish to cite and select <b>Cite as</b> to obtain its bibliographic information.</p>
+<p><b>Cite as</b> gives you a ready-made reference and a BibTeX entry, which you can import into reference managers such as <a href='https://www.zotero.org/'>Zotero</a>.</p>
 <p>A complete reference should include:</p>
 <ul>
   <li>The bibliographic information identifying the original historical source.</li>
@@ -534,6 +535,7 @@ You can explore Impresso without an account. What you can read, listen to or dow
 <p><b>How should I cite specific components of Impresso?</b></p>
 <p>If you use a particular component of the Impresso research infrastructure, such as its named entity recognition, topic modelling, text reuse detection or image classification functionalities, we encourage you to cite the corresponding scientific publication.</p>
 <p>Our <a href='https://impresso-project.ch/outputs/'>Scientific Publications</a> page provides an overview of the research conducted within the project and the methods underlying the different components of the platform.</p>
+<p>If your results are based on semantic enrichments, such as named entities, topics or OCR quality scores, please also state the data release you used, for example <a href='https://impresso-project.ch/news/2026/12/18/impresso-corpus-release.html'>Impresso Data Release 2026-10</a>. The enrichments can change from one release to the next. See also <a href='#how-can-i-share-my-research-data-and-make-my-analyses-reproducible'>How can I share my research data and make my analyses reproducible?</a>.</p>
 <p>If you use a specific dataset or computational model, please also consult its accompanying citation instructions and include the version of the resource and its persistent identifier, such as a DOI, where available.</p>
 <p>You can find these resources on the Impresso website:</p>
 <ul>
