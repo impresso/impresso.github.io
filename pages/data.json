@@ -6,6 +6,7 @@ lang: en
 {% assign groups = site.faq | sort: "order" %}{
   "en": {
     "title": {{ site.data.faqpage.en.title | jsonify }},
+    "navigation": {{ site.data.faq_navigation | jsonify }},
     "groups": [
 {% for doc in groups %}      {
         "title": {{ doc.title | jsonify }},

@@ -4,8 +4,10 @@ on:
   pull_request:
     paths:
       - '_faq/**'
+      - '_data/faq_navigation.json'
       - 'pages/data.json'
       - 'scripts/nodejs/check-faq-titles.ts'
+      - 'scripts/nodejs/check-faq-navigation.ts'
   workflow_dispatch:
 
 permissions:
@@ -24,3 +26,4 @@ jobs:
           node-version: 26
       - run: bundle exec jekyll build
       - run: node scripts/nodejs/check-faq-titles.ts
+      - run: node scripts/nodejs/check-faq-navigation.ts

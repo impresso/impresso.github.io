@@ -29,7 +29,8 @@ For the planned FAQ data structure, map the H2 text to `title`, its anchor to `i
 3. **Summary**: write a concise summary as an H3 immediately below the H2. Use only information from the user's text; do not add a separate “Summary” label.
 4. **Description**: write the detailed answer after the H3 as HTML paragraphs, one `<p>...</p>` per paragraph. Use `<ul><li>` or `<ol><li>` for lists, `<b>` for bold labels such as `<b>Further reading</b>`, and `<a href='...'>text</a>` for links, with single quotes for attributes. Only use content from the user's text or links the user gave you. Do not invent sources, URLs, or citations.
 5. **Group**: pick the `_faq` page whose title fits the topic. The current groups are: "About the impresso project", "Access to and Use of the Impresso Corpus", "Data Processing and Text Analysis", "Search Features", "Glossary", "Managing Personal Collections", "Inspect & Compare", "Text reuse filters". If none fits, ask the user before creating a new group.
-6. **Implement or draft**: for a repository issue or other task asking for an FAQ change, edit the appropriate `_faq/<group-slug>.md` directly. For a request that only asks for a draft, show the Markdown block and target file without editing.
+6. **Place in the Web App FAQ**: add a new question to the fitting section of `_data/faq_navigation.json` with a short sidebar `label`, and optionally `related` question ids and search `aliases`.
+7. **Implement or draft**: for a repository issue or other task asking for an FAQ change, edit the appropriate `_faq/<group-slug>.md` directly. For a request that only asks for a draft, show the Markdown block and target file without editing.
 
 ## GitHub Copilot coding-agent tasks
 

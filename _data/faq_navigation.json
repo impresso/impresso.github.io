@@ -1,0 +1,808 @@
+{
+  "sections": [
+    {
+      "id": "getting-started",
+      "title": "Getting started",
+      "groups": [
+        {
+          "items": [
+            {
+              "id": "who-is-behind-impresso",
+              "label": "About the project",
+              "related": [
+                "what-impresso-datalab"
+              ]
+            },
+            {
+              "id": "which-newspapers",
+              "label": "Corpus coverage",
+              "related": [
+                "why-are-some-pages-or-issues-not-searchable"
+              ]
+            },
+            {
+              "id": "what-impresso-datalab",
+              "label": "The Impresso Datalab",
+              "related": [
+                "who-is-behind-impresso",
+                "do-you-have-an-api"
+              ]
+            },
+            {
+              "id": "how-can-i-cite-impresso",
+              "label": "Quoting and citing sources",
+              "shortcut": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "access-and-use",
+      "title": "Access and use",
+      "groups": [
+        {
+          "title": "Data and access rights",
+          "items": [
+            {
+              "id": "how-can-i-get-access",
+              "label": "How access works",
+              "related": [
+                "what-are-the-copyrights",
+                "what-is-the-difference-between-exploring-and-retrieving-data",
+                "what-can-i-access-with-each-user-plan"
+              ]
+            },
+            {
+              "id": "what-do-you-mean-by-impresso-material",
+              "label": "Types of Impresso data",
+              "related": [
+                "what-are-the-copyrights",
+                "am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts"
+              ]
+            },
+            {
+              "id": "what-are-the-copyrights",
+              "label": "Public and protected data",
+              "related": [
+                "how-can-i-get-access",
+                "what-do-you-mean-by-impresso-material",
+                "how-am-i-allowed-to-use-impresso-data"
+              ]
+            },
+            {
+              "id": "what-is-the-difference-between-exploring-and-retrieving-data",
+              "label": "Exploring and retrieving data",
+              "related": [
+                "how-can-i-get-access",
+                "why-is-access-to-an-item-restricted",
+                "am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Accounts, plans and permissions",
+          "items": [
+            {
+              "id": "how-do-i-create-an-impresso-account",
+              "label": "Creating an account",
+              "related": [
+                "what-can-i-access-with-each-user-plan",
+                "how-do-i-request-a-change-of-user-plan"
+              ]
+            },
+            {
+              "id": "what-can-i-access-with-each-user-plan",
+              "label": "User plans and permissions",
+              "related": [
+                "how-can-i-get-access",
+                "how-do-i-create-an-impresso-account",
+                "how-do-i-request-a-change-of-user-plan",
+                "why-is-access-to-an-item-restricted"
+              ]
+            },
+            {
+              "id": "how-do-i-request-a-change-of-user-plan",
+              "label": "Changing your plan",
+              "related": [
+                "how-do-i-create-an-impresso-account",
+                "what-can-i-access-with-each-user-plan",
+                "how-do-i-request-additional-access-from-a-partner-institution"
+              ]
+            },
+            {
+              "id": "how-do-i-request-additional-access-from-a-partner-institution",
+              "label": "Partner access and Special Membership",
+              "related": [
+                "how-do-i-request-a-change-of-user-plan",
+                "why-is-access-to-an-item-restricted"
+              ]
+            },
+            {
+              "id": "why-is-access-to-an-item-restricted",
+              "label": "Restricted text, scans and audio",
+              "related": [
+                "what-is-the-difference-between-exploring-and-retrieving-data",
+                "what-can-i-access-with-each-user-plan",
+                "how-do-i-request-additional-access-from-a-partner-institution",
+                "why-are-some-documents-or-issues-incomplete"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Permitted uses in teaching and research",
+          "items": [
+            {
+              "id": "how-am-i-allowed-to-use-impresso-data",
+              "label": "Permitted uses of Impresso data",
+              "related": [
+                "what-are-the-copyrights",
+                "can-i-use-impresso-interface-in-the-classroom",
+                "can-i-use-impresso-data-for-computational-research",
+                "can-i-use-impresso-data-to-train-and-apply-ai-models"
+              ]
+            },
+            {
+              "id": "can-i-use-impresso-interface-in-the-classroom",
+              "label": "Classroom use",
+              "related": [
+                "how-am-i-allowed-to-use-impresso-data",
+                "how-can-i-cite-impresso"
+              ]
+            },
+            {
+              "id": "can-i-use-impresso-data-for-computational-research",
+              "label": "Computational research",
+              "related": [
+                "how-am-i-allowed-to-use-impresso-data",
+                "can-i-use-impresso-data-to-train-and-apply-ai-models",
+                "do-you-have-an-api",
+                "how-can-i-share-my-research-data-and-make-my-analyses-reproducible"
+              ]
+            },
+            {
+              "id": "can-i-use-impresso-data-to-train-and-apply-ai-models",
+              "label": "Training and applying AI models",
+              "related": [
+                "how-am-i-allowed-to-use-impresso-data",
+                "can-i-use-impresso-data-for-computational-research",
+                "how-can-i-share-my-research-data-and-make-my-analyses-reproducible"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Downloads and API access",
+          "items": [
+            {
+              "id": "am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts",
+              "label": "Downloads and restrictions",
+              "related": [
+                "what-do-you-mean-by-impresso-material",
+                "what-is-the-difference-between-exploring-and-retrieving-data",
+                "do-you-have-an-api",
+                "how-do-i-export-search-results-or-collections"
+              ]
+            },
+            {
+              "id": "do-you-have-an-api",
+              "label": "API and Python library",
+              "related": [
+                "what-impresso-datalab",
+                "can-i-use-impresso-data-for-computational-research",
+                "am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts",
+                "which-query-syntax-can-i-use"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Citation and reproducibility",
+          "items": [
+            {
+              "id": "how-can-i-cite-impresso",
+              "label": "Quoting and citing sources",
+              "related": [
+                "can-i-use-impresso-interface-in-the-classroom",
+                "how-can-i-share-my-research-data-and-make-my-analyses-reproducible",
+                "how-do-i-find-listen-to-and-cite-a-radio-broadcast"
+              ],
+              "aliases": [
+                "cite a newspaper article",
+                "citation",
+                "footnote",
+                "reference"
+              ]
+            },
+            {
+              "id": "how-can-i-share-my-research-data-and-make-my-analyses-reproducible",
+              "label": "Sharing data and reproducing analyses",
+              "related": [
+                "can-i-use-impresso-data-for-computational-research",
+                "can-i-use-impresso-data-to-train-and-apply-ai-models",
+                "how-can-i-cite-impresso",
+                "how-do-i-export-search-results-or-collections"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "searching-the-corpus",
+      "title": "Searching the corpus",
+      "groups": [
+        {
+          "title": "Search modes and queries",
+          "items": [
+            {
+              "id": "how-do-search-modes-work",
+              "label": "Keywords, Semantic and Prompt",
+              "related": [
+                "how-to-make-and-and-or-queries",
+                "how-are-word-embeddings-generated",
+                "which-query-syntax-can-i-use",
+                "how-search-work-with-search-filters"
+              ]
+            },
+            {
+              "id": "which-query-syntax-can-i-use",
+              "label": "Keyword query syntax",
+              "related": [
+                "do-you-have-an-api",
+                "how-to-make-and-and-or-queries",
+                "how-do-search-modes-work",
+                "why-does-my-search-return-no-results"
+              ]
+            },
+            {
+              "id": "how-to-make-and-and-or-queries",
+              "label": "AND, OR and NOT",
+              "related": [
+                "how-do-search-modes-work",
+                "why-does-my-search-return-no-results",
+                "which-query-syntax-can-i-use"
+              ]
+            },
+            {
+              "id": "why-does-my-search-return-no-results",
+              "label": "Searches with no results",
+              "related": [
+                "how-to-make-and-and-or-queries",
+                "how-are-word-embeddings-generated",
+                "which-query-syntax-can-i-use"
+              ]
+            },
+            {
+              "id": "how-are-word-embeddings-generated",
+              "label": "Add similar words",
+              "shortcut": true,
+              "anchor": "add-similar-words"
+            }
+          ]
+        },
+        {
+          "title": "Search filters",
+          "items": [
+            {
+              "id": "how-do-i-restrict-a-search-to-a-date-range",
+              "label": "Date ranges",
+              "related": [
+                "relative-vs-absolute-year-graph"
+              ]
+            },
+            {
+              "id": "how-do-media-source-provider-media-type-and-source-medium-differ",
+              "label": "Sources, providers and media types",
+              "related": [
+                "metadata-category-article-type"
+              ]
+            },
+            {
+              "id": "What-does-OCR-filter-mean",
+              "label": "Filtering by OCR quality",
+              "related": [
+                "What-OCR"
+              ]
+            },
+            {
+              "id": "filter-range",
+              "label": "Filtering by transcript length",
+              "related": [
+                "what-is-reading-time"
+              ]
+            },
+            {
+              "id": "what-is-reading-time",
+              "label": "How reading time is estimated",
+              "related": [
+                "filter-range"
+              ]
+            },
+            {
+              "id": "how-search-work-with-search-filters",
+              "label": "Ignored filters",
+              "related": [
+                "why-does-the-image-search-have-limited-filters",
+                "how-search-ngrams-work-with-search-filters",
+                "how-is-the-language-of-a-content-item-determined",
+                "how-do-search-modes-work"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "People, places, organisations and topics",
+          "items": [
+            {
+              "id": "what-do-person-location-and-organisation-filters-match",
+              "label": "Person, Location and Organisation filters",
+              "related": [
+                "what-is-nep",
+                "what-is-the-difference-between-a-mention-and-a-linked-entity"
+              ]
+            },
+            {
+              "id": "how-to-read-the-topics",
+              "label": "Using topics in searches",
+              "related": [
+                "what-is-topic-modeling",
+                "how-topic",
+                "how-are-topic-labels-generated"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ngram Viewer",
+          "items": [
+            {
+              "id": "what-are-ngram",
+              "label": "Reading the Ngram Viewer",
+              "related": [
+                "how-search-ngrams-work-with-search-filters"
+              ]
+            },
+            {
+              "id": "how-search-ngrams-work-with-search-filters",
+              "label": "Ngram filters",
+              "related": [
+                "what-are-ngram",
+                "how-search-work-with-search-filters"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Timelines and scales",
+          "items": [
+            {
+              "id": "relative-vs-absolute-year-graph",
+              "label": "Counts and percentages (SUM and %)",
+              "related": [
+                "how-do-i-restrict-a-search-to-a-date-range",
+                "linear-vs-power-scale-year-graph"
+              ]
+            },
+            {
+              "id": "linear-vs-power-scale-year-graph",
+              "label": "LINEAR and POWER scales",
+              "related": [
+                "relative-vs-absolute-year-graph"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Image search",
+          "items": [
+            {
+              "id": "how-does-the-image-search-work",
+              "label": "How image search works",
+              "related": [
+                "why-does-the-image-search-have-limited-filters"
+              ]
+            },
+            {
+              "id": "why-does-the-image-search-have-limited-filters",
+              "label": "Image search filters",
+              "related": [
+                "how-search-work-with-search-filters",
+                "how-does-the-image-search-work"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Radio broadcasts and transcripts",
+          "items": [
+            {
+              "id": "how-do-i-find-listen-to-and-cite-a-radio-broadcast",
+              "label": "Finding, playing and citing broadcasts",
+              "related": [
+                "i-have-noticed-mistakes",
+                "how-can-i-cite-impresso"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collections-and-export",
+      "title": "Collections and export",
+      "groups": [
+        {
+          "title": "Creating and managing collections",
+          "items": [
+            {
+              "id": "what-is-a-personal-collection",
+              "label": "Personal collections",
+              "related": [
+                "set-collection-as-filter"
+              ]
+            },
+            {
+              "id": "how-merge-collections",
+              "label": "Merging collections",
+              "related": [
+                "why-collections-are-limited",
+                "what-is-the-intersection-in-inspect-and-compare"
+              ]
+            },
+            {
+              "id": "why-collections-are-limited",
+              "label": "Collection size limits",
+              "related": [
+                "how-merge-collections"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Using and exporting collections",
+          "items": [
+            {
+              "id": "set-collection-as-filter",
+              "label": "Collections as search filters",
+              "related": [
+                "what-is-a-personal-collection",
+                "how-inspect-compare"
+              ]
+            },
+            {
+              "id": "how-do-i-export-search-results-or-collections",
+              "label": "Exporting results and collections as CSV",
+              "related": [
+                "am-i-allowed-to-automatically-mass-download-newspaper-images-and-texts",
+                "how-can-i-share-my-research-data-and-make-my-analyses-reproducible"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspect-compare",
+      "title": "Inspect & Compare",
+      "groups": [
+        {
+          "items": [
+            {
+              "id": "what-compare-and-inspect",
+              "label": "Inspect & Compare overview",
+              "related": [
+                "how-inspect-compare"
+              ]
+            },
+            {
+              "id": "how-inspect-compare",
+              "label": "Inspect and Compare views",
+              "related": [
+                "set-collection-as-filter",
+                "what-compare-and-inspect",
+                "what-is-the-intersection-in-inspect-and-compare"
+              ]
+            },
+            {
+              "id": "what-is-the-intersection-in-inspect-and-compare",
+              "label": "Interpreting the intersection",
+              "related": [
+                "how-merge-collections",
+                "how-inspect-compare"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-processing-and-semantic-enrichment",
+      "title": "Data processing and semantic enrichment",
+      "intro": "Impresso makes digitised newspapers and radio broadcasts searchable and adds information about their content, such as the people, places, organisations and topics mentioned. For example, Impresso can identify “Marie Curie” as a person in a newspaper article and link the mention to her Wikidata entry. Adding information like this to the transcript is called semantic enrichment. This section explains how these additional layers are generated, how reliable they are and what limitations to consider when using them for research.",
+      "groups": [
+        {
+          "title": "Digitisation and transcription",
+          "items": [
+            {
+              "id": "What-OCR-AST",
+              "label": "OCR, OLR, METS/ALTO and ASR",
+              "related": [
+                "i-have-noticed-mistakes",
+                "What-OCR"
+              ]
+            },
+            {
+              "id": "What-OCR",
+              "label": "Estimating OCR quality",
+              "related": [
+                "What-does-OCR-filter-mean",
+                "What-OCR-AST"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Content types and languages",
+          "items": [
+            {
+              "id": "metadata-category-article-type",
+              "label": "Identifying content types",
+              "related": [
+                "how-do-media-source-provider-media-type-and-source-medium-differ"
+              ]
+            },
+            {
+              "id": "how-is-the-language-of-a-content-item-determined",
+              "label": "Language identification",
+              "related": [
+                "how-search-work-with-search-filters"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Named entity recognition and linking",
+          "items": [
+            {
+              "id": "what-is-nep",
+              "label": "Named entity processing",
+              "related": [
+                "what-do-person-location-and-organisation-filters-match",
+                "how-detect-press-agencies"
+              ]
+            },
+            {
+              "id": "what-is-the-difference-between-a-mention-and-a-linked-entity",
+              "label": "Mentions and linked entities",
+              "related": [
+                "what-do-person-location-and-organisation-filters-match",
+                "i-have-noticed-mistakes"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Topic modelling and AI-generated labels",
+          "items": [
+            {
+              "id": "what-is-topic-modeling",
+              "label": "What is topic modelling?",
+              "related": [
+                "how-to-read-the-topics"
+              ]
+            },
+            {
+              "id": "how-topic",
+              "label": "How Impresso models topics",
+              "related": [
+                "how-to-read-the-topics"
+              ]
+            },
+            {
+              "id": "how-are-topic-labels-generated",
+              "label": "AI-generated labels and reliability",
+              "related": [
+                "how-to-read-the-topics"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Word embeddings",
+          "items": [
+            {
+              "id": "how-are-word-embeddings-generated",
+              "label": "Word embeddings and similar words",
+              "related": [
+                "how-do-search-modes-work",
+                "why-does-my-search-return-no-results"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "News agencies and radio stations",
+          "items": [
+            {
+              "id": "how-detect-press-agencies",
+              "label": "Identifying agencies and stations",
+              "related": [
+                "what-is-nep"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Text reuse detection",
+          "items": [
+            {
+              "id": "how-text-reuse-applied",
+              "label": "Detecting text reuse",
+              "related": [
+                "text-reuse",
+                "text-reuse-filter-textReuseClusterLexicalOverlap"
+              ],
+              "aliases": [
+                "grouped passages",
+                "grouping passages",
+                "passages grouped together",
+                "matching passages",
+                "clustering",
+                "text reuse detection"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text-reuse",
+      "title": "Text reuse",
+      "groups": [
+        {
+          "title": "Exploring and comparing passages",
+          "items": [
+            {
+              "id": "text-reuse",
+              "label": "What is text reuse?",
+              "related": [
+                "how-text-reuse-applied"
+              ]
+            },
+            {
+              "id": "text-reuse-filter-textReuseCluster",
+              "label": "Exploring clusters",
+              "related": [
+                "how-to-compare-text-reuse-passages",
+                "text-reuse-cluster-metadata",
+                "text-reuse-filter-textReuseClusterSize"
+              ]
+            },
+            {
+              "id": "how-to-compare-text-reuse-passages",
+              "label": "Comparing passages",
+              "related": [
+                "text-reuse-filter-textReuseCluster",
+                "text-reuse-filter-textReuseClusterLexicalOverlap"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Filtering clusters",
+          "items": [
+            {
+              "id": "text-reuse-filter-textReuseClusterSize",
+              "label": "Cluster size",
+              "related": [
+                "text-reuse-filter-textReuseCluster",
+                "how-to-read-histograms"
+              ]
+            },
+            {
+              "id": "text-reuse-filter-textReuseClusterLexicalOverlap",
+              "label": "Lexical overlap",
+              "related": [
+                "how-to-compare-text-reuse-passages",
+                "how-text-reuse-applied"
+              ]
+            },
+            {
+              "id": "text-reuse-filter-textReuseClusterDayDelta",
+              "label": "Cluster time span",
+              "related": [
+                "text-reuse-filter-year"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Visualisations and metadata",
+          "items": [
+            {
+              "id": "how-to-read-histograms",
+              "label": "Reading histograms",
+              "related": [
+                "text-reuse-filter-year",
+                "text-reuse-filter-textReuseClusterSize"
+              ]
+            },
+            {
+              "id": "text-reuse-filter-year",
+              "label": "Passages per year",
+              "related": [
+                "how-to-read-histograms",
+                "text-reuse-filter-textReuseClusterDayDelta"
+              ]
+            },
+            {
+              "id": "text-reuse-cluster-metadata",
+              "label": "Cluster metadata",
+              "related": [
+                "text-reuse-filter-textReuseCluster"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "help-and-troubleshooting",
+      "title": "Help and troubleshooting",
+      "groups": [
+        {
+          "title": "Missing content and data quality",
+          "items": [
+            {
+              "id": "why-are-some-pages-or-issues-not-searchable",
+              "label": "Unsearchable pages and issues",
+              "related": [
+                "which-newspapers",
+                "why-are-some-documents-or-issues-incomplete"
+              ]
+            },
+            {
+              "id": "why-are-some-documents-or-issues-incomplete",
+              "label": "Incomplete documents and issues",
+              "related": [
+                "why-are-some-pages-or-issues-not-searchable",
+                "why-is-access-to-an-item-restricted"
+              ]
+            },
+            {
+              "id": "i-have-noticed-mistakes",
+              "label": "Transcript and entity errors",
+              "related": [
+                "What-OCR-AST",
+                "what-is-the-difference-between-a-mention-and-a-linked-entity",
+                "how-do-i-find-listen-to-and-cite-a-radio-broadcast"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Feedback and technical problems",
+          "items": [
+            {
+              "id": "i-would-like-to-give-feedback",
+              "label": "Feedback and problem reports",
+              "related": [
+                "error-id"
+              ]
+            },
+            {
+              "id": "error-id",
+              "label": "Error IDs",
+              "related": [
+                "i-would-like-to-give-feedback"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
