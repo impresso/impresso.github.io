@@ -147,7 +147,7 @@ Explore topics in the [Impresso Web App](https://impresso-project.ch/app/topics)
 
 ## Related posts
 
-- [A new scale for the Impresso corpus](link)
-- [New processing and enrichments](link)
-- [Impresso Web App release](link)
+- [A new scale for the Impresso corpus](https://impresso-project.ch/news/2026/12/18/impresso-corpus-release.html)
+- [New processing and enrichments](https://impresso-project.ch/news/2026/12/21/wrapping-up-2026.html#new-processing-and-enrichments)
+- [Impresso Web App release](https://impresso-project.ch/news/2026/12/17/web-app-release.html)
 - [Impresso Datalab release](https://impresso-project.ch/news/2026/12/16/datalab-release)

@@ -283,7 +283,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 
 ## What do the Person, Location and Organisation filters match? {#what-do-person-location-and-organisation-filters-match}
 
-### These filters let you find content items in which Impresso has identified particular people, places or organisations. A matching item may mention an entity only briefly, even when its main subject is something else.
+### These filters find content items that mention particular people, places or organisations. An entity may be mentioned only briefly, even when the main subject is something else. The Location filter refers to places mentioned in the text, regardless of where the newspaper was published.
 
 <p>In <a href='https://impresso-project.ch/app/search'>Search Text</a>, expand a filter to see the names available for your current search.</p>
 <p><img src='/assets/images/faqs/entity-filters-2x.png' alt='Person, Location and Organisation in the search sidebar, each with a plus button to expand the list.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 222;'></p>

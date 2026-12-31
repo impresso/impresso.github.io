@@ -23,7 +23,7 @@ languages:
       - title: 'Application'
         url: /the-app/
         links:
-          - title: 'Web App & Data Lab'
+          - title: 'Web App & Datalab'
             url: /the-app/
           - title: 'Tutorials'
             url: /the-app/usage/

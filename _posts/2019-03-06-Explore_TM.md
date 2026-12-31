@@ -18,6 +18,7 @@ figure:
     caption: Topic 58 on gardening and nature
   - src: posts/Topic_exploration_t66_Screenshot 2019-03-05 14.34.51.png
     caption: Topic 66 on cooking
+redirect_from: /news/2019/03/05/Explore_TM.html
 ---
 
 Along the release of the first version of the Impresso interface, we present a special feature: the topic modelling exploration page, with a visualisation of the topics. Here, we explain briefly how we prepared the topics and how the articles were indexed with these topics.

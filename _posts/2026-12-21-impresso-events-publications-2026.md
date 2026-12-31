@@ -8,15 +8,15 @@ figure:
   - src: posts/ai-through-history.jpg
     caption: The Luxembourg Impresso team at the AI through History, History through AI conference, June 2026.
   - src: posts/comite-science-histo.jpg
-    caption: The Lausanne Impresso team at the centennial conference of the Comité International des Sciences Historiques in Leipzig.
+    caption: The Lausanne-UNIL Impresso team at the centennial conference of the Comité International des Sciences Historiques in Leipzig, August 2026.
   - src: posts/avatars-vy-fifi.jpg
     caption: Ferdaous Affan and Vy Cao, organisers of the Avatars of Colonial Discourse symposium in Luxembourg, October 2026.
   - src: posts/swisstext-maud.jpg
-    caption: EPFL Impresso team, including Maud Ehrmann, at SwissText 2026 in June.
+    caption: Lea Blinière (EPFL master student) and Maud Ehrmann at SwissText in Zurich, June 2026.
   - src: posts/datathon-group-pic.jpg
-    caption: EPFL Impresso team, including Maud Ehrmann, at SwissText 2026 in June.
+    caption: Participants of the Impresso@BnF Datathon, at the Bibliothèque nationale de France in Paris, October 2026.
   - src: posts/cn2-team.jpg
-    caption: EPFL Impresso team, including Maud Ehrmann, at SwissText 2026 in June.
+    caption: Impresso team members during the second Impresso conference on newspapers and radio in Lausanne, June 2026.
 ---
 
 From South Korea to Ireland, the Impresso team has been travelling throughout 2026, sharing the project's progress and research findings, one conference and workshop at a time. As the year draws to a close, we look back at some of these encounters, the research we shared and the conversations we took part in.
@@ -52,12 +52,12 @@ In December, our Lausanne team, Raphaëlle Ruppen Coutaz, Arthur Michelet and Ma
 
 Beyond introducing Impresso to new audiences, team members shared their work on the methods and technologies behind the project. At King's College London, Caio presented the **Impresso Barista**, alongside research on the responsible design of archival AI assistants. This research also resulted in a paper co-authored by Finola Finn, Donal Khosrowi, Caio Mello, Marten Düring and Daniele Guido, entitled *Shaping History, Responsibly: Seven Principles to Guide the Design of Archival AI Assistants for Cultural Heritage Collections*, published in the proceedings of [ACM FAccT 2026](https://doi.org/10.1145/3805689.3812238).
 
-Our EPFL and University of Zurich teams, including [Maud Ehrmann](/people/maud-ehrmann/), [Pauline Conti](/people/pauline-conti/), [Simon Clematide](/people/simon-clematide/), [Juri Opitz](/people/juri-opitz/), [Emanuela Boros](/people/emanuela-boros/) and [Andrianos Michail](/people/andrianos-michail/), contributed to several international conferences, including *SwissText, LREC, CLEF* and *ICDAR*, presenting advances in historical named entity recognition, OCR post-correction, multilingual keyphrase generation, data interoperability and person–place relation extraction.
+Our EPFL and University of Zurich teams, including [Maud Ehrmann](/people/maud-ehrmann/), [Pauline Conti](/people/pauline-conti/), [Simon Clematide](/people/simon-clematide/), [Juri Opitz](/people/juri-opitz/), [Emanuela Boros](/people/emanuela-boros/) and [Andrianos Michail](/people/andrianos-michail/), contributed to several international conferences, including *SwissText*, *LREC*, *CLEF*, *ICDAR* and *EMNLP* presenting advances in historical named entity recognition, OCR post-correction, multilingual keyphrase generation, data interoperability and person–place relation extraction.
 
 {% assign figure=page.figure[3] %}
 {% include figure.html %}
 
-Maud, Simon, Juri and their collaborators also organised two international evaluation initiatives: [HIPE-OCRepair 2026](https://github.com/HIPE-OCRepair-2026/), an ICDAR competition on LLM-assisted OCR post-correction for historical documents, and [HIPE 2026](https://hipe-eval.github.io/HIPE-2026/), a CLEF evaluation lab on person–place relation extraction from multilingual historical texts.
+Maud, Simon, Juri and their collaborators also organised two international evaluation initiatives: [HIPE-OCRepair 2026](https://hipe-eval.github.io/HIPE-OCRepair-2026/), an ICDAR competition on LLM-assisted OCR post-correction for historical documents, and [HIPE 2026](https://hipe-eval.github.io/HIPE-2026/), a CLEF evaluation lab on person–place relation extraction from multilingual historical texts.
 
 In October, the Impresso team headed to Paris for the [Impresso@BnF Datathon – Historical Media Across Languages and Modalities](https://impresso.github.io/news/2026/06/19/impresso-bnf-event-cfp.html), co-organised with the Bibliothèque nationale de France. Over three days, from 28 to 30 October, participants worked with digitised historical media collections, explored the possibilities offered by the Impresso WebApp and Datalab, and experimented with computational methods applied to their own research questions.
 

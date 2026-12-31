@@ -48,6 +48,47 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 
 <p>If your search returns too few results, try removing a filter or adding alternative spellings with OR. Historical spelling variations and text recognition errors can affect keyword searches.</p>
 
+## Which query syntax can I use in keyword searches? {#which-query-syntax-can-i-use}
+
+### Several words are searched as a phrase. You can also find words that are close together, and combine keywords with AND, OR and NOT, using filters in the Web App or operators in the Python library.
+
+<table class='table table-sm'>
+  <thead><tr><th>I want to find</th><th>In the Web App</th><th>In the Python library</th></tr></thead>
+  <tbody>
+    <tr><td>A word</td><td><code>grippe</code></td><td><code>term="grippe"</code></td></tr>
+    <tr><td>An exact phrase</td><td><code>grippe espagnole</code></td><td><code>term="grippe espagnole"</code></td></tr>
+    <tr><td>Words close together</td><td><code>"vente vins"~5</code></td><td><code>term='"vente vins"~5'</code></td></tr>
+    <tr><td>All keywords</td><td>Enter <i>vente</i> and <i>vins</i> one after the other.</td><td><code>term=AND("vente", "vins")</code></td></tr>
+    <tr><td>At least one keyword</td><td>Click the <i>vente</i> filter, select <b>‘OR’ …</b> and enter <i>vins</i>.</td><td><code>term=OR("vente", "vins")</code></td></tr>
+    <tr><td>One keyword but not another</td><td>Enter both, then set <i>vins</i> to <b>NOT contains</b>.</td><td><code>term=AND("vente") &amp; ~AND("vins")</code></td></tr>
+    <tr><td>Alternatives and a required word</td><td>Group <i>vente</i> and <i>vins</i> with OR, then enter <i>prix</i> as a separate filter.</td><td><code>term=OR("vente", "vins") &amp; AND("prix")</code></td></tr>
+  </tbody>
+</table>
+<p>See <a href='#how-to-make-and-and-or-queries'>How do I make AND, OR and NOT queries?</a> for step-by-step instructions in the Web App.</p>
+
+<p><b>Finding words that are close together</b></p>
+<p>Put the words in quotation marks and add <code>~</code> and a number from 1 to 5. The number indicates how many other words may stand between your keywords. For example, <code>"vente vins"~5</code> also finds <i>vente de vins</i>. Higher numbers can also find the words in reverse order.</p>
+<p>Use straight quotation marks and leave no space before <code>~</code>. You can use this syntax to search the text and titles of content items, image captions and text reuse passages.</p>
+
+<p><b>What does Impresso ignore?</b></p>
+<ul>
+  <li><b>Capital letters and accents.</b> <i>Épidémie</i> and <i>epidemie</i> give the same results.</li>
+  <li><b>Punctuation.</b> <i>vente-vins</i> gives the same results as <i>vente vins</i>.</li>
+  <li><b>Some very common words.</b> The phrases <i>vente et vins</i> and <i>vente ou vins</i> give the same results.</li>
+  <li><b>Some word endings.</b> Depending on the language, a search can also find other forms of a word.</li>
+</ul>
+
+<p><b>What is not supported?</b></p>
+<ul>
+  <li><b>Wildcards.</b> <code>vent*</code> gives the same results as <code>vent</code>.</li>
+  <li><b>Tolerance for spelling differences.</b> <code>~</code> measures the distance between words, not between letters. Add spelling variants with OR instead.</li>
+  <li><b>OR between separate filters.</b> A search such as (<i>vente</i> AND <i>vins</i>) OR <i>prix</i> is not possible. Run two searches instead.</li>
+</ul>
+
+<p><b>Using the Python library</b></p>
+<p>Import the operators with <code>from impresso import AND, OR</code>. The <a href='https://impresso-project.ch/datalab/notebooks/impresso-py-search/'>Python search tutorial</a> in the Impresso Datalab shows how to use them.</p>
+<p>Two further options, which you can import in the same way, change how several words are read. <code>Fuzzy("vente vins")</code> is equivalent to <code>"vente vins"~1</code>. <code>Soft("vente vins")</code> finds items containing at least one of the words.</p>
+
 ## Why does my search return no results? {#why-does-my-search-return-no-results}
 
 ### A search may return no results because your filters are too restrictive, the material is missing from the corpus, or the words you are looking for were written or recognised differently. Start with a simpler query and add filters gradually.
@@ -329,6 +370,17 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p>Use <b>Semantic</b> when you are interested in a concept or idea that may be expressed in different words.</p>
 <p>For example, you could search for <i>measures taken to prevent the spread of infectious diseases</i> to explore passages discussing quarantine, school closures or other public health measures.</p>
 <p>Semantic search uses computational models to identify similarities in meaning between your query and passages in the corpus. Relevant passages may contain none of the exact words in your query. Conversely, some results may be only loosely related to your research question.</p>
+
+<p><b>Combining Semantic with keywords and filters</b></p>
+<p>You can narrow a semantic search with keywords and filters, for example with a time period or a newspaper. Impresso applies them first. It then compares only the matching content items with your query and ranks them by similarity.</p>
+<p>For example, narrow the search above to items about influenza published between 1918 and 1920.</p>
+<ol>
+  <li>Select <b>Semantic</b>, enter <i>measures taken to prevent the spread of infectious diseases</i> and press Enter. In the window that opens, click <b>Search</b>. Close the window when the search is done. Your query is now a filter below the search field.</li>
+  <li>Switch to <b>Keywords</b>, enter <i>grippe</i> and press Enter. Your semantic query stays active.</li>
+  <li>In the <a href='#how-do-i-restrict-a-search-to-a-date-range'>Publication date</a> filter, click <b>Add new date filter</b> and enter <b>1918-01-01</b> as the start date and <b>1920-12-31</b> as the end date. Click <b>Apply</b>.</li>
+</ol>
+<p>All results now come from these years and contain the keyword. The keyword does not affect the ranking, which depends only on how similar the content is to your query.</p>
+<p>A semantic search shows only the content items most similar to your query, not every relevant one. The number of results, the timeline and the numbers in the filters therefore do not tell you how often a topic occurs in the corpus. To find other items, change your query, keywords or filters.</p>
 
 <p><b>Prompt</b></p>
 <p>Use <b>Prompt</b> when you would like help developing a search strategy. You can describe your research interests in everyday language and ask Impresso’s AI assistant, Barista, to suggest search terms or help refine your query.</p>

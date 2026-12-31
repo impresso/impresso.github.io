@@ -79,21 +79,29 @@ Impresso project overview and app presentation made at the Digital Humanities 20
 </div>
 </figure>
 
-### Frequently asked questions
+### Web App documentation and FAQ
 
-FAQs are accessible via the info buttons distributed across the interface, and on the [FAQ page](https://impresso-project.ch/app/faq). They provide short explanations about text processing, of the interface features and the underlying processes, as well as the terms of use explanations on the copyright status of the Impresso materials (images, OCR text, semantic annotations).
+The [Web App documentation](https://impresso-project.ch/app/faq) answers frequently asked questions about the corpus, the search features, the text processing behind them and the terms of use. The info buttons in the Web App show the same answers next to the feature they explain.
 
-<!-- <a class="d-block image-link"
-  style="max-width:400px;"
-  href='https://impresso-project.ch/app/faq'
-  title='Impresso App FAQ Page'>
-  <img src="/assets/images/application/impresso-app-faq.png" class="d-block mb-1" />
-  &rarr; Impresso App FAQ Page
-</a> -->
 <figure class='respect-margin'>
-      <img class='cover' src='{{'/assets/images/application/impresso-app-faq.png' | relative_url }}'>
+      <img class='cover' alt='Documentation page of the Impresso Web App, with the list of questions on the left and the answers on the right' src='{{'/assets/images/application/impresso-app-documentation.jpg' | relative_url }}'>
       <figcaption class="wrapper">
-          <p><a href='https://impresso-project.ch/app/faq' title='Impresso App FAQ Page'><em>impresso</em> App FAQ Page</a></p>
+          <p><a href='https://impresso-project.ch/app/faq' title='Impresso Web App documentation'><em>impresso</em> Web App documentation</a></p>
+      </figcaption>
+    </figure>
+
+## About the Impresso Datalab
+
+The [Impresso Datalab](https://impresso-project.ch/datalab/) gives you access to the corpus, its enrichments and our models from your own code. These resources help you get started:
+
+- **[Jupyter notebooks](https://impresso-project.ch/datalab/notebooks/)** — Tutorials that you can read online or run in Google Colab. Start with the [introduction to the Impresso Python library](https://impresso-project.ch/datalab/notebooks/impresso-py-connect/) and the [quick guide to searching](https://impresso-project.ch/datalab/notebooks/impresso-py-search/). Others show how to work with embeddings, maps and entity networks.
+- **[Python library documentation](https://impresso.github.io/impresso-py/)** — Reference for the functions of the Impresso Python library.
+- **[API documentation](https://impresso-project.ch/public-api/v1/docs)** — Reference for direct access to the REST API.
+
+<figure class='respect-margin'>
+      <img class='cover' alt='List of Jupyter notebooks in the Impresso Datalab, each with a button to open it in Colab' src='{{'/assets/images/application/impresso-datalab-notebooks.jpg' | relative_url }}'>
+      <figcaption class="wrapper">
+          <p><a href='https://impresso-project.ch/datalab/notebooks/' title='Notebooks in the Impresso Datalab'>Notebooks in the <em>impresso</em> Datalab</a></p>
       </figcaption>
     </figure>
 
@@ -126,7 +134,7 @@ This blog post explains, how we have made use of named entities in the Impresso 
 <!--
 <a class="d-block image-link"
   style="max-width:400px;"
-  href='https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html'
+  href='https://impresso-project.ch/news/nlp/documentation/2018/06/12/tradingzone-ner.html'
   title='Named entity processing in a nutshell'>
   <img src="/assets/images/posts/ne-jdg-1969-08-28.png" class="d-block mb-1" />
   &rarr; Named entity processing in a nutshell
@@ -134,7 +142,7 @@ This blog post explains, how we have made use of named entities in the Impresso 
 <figure class='respect-margin'>
       <img class='cover' src='{{'/assets/images/posts/ne-jdg-1969-08-28.png' | relative_url }}'>
       <figcaption class="wrapper">
-          <p><a href='https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html' title='Named entity processing in a nutshell'>Named entity processing in a nutshell</a></p>
+          <p><a href='https://impresso-project.ch/news/nlp/documentation/2018/06/12/tradingzone-ner.html' title='Named entity processing in a nutshell'>Named entity processing in a nutshell</a></p>
       </figcaption>
     </figure>
 
@@ -163,7 +171,7 @@ To document how we have integrated topic modeling within the Impresso project an
 <!--
 <a class="d-block image-link"
   style="max-width:400px;"
-  href='https://impresso-project.ch/news/2019/03/05/Explore_TM.html'
+  href='https://impresso-project.ch/documentation/2019/03/05/Explore_TM.html'
   title='Explore the list of topics on the Impresso interface'>
   <img src="/assets/images/posts/Topic_exploration_home_Screenshot 2019-03-05 16.24.04.png" class="d-block mb-1" />
   &rarr; Explore the list of topics on the Impresso interface
@@ -172,13 +180,13 @@ To document how we have integrated topic modeling within the Impresso project an
 <figure class='respect-margin'>
   <img class='cover' src='{{'/assets/images/posts/Topic_exploration_home_Screenshot 2019-03-05 16.24.04.png' | relative_url }}'>
   <figcaption class="wrapper">
-      <p><a href='https://impresso-project.ch/news/2019/03/05/Explore_TM.html' title='Explore the list of topics on the Impresso interface'>Explore the list of topics on the Impresso interface</a></p>
+      <p><a href='https://impresso-project.ch/documentation/2019/03/05/Explore_TM.html' title='Explore the list of topics on the Impresso interface'>Explore the list of topics on the Impresso interface</a></p>
   </figcaption>
 </figure>
 <!-- 
 <a class="d-block image-link"
   style="max-width:400px;"
-  href='https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html'
+  href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html'
   title='About Topic Modeling on historical newspapers'>
   <img src="/assets/images/posts/lda-geometric-interpretation.png" class="d-block mb-1" />
   &rarr; About Topic Modeling on historical newspapers
@@ -187,7 +195,7 @@ To document how we have integrated topic modeling within the Impresso project an
 <figure class='respect-margin'>
   <img class='cover' src='{{'/assets/images/posts/lda-geometric-interpretation.png' | relative_url }}'>
   <figcaption class="wrapper">
-      <p><a href='https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html' title='About Topic Modeling on historical newspapers'>About Topic Modeling on historical newspapers</a></p>
+      <p><a href='https://impresso-project.ch/documentation/nlp/2018/09/07/tradingzone-tm.html' title='About Topic Modeling on historical newspapers'>About Topic Modeling on historical newspapers</a></p>
   </figcaption>
 </figure>
 
@@ -207,6 +215,6 @@ Text reuse allows the detection of similar text passages across a corpus. To lea
 <figure class='respect-margin'>
   <img class='cover' src='{{'/assets/images/application/text-reuse.png' | relative_url }}'>
   <figcaption class="wrapper">
-      <p><a href='https://programminghistorian.org/en/lessons/detecting-text-reuse-with-passim/' title='detection of text reuse using passim'>Detection of text reuse using passim</a></p>
+      <p><a href='https://programminghistorian.org/en/lessons/detecting-text-reuse-with-passim' title='detection of text reuse using passim'>Detection of text reuse using passim</a></p>
   </figcaption>
 </figure>
