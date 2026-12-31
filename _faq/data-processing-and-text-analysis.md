@@ -505,7 +505,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
   <li><b>Recognition errors.</b> Frequently misrecognised words can acquire similar representations to their correctly recognised counterparts. For example, the German word <i>Eidgenossenschaft</i> may appear as <i>Eidgenoffenschast</i> because of difficulties recognising the typeface.</li>
 </ul>
 
-<p><b>How can I use similar words in my search?</b></p>
+<p id='add-similar-words'><b>How can I use similar words in my search?</b></p>
 <p>To broaden an existing keyword filter, add alternatives to it with OR.</p>
 <ol>
   <li>Enter a keyword such as <i>armistice</i> in <b>Search Text</b> and press Enter.</li>
@@ -544,7 +544,7 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>The repeated text may comprise an entire article or only a few sentences. Versions may differ because of additions, omissions, editorial changes or errors introduced during digitisation.</p>
 
 <p><b>What are passages and clusters?</b></p>
-<p>A <b>passage</b> is a section of text that shares wording with another text. A <b>cluster</b> groups passages that Impresso has identified as related through text reuse. For example, if three newspapers publish versions of a news report, Impresso may identify three passages belonging to one cluster.</p>
+<p>A <b>passage</b> is a section of text that shares wording with another text. A <b>cluster</b> groups passages that Impresso has identified as related through text reuse. For example, if three newspapers publish versions of a news report, Impresso may identify three passages belonging to one cluster. To find out why passages were grouped together, see <a href='https://impresso-project.ch/app/faq#how-text-reuse-applied'>how Impresso detects text reuse</a>.</p>
 
 <p><b>What can I investigate?</b></p>
 <ul>

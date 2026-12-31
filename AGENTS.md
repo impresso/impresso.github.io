@@ -34,6 +34,7 @@ Build check: `bundle exec jekyll build`.
 - `_data/faqpage.json` is the original seed. `scripts/faq-to-md.py` regenerates the bodies of all `_faq` pages from it, and it overwrites any manual edits to those bodies. Edit the Markdown pages directly from now on, and only run the script if you want to reset them to the JSON.
 - The index page is `pages/faq.md` (`/faq/`), and it lists the `_faq` pages sorted by `order`.
 - `pages/data.json` is generated at build time (`/faq/data.json`). It rebuilds the `faqpage.json` structure from the `_faq` pages by splitting each body on `<h2 id="`, so every answer's HTML must be well formed (see the HTML rules in the `faq-entry` skill).
+- `_data/faq_navigation.json` arranges the questions in the Web App FAQ: sections, subsections, short sidebar labels, related questions and search aliases. It is published as `navigation` in `/faq/data.json` and does not change the `groups`. Every question needs exactly one place there (`scripts/nodejs/check-faq-navigation.ts` checks this); entries with `"shortcut": true` are additional links.
 - To add a new group, create a `_faq/<slug>.md` file with `title`, `lang`, and a new `order`.
 - To add a question to an existing group, use the `faq-entry` skill in `.agents/skills/faq-entry/`.
 
