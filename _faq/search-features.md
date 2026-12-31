@@ -317,16 +317,16 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
 <p><b>Filtering by image characteristics</b></p>
 <p>Expand a filter with the <b>+</b> button to see its options.</p>
 <ul>
-  <li><b>Visual content</b> distinguishes regions classified as <i>Image</i> from those classified as <i>Non-image region</i>. The latter were detected as images during layout recognition but show something else, such as enlarged lettering.</li>
-  <li><b>Technique</b> distinguishes photographs from other material.</li>
-  <li><b>Communication goal</b> describes the purpose of the image, such as advertising or entertainment.</li>
-  <li><b>Content type</b> describes what the image shows or the form it takes. Examples include portraits, landscapes and caricatures.</li>
+  <li><b>Image detection</b> distinguishes regions classified as <i>Image</i> from those classified as <i>Possible non-image region</i>. The latter were detected as images during layout recognition but probably show something else, such as enlarged lettering.</li>
+  <li><b>Technique</b> distinguishes <i>Photographic</i> from <i>Non-photographic</i> images, such as drawings.</li>
+  <li><b>Purpose</b> describes the aim of the image, such as advertising or entertainment.</li>
+  <li><b>Visual category</b> describes what the image shows or the form it takes. Examples include portraits, scenes with people, maps and caricatures.</li>
 </ul>
-<p>Impresso classifies images automatically. Classifications can be incorrect or missing.</p>
-<p><img src='/assets/images/faqs/image-filters-2x.png' alt='Expanded Visual content, Technique, Communication goal and Content type filters in the image search sidebar.' style='width: 205px; max-width: 100%; height: auto; aspect-ratio: 205 / 400;'></p>
+<p>Impresso classifies images automatically. Classifications can be incorrect or missing. Select the information button on a search result to see all its categories and their original names in the data. For a possible non-image region, the result itself shows only the image detection and any category you filter by.</p>
+<p><img src='/assets/images/faqs/image-filters-2x.png' alt='Expanded Image detection, Technique, Purpose and Visual category filters in the image search sidebar.' style='width: 206px; max-width: 100%; height: auto; aspect-ratio: 206 / 400;'></p>
 
 <p><b>Combining filters</b></p>
-<p>For example, to find front-page photographs from selected newspapers during a particular period, set the publication date and media source, switch on <b>Frontpage</b> and select <b>Photograph</b> under <b>Technique</b>.</p>
+<p>For example, to find front-page photographs from selected newspapers during a particular period, set the publication date and media source, switch on <b>Frontpage</b> and select <b>Photographic</b> under <b>Technique</b>.</p>
 <p>Image search uses a separate index from full-text search. When you switch search views, check the sidebar for any filters that Impresso has ignored.</p>
 
 <p><b>Sorting results</b></p>
