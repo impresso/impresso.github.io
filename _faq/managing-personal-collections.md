@@ -23,7 +23,7 @@ order: 6
 </ol>
 <p><img src='/assets/images/faqs/collection-menu-2x.png' alt='Save / Export menu with separate options to create a collection and export the results as CSV.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 161;'></p>
 <p><img src='/assets/images/faqs/collection-form-2x.png' alt='Name and description fields for the example collection Election Coverage 1920.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 250;'></p>
-<p>Impresso creates the collection and adds matching items in the background. You can follow progress under <b>Tasks</b>. For large searches, <a href='https://impresso-project.ch/app/faq#why-collections-are-limited'>check the collection size</a> once processing has finished.</p>
+<p>Impresso creates the collection and adds matching items in the background. You can follow progress under <b>Tasks</b>. Before saving a large search, check the <a href='https://impresso-project.ch/app/faq#why-collections-are-limited'>limit of 50,000 items per collection</a>.</p>
 
 <p><b>Saving individual items</b></p>
 <p>To review items before saving them, select the results you want to keep. Open <b>Save / Export</b> and choose the option to add the selected items to a collection. You can use an existing collection or create a new one.</p>
@@ -86,8 +86,10 @@ order: 6
 
 ## How many items can I save in a collection? {#why-collections-are-limited}
 
-### When creating a collection from a large search, check the number of matching items and verify the size of the collection once processing has finished. Very large searches may exceed the number of items that can be added in a single operation.
+### A collection can hold up to 50,000 distinct items. If an addition would take the collection over this limit, Impresso rejects the entire addition. Items already in the collection count only once.
 
+<p>For example, if your collection contains 49,000 items, you can add 1,000 new ones. If you try to add 1,001 new items at once, none of them are added. Your existing items remain in the collection.</p>
+<p>When you create a collection from a search, Impresso creates the collection before adding the results. If the search exceeds the limit, the new collection may remain empty.</p>
 <p>If your search produces too many results, narrow it by publication date, media source, language or other criteria relevant to your research.</p>
 <p>For example, you could create separate collections for individual decades and compare them later.</p>
 <p>If you need to work with particularly large datasets, explore the <a href='https://impresso-project.ch/datalab/'>Impresso Datalab</a> or contact <a href='mailto:info@impresso-project.ch'>info@impresso-project.ch</a>.</p>
