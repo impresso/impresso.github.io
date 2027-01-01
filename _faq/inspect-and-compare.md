@@ -60,11 +60,11 @@ order: 7
 <p><img src='/assets/images/faqs/compare-bars-2x.png' alt='Country and language charts comparing item counts in A and B. Hatching near the centre marks results in common.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 110;'></p>
 
 <p><b>Changing the scale and sort order</b></p>
-<p><img src='/assets/images/faqs/compare-controls-2x.png' alt='Compare controls with Square root scale and Absolute intersection sorting selected.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 60;'></p>
+<p><img src='/assets/images/faqs/compare-controls-2x.png' alt='Compare controls with the Square root scale and the order Number of shared items selected, each with an information button.' style='width: 400px; max-width: 100%; height: auto; aspect-ratio: 400 / 54;'></p>
 <p>With <b>Linear</b>, bar lengths are proportional to the counts. <b>Square root</b> makes smaller values easier to see when the counts differ greatly. Changing the scale leaves the counts unchanged.</p>
 <ul>
-  <li><b>Absolute intersection</b> ranks values by the number of items matching both queries.</li>
-  <li><b>Total intersection span in %</b> ranks values by the relative importance of the shared items on each side. This changes the order of the bars. The labels still show counts.</li>
+  <li><b>Number of shared items</b> ranks values by the number of items matching both queries.</li>
+  <li><b>Sum of overlap percentages</b> ranks values by the relative importance of the shared items on each side. It <a href='https://impresso-project.ch/app/faq#what-is-the-intersection-in-inspect-and-compare'>adds two percentages</a> and can exceed 100. This changes the order of the bars. The labels still show counts.</li>
 </ul>
 <p>Select <b>More</b> to display additional values where available.</p>
 
@@ -81,7 +81,7 @@ order: 7
 
 <p><b>Understanding the percentage-based sorting</b></p>
 <p>In the first newspaper, the ten shared articles represent <b>10%</b> of the 100 articles matching A and <b>25%</b> of the 40 matching B.</p>
-<p><b>Total intersection span in %</b> adds these two percentages to rank the newspaper against others. The resulting score of 35 gives more weight to overlap that accounts for a large share of either side. It does not mean that 35% of the 130 distinct articles match both queries.</p>
+<p><b>Sum of overlap percentages</b> adds these two percentages to rank the newspaper against others. The resulting score of 35 gives more weight to overlap that accounts for a large share of either side. It does not mean that 35% of the 130 distinct articles match both queries.</p>
 
 <p><b>Exploring shared documents</b></p>
 <p>Select <b>Open in search page</b> in the middle column to examine the items that match both queries.</p>
