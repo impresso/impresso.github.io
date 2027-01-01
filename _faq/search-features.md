@@ -380,6 +380,7 @@ Learn how to search historical newspapers and radio transcripts, combine keyword
   <li>In the <a href='#how-do-i-restrict-a-search-to-a-date-range'>Publication date</a> filter, click <b>Add new date filter</b> and enter <b>1918-01-01</b> as the start date and <b>1920-12-31</b> as the end date. Click <b>Apply</b>.</li>
 </ol>
 <p>All results now come from these years and contain the keyword. The keyword does not affect the ranking, which depends only on how similar the content is to your query.</p>
+<p>Adding a keyword or filter to a semantic search starts a new search. It does not pick out the matching items from the results you already see. For example, if you add a filter for 1918, Impresso looks for the most similar items among all content items from 1918, so you may see items that were not in the results before.</p>
 <p>A semantic search shows only the content items most similar to your query, not every relevant one. The number of results, the timeline and the numbers in the filters therefore do not tell you how often a topic occurs in the corpus. To find other items, change your query, keywords or filters.</p>
 
 <p><b>Prompt</b></p>
