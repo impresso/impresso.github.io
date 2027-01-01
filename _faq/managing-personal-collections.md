@@ -42,6 +42,18 @@ order: 6
 <p><b>Does a collection update automatically?</b></p>
 <p>A collection keeps the items you saved until you change its contents. New matches are not added automatically. Repeating the original search may produce different results as the corpus and its annotations evolve.</p>
 
+## What does the timeline of a collection show? {#what-does-the-timeline-of-a-collection-show}
+
+### The timeline shows the publication years of the items in a collection. All collections use the same time scale, so you can compare their coverage.
+
+<p>Open <b>Collections</b>, select a collection and go to the <b>Overview</b> tab. The timeline is under <b>Year of publication</b>.</p>
+<ul>
+  <li>The text above the timeline gives the number of content items and the years of the first and the last item.</li>
+  <li>The curve shows the number of content items per year. Point to a year to see its number.</li>
+  <li>The time scale always covers the whole Impresso corpus, even if the items in your collection come from a few years only.</li>
+</ul>
+<p>The height of the curve is adapted to each collection. Compare the numbers, not the heights, when you look at two collections.</p>
+
 ## How can I use a collection as a search filter? {#set-collection-as-filter}
 
 ### You can restrict a search to items in one or more personal collections. Combine a collection with keywords, dates, media sources, topics or other filters to investigate a particular subset of your research material.
