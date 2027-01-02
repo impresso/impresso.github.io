@@ -133,6 +133,39 @@ Damit das neue sich vor ihr entfalte.</p></blockquote>
 <p>Classification coverage varies across sources and periods. An item without a particular label may still belong to that category.</p>
 <p>If you are studying advertisements or obituaries, inspect a sample of the underlying material before drawing conclusions from the number of classified items.</p>
 
+## What is article segmentation, and why are some results full pages? {#what-is-article-segmentation}
+
+### Article segmentation divides newspaper pages into articles, advertisements and other content items. Where it is not available, each page is one content item. Keep this in mind when you count, filter or compare results.
+
+<p>Whether the articles of a newspaper are segmented depends on the digitisation and on the material supplied by the partner institutions. Some newspapers in Impresso have separate articles, others only have full pages.</p>
+
+<p><b>How do I recognise full pages?</b></p>
+<ul>
+  <li><b>In the search results:</b> the item type is <b>full page (not segmented)</b> instead of, for example, <b>article</b> or <b>advertisement</b>.</li>
+  <li><b>For a newspaper:</b> open its page and look for <b>Article segmentation</b> in the <b>List of Metadata</b>. The value is <b>Available</b>, <b>Not available</b> or <b>Unknown</b>. The list of media sources shows it as well.</li>
+</ul>
+<p><b>Unknown</b> means that the information is missing in our metadata. In that case, look at the item types of the search results.</p>
+
+<p><b>What does this mean for my search?</b></p>
+<ul>
+  <li><b>Number of results.</b> Impresso counts content items. Suppose that three articles on the same page mention <i>grippe</i>. With segmentation, you get three results; without it, one.</li>
+  <li><b>Combined keywords.</b> If you combine two words with AND, a full page matches even if the words occur in two unrelated articles.</li>
+  <li><b>Topics and named entities.</b> On a full page, they come from everything printed on the page, not from a single article.</li>
+  <li><b>Transcript length.</b> A full page usually has a longer transcript than an article, so a filter by transcript length can favour or remove full pages.</li>
+  <li><b>Item types.</b> Advertisements or obituaries on a full page are not separate items, so the Item type filter cannot find them.</li>
+</ul>
+
+<p><b>How can I compare newspapers fairly?</b></p>
+<ul>
+  <li>Compare newspapers that are all segmented, or all not segmented.</li>
+  <li>Use the <b>Item type</b> filter in <a href='https://impresso-project.ch/app/search'>Search Text</a> to restrict your search to full pages, or to item types such as <b>article</b>.</li>
+  <li>Use the <a href='https://impresso-project.ch/app/faq#what-are-ngram'>Ngram Viewer</a> to compare how often a word is used. It counts the occurrences of the word per million tokens, so the division into articles matters much less.</li>
+  <li>Be careful with the <a href='https://impresso-project.ch/app/faq#relative-vs-absolute-year-graph'>% view</a> of the timeline. It divides by the number of content items, and this number depends on the segmentation too.</li>
+</ul>
+
+<p><b>Is the segmentation always correct?</b></p>
+<p>No. An article can be split into several items, or several articles can be joined in one. Compare the transcript with the facsimile if the exact limits of an article matter for your research.</p>
+
 ## How is the language of a content item determined? {#how-is-the-language-of-a-content-item-determined}
 
 ### The Language filter finds items classified in the language you select. For historical newspapers, Impresso combines predictions from several automatic language identification systems with information about the languages used in each newspaper.
