@@ -2,28 +2,34 @@
 layout:
 permalink: /sitemaps.xml
 ---
+{%- comment -%}
+  Lists the pages of the navigation, the FAQ, the published blog posts and the Datalab, each once.
+  The pages exist in English only, so there are no links to other languages.
+{%- endcomment -%}
+{%- assign urls = '' | split: '' -%}
+{%- for link in site.data.navigation.languages.en.links -%}
+  {%- assign urls = urls | push: link.url -%}
+  {%- for sublink in link.links -%}
+    {%- assign urls = urls | push: sublink.url -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign urls = urls | push: '/faq/' -%}
+{%- assign faq_pages = site.faq | sort: 'order' -%}
+{%- for page in faq_pages -%}
+  {%- assign urls = urls | push: page.url -%}
+{%- endfor -%}
+{%- assign urls = urls | push: '/datalab/' | uniq -%}
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtm1-strict.xsd">
-  {% for link in site.data.navigation.languages.en.links %}
-    <url>
-      <loc>{{site.base}}{{link.url}}</loc>
-      {% for language in site.languages %}
-      {% if language != 'en' %}
-      <xhtml:link rel="alternate" hreflang="{{ language }}" href="{{site.base}}/{{ language }}{{ link.url }}" />
-      {% endif %}
-      {% endfor %}
-    </url>
-    {% if link.links %}
-      {% for sublink in link.links %}
-        <url>
-        <loc>{{site.base}}{{sublink.url}}</loc>
-        {% for language in site.languages %}
-          {% if language != 'en' %}
-          <xhtml:link  rel="alternate" hreflang="{{ language }}" href="{{site.base}}/{{ language }}{{ sublink.url }}" />
-          {% endif %}
-        {% endfor %}
-        </url>
-      {% endfor %}
-    {% endif %}
-  {% endfor %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {%- for url in urls %}
+  <url>
+    <loc>{{ site.base }}{{ url | xml_escape }}</loc>
+  </url>
+  {%- endfor %}
+  {%- assign posts = site.posts | where: 'status', 'published' -%}
+  {%- for post in posts %}
+  <url>
+    <loc>{{ site.base }}{{ post.url | xml_escape }}</loc>
+  </url>
+  {%- endfor %}
 </urlset>
