@@ -1,0 +1,20 @@
+title: Titanic in the press
+version: 0.1
+keyword: titanic
+countries: [Switzerland, Luxembourg]
+years: [1912, 1998]
+steps:
+  control:
+    target: .FilterTimeline
+    leader: 1912
+  search:
+    target: .FilterTimeline
+    leader: 1998
+  ngrams:
+    target: '.crosshair'
+    heading: Yearly unigram mentions (per million)
+  coverage:
+    target: .FilterTimeline
+    menu:
+      dev: Corpus overview
+      production: Sources

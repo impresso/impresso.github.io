@@ -10,7 +10,11 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "typescript": "^7.1.2"
+    "marked": "^18.4.5",
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "yaml": "^2.9.1"
   },
   "scripts": {
     "typecheck": "tsc -p ."
