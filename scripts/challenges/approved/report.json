@@ -1,0 +1,68 @@
+{
+  "environment": "dev",
+  "captured": "2027-01-02T13:25:04.194Z",
+  "browser": "161.0.8219.4",
+  "appBuild": "/app/assets/index-hgtGrF1l.js",
+  "keyword": "titanic",
+  "countries": [
+    "Switzerland",
+    "Luxembourg"
+  ],
+  "years": [
+    1912,
+    1998
+  ],
+  "observations": {
+    "control": {
+      "url": "https://dev.impresso-project.ch/app/search?p=1&sq=CgIYAgoPEAIYByABKgd0aXRhbmlj",
+      "unit": "content items",
+      "sum": 13591,
+      "values": [
+        2402,
+        1767
+      ],
+      "top": [
+        1912,
+        1998
+      ]
+    },
+    "search": {
+      "url": "https://dev.impresso-project.ch/app/search?p=1&sq=CgIYAgoPEAIYByABKgd0aXRhbmljCgwQAhgWKgJDSCoCTFU=",
+      "unit": "content items",
+      "sum": 8778,
+      "values": [
+        929,
+        1767
+      ],
+      "top": [
+        1998,
+        1912
+      ]
+    },
+    "ngrams": {
+      "url": "https://dev.impresso-project.ch/app/search/ngrams?sq=CgIYAgoPEAIYByABKgd0aXRhbmljCgwQAhgWKgJDSCoCTFU=&unigrams=titanic",
+      "unit": "mentions per million words",
+      "values": [
+        32.67,
+        43.59
+      ]
+    },
+    "coverage": {
+      "url": "https://dev.impresso-project.ch/app/sources?sq=CgQIARgCCg4IARACGBYqAkNIKgJMVQ==",
+      "unit": "content items",
+      "sum": 45177776,
+      "values": [
+        230927,
+        360048
+      ],
+      "top": [
+        1988,
+        1987
+      ],
+      "menu": "Corpus overview"
+    }
+  },
+  "changes": [],
+  "review": [],
+  "error": ""
+}
